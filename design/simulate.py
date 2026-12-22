@@ -1,162 +1,97 @@
-"""Design check: real gauge locations and dates, made-up rain. No reading is opened.
-
-Questions: do hidden twins give a gap of zero when unmeasured places are only farther away, how often is a real gap
-found, and how many later stations have usable twins?"""
-import argparse, time
+"""Design check: real gauge places and dates, made-up rain. No reading is opened.
+  plain    a new place is only farther away; difficulty varies by region
+  sparse   places with few gauges are harder to map (up to 45%), whether their gauge is old or new"""
+import argparse
+import os
+import sys
+import time
 import numpy as np
 import pandas as pd
-import scipy.sparse as sp
 from scipy import stats as st
-from geometry import WAVES, NBR, load_networks, xyz, split_wave, pool, later, twins
+from scipy.spatial import cKDTree
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
+from geometry import WAVES, load_networks, xyz
+from gap import CELLS, prepare_wave, errors, parts, country, overall
+
+P_MAIN, P_SAME, LIMIT = 1 - 0.05 / 6, 0.95, np.log(1.1)        # 98.3% interval for each of three gaps; 90% interval inside +-10%
 
 
-def krige_weights(X, target, nbr, rho=200.0, nug=0.3):
-    """Ordinary kriging weights from the eight open neighbours with one fixed variogram (geometry only)."""
-    P = X[nbr]
-    D = np.linalg.norm(P[:, :, None] - P[:, None], axis=3)
-    d0 = np.linalg.norm(P - X[target][:, None], axis=2)
-    n = len(target); A = np.ones((n, NBR + 1, NBR + 1)); A[:, -1, -1] = 0
-    A[:, :NBR, :NBR] = (1 - nug) * np.exp(-D / rho) + nug * np.eye(NBR)
-    b = np.ones((n, NBR + 1)); b[:, :NBR] = (1 - nug) * np.exp(-d0 / rho)
-    return np.linalg.solve(A, b[..., None])[:, :NBR, 0]
-
-
-def sparse(w, nbr, nx):
-    return sp.csr_matrix((w.ravel(), (np.repeat(np.arange(len(w)), NBR), nbr.ravel())), shape=(len(w), nx))
-
-
-def prepare(nets, rng, cap_later=600, B=5):
-    out, support, bal = [], [], []
-    for k, g in nets.items():
-        X = xyz(g.lat, g.lon); waves = []
-        for T in WAVES:
-            s = split_wave(g, X, T)
-            if s is None:
-                continue
-            old, new = s
-            if len(new) > cap_later:
-                new = rng.choice(new, cap_later, replace=False)
-            P = pool(X, old, rng, cap=1000); L = later(X, old, new)
-            far = L["d1"] > np.quantile(np.exp(P["geo"][P["hidden"] == 1, 0]) - 0.5, 0.9)
-            ps = rng.choice(old, max(20, len(old) // 5), replace=False)                    # placebo: old stations played as new
-            rest = np.setdiff1d(old, ps); PP = LP = None
-            if len(rest) >= 60:
-                PP = pool(X, rest, rng, cap=1000); LP = later(X, rest, ps[:cap_later])
-            row = dict(T=T, new=new, far=far, cell=np.array([f"{T}_{int(a // 3)}_{int(b // 3)}" for a, b in zip(g.lat.values[new], g.lon.values[new])]))
-            for how in ("nearest distance", "surroundings"):
-                t = twins(L, P, rng, B, how); u = np.unique(t[t >= 0]); ix = np.searchsorted(u, np.maximum(t, 0))
-                row[how] = dict(ok=(t >= 0).sum(1) >= 3, ix=ix, use=t >= 0, st=P["station"][u], W=sparse(krige_weights(X, P["station"][u], P["nbr"][u]), P["nbr"][u], len(X)) if len(u) else None)
-                ok = row[how]["ok"]; support.append((k, T, how, len(new), ok.sum(), far.sum(), (ok & far).sum()))
-                for grp, m in (("all", ok), ("far", ok & far)):
-                    if m.sum():
-                        tw = np.nanmean(np.where((t >= 0)[m][..., None], P["geo"][np.maximum(t[m], 0)], np.nan), 1)
-                        bal.append((k, T, how, grp, m.sum(), *(L["geo"][m] - tw).mean(0), *L["geo"][m].std(0)))
-            row["W"] = sparse(krige_weights(X, new, L["nbr"]), L["nbr"], len(X))
-            if PP is not None:
-                t = twins(LP, PP, rng, B, "surroundings"); u = np.unique(t[t >= 0]); ix = np.searchsorted(u, np.maximum(t, 0)); pn = LP["station"]
-                if len(u):
-                    row["placebo"] = dict(ok=(t >= 0).sum(1) >= 3, ix=ix, use=t >= 0, st=PP["station"][u], W=sparse(krige_weights(X, PP["station"][u], PP["nbr"][u]), PP["nbr"][u], len(X)),
-                                          new=pn, Wn=sparse(krige_weights(X, pn, LP["nbr"]), LP["nbr"], len(X)), cell=np.array([f"{T}_{int(a // 3)}_{int(b // 3)}" for a, b in zip(g.lat.values[pn], g.lon.values[pn])]))
-            waves.append(row)
-        if waves:
-            out.append((k, k[:2], X, waves))
-    f = ["near", "third", "eighth", "one_sided"]
-    return (out, pd.DataFrame(support, columns=["net", "T", "match", "later", "matched", "far", "far_matched"]),
-            pd.DataFrame(bal, columns=["net", "T", "match", "stations", "n", *["diff_" + a for a in f], *["sd_" + a for a in f]]))
-
-
-def field(X, rng, m=250):
+def field(X, rng, hard, m=250):
     def f(rho):
         w = rng.normal(size=(m, 3)) / np.sqrt(rng.chisquare(1, size=(m, 1))) / rho
-        return np.sqrt(2 / m) * np.cos(X @ w.T + rng.uniform(0, 2 * np.pi, m)).sum(1)
+        return np.sqrt(2 / m) * np.cos((X @ w.T + rng.uniform(0, 2 * np.pi, m)).astype(np.float32)).sum(1)
     nug = rng.uniform(0.1, 0.5)
     y = np.sqrt(1 - nug) * f(np.exp(rng.uniform(np.log(30), np.log(600)))) + np.sqrt(nug) * rng.normal(size=len(X))
-    y = y * np.exp(0.35 * f(600))                                                           # some regions are simply harder
-    bad = rng.random(len(X)) < 0.005                                                        # and a few gauges are plain wrong
-    return y + bad * rng.choice([-4, 4], len(X))
+    y = y * np.exp(0.35 * f(600)) * hard                                              # some regions are simply harder
+    return y + (rng.random(len(X)) < 0.005) * rng.choice([-4, 4], len(X))             # and a few gauges are plain wrong
 
 
-def country_gap(parts):
-    """log ratio of later error to twin error for one country, with a variance that respects clusters of nearby stations."""
-    a = np.concatenate([p[0] for p in parts]); b = np.concatenate([p[1] for p in parts]); c = np.concatenate([p[2] for p in parts])
-    if len(a) < 20:
-        return None
-    r = a.sum() / b.sum(); u = pd.Series(a - r * b).groupby(c).sum().values; G = len(u)
-    if G < 5:
-        return None
-    return np.log(r), G / (G - 1) * (u ** 2).sum() / a.sum() ** 2, len(a)
-
-
-def overall(y, v):
-    """Random-effects mean across countries with the Hartung-Knapp interval (Paule-Mandel between-country variance)."""
-    k = len(y); lo, hi = 0.0, 1.0
-    q = lambda t: (((y - (y / (v + t)).sum() / (1 / (v + t)).sum()) ** 2) / (v + t)).sum() - (k - 1)
-    if q(0) <= 0:
-        t2 = 0.0
-    else:
-        for _ in range(60):
-            mid = (lo + hi) / 2
-            lo, hi = (mid, hi) if q(mid) > 0 else (lo, mid)
-        t2 = (lo + hi) / 2
-    w = 1 / (v + t2); mu = (w * y).sum() / w.sum()
-    se = np.sqrt(max(1.0, (w * (y - mu) ** 2).sum() / (k - 1)) / w.sum())
-    return mu, se, np.sqrt(t2), k
-
-
-def one_run(S, rng, power=1):
-    res = {}
-    for k, c, X, waves in S:
-        y = field(X, rng)
-        for w in waves:
-            el = np.abs(w["W"] @ y - y[w["new"]]) ** power
-            for how in ("nearest distance", "surroundings"):
-                t = w[how]
-                if t["W"] is None:
-                    continue
-                et = np.abs(t["W"] @ y - y[t["st"]]) ** power
-                m = np.where(t["use"], et[t["ix"]], np.nan); ok = t["ok"]; m = np.nanmean(m[ok], 1) if ok.any() else np.array([])
-                res.setdefault((how, "all"), {}).setdefault(c, []).append((el[ok], m, w["cell"][ok]))
-                fa = w["far"][ok]
-                if fa.any():
-                    res.setdefault((how, "far"), {}).setdefault(c, []).append((el[ok][fa], m[fa], w["cell"][ok][fa]))
-            if "placebo" in w:
-                t = w["placebo"]; en = np.abs(t["Wn"] @ y - y[t["new"]]) ** power; et = np.abs(t["W"] @ y - y[t["st"]]) ** power
-                ok = t["ok"]; m = np.nanmean(np.where(t["use"], et[t["ix"]], np.nan)[ok], 1)
-                res.setdefault(("placebo", "all"), {}).setdefault(c, []).append((en[ok], m, t["cell"][ok]))
-    out = {}
-    for key, d in res.items():
-        z = [country_gap(p) for p in d.values()]; z = [a for a in z if a]
-        if len(z) >= 4:
-            out[key] = overall(np.array([a[0] for a in z]) / power, np.array([a[1] for a in z]) / power ** 2)
+def prepare(nets, rng, kind, within=None):
+    out = []
+    for k, g in nets.items():
+        X = xyz(g.lat, g.lon)
+        waves = [w for T in WAVES if (w := prepare_wave(g, X, T, rng, kind, cap=300, cap_remote=3000, cap_hidden=800, within=within)) is not None]
+        if waves:
+            d8 = cKDTree(X).query(X, k=min(9, len(X)))[0][:, -1]
+            out.append(dict(net=k, country=k[:2], X=X, waves=waves, sparse=pd.Series(d8).rank(pct=True).values))
     return out
 
 
-def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--meta", default="data_meta"); ap.add_argument("--runs", type=int, default=100); ap.add_argument("--out", default="design/out")
-    a = ap.parse_args(); t0 = time.time(); rng = np.random.default_rng(20261223)
-    import os; os.makedirs(a.out, exist_ok=True)
-    S, sup, bal = prepare(load_networks(a.meta), rng); sup.to_csv(f"{a.out}/support.csv", index=False); bal.to_csv(f"{a.out}/balance.csv", index=False)
-    print(f"ready in {time.time() - t0:.0f} s: {len(S)} networks, {len({s[1] for s in S})} countries, {sum(len(s[3]) for s in S)} waves, {sum(len(w['new']) for s in S for w in s[3])} later stations (at most 600 a wave)")
-    g = sup.groupby("match")[["later", "matched", "far", "far_matched"]].sum(); g["share matched %"] = 100 * g.matched / g.later; g["far share matched %"] = 100 * g.far_matched / g.far; print(g.round(1).to_string())
-    f = ["near", "third", "eighth", "one_sided"]
-    b = bal.groupby(["match", "stations"]).apply(lambda q: pd.Series({a: np.average(q["diff_" + a], weights=q.n) / np.sqrt(np.average(q["sd_" + a] ** 2, weights=q.n)) for a in f}))
-    print("balance, later minus twin, in standard deviations\n" + b.round(3).to_string())
+def world(S, rng, sparse):
+    out = {}
+    for s in S:
+        y = field(s["X"], rng, 1.45 ** s["sparse"] if sparse else 1.0)
+        for w in s["waves"]:
+            err = errors(w, y)
+            for where, keep in (("all", np.ones(len(w["far"]), bool)), ("far", w["far"])):
+                if keep.any():
+                    out.setdefault((where, s["country"]), []).append(parts(w, err, keep))
+    return pd.DataFrame([(name, where, c, *v) for (where, c), r in out.items() for name, v in country(r).items()],
+                        columns=["test", "stations", "country", "gap", "var", "n", "cells"])
+
+
+def judge(runs, rng, spread, extra, least):
+    """Share of worlds in which each verdict is reached, if new stations have `extra` more error, give or take `spread` by country."""
     rows = []
-    for power, name in ((1, "typical error"), (2, "RMSE")):
-        runs = [one_run(S, rng, power) for _ in range(a.runs)]
-        for key in runs[0]:
-            r = np.array([x[key] for x in runs if key in x]); mu, se, k = r[:, 0], r[:, 1], np.median(r[:, 3]); c = st.t.ppf(.975, k - 1); c9 = st.t.ppf(.95, k - 1)
-            row = {"error": name, "match": key[0], "stations": key[1], "countries": int(k), "mean gap when none %": 100 * mu.mean(), "half-width %": 100 * np.median(c * se), "false alarm %": 100 * np.mean(np.abs(mu) > c * se)}
-            c2 = st.t.ppf(.9875, k - 1); row["false alarm, 97.5% interval %"] = 100 * np.mean(np.abs(mu) > c2 * se)
-            for d in (.05, .10, .15, .20):
-                row[f"97.5% interval finds {int(100 * d)}%"] = 100 * np.mean(mu + np.log1p(d) - c2 * se > 0)
-            for d in (.05, .10, .15, .20):
-                row[f"finds {int(100 * d)}%"] = 100 * np.mean(mu + np.log1p(d) - c * se > 0)
-            for d in (.05, .075, .10, .15):
-                row[f"rules out {100 * d:g}%"] = 100 * np.mean((mu + c9 * se < np.log1p(d)) & (mu - c9 * se > -np.log1p(d)))
-            rows.append(row)
+    for (test, stations), _ in runs[0].groupby(["test", "stations"], sort=False):
+        z = []
+        for r in runs:
+            q = r[(r.test == test) & (r.stations == stations) & (r.n >= least) & (r.cells >= CELLS)]
+            if len(q) >= 4:
+                e = extra + rng.normal(0, spread, len(q)) if test.startswith("new") else 0
+                z.append(overall(q.gap.values + e, q["var"].values))
+        if not z:
+            continue
+        mu, se, t, k = np.array(z).T; f = lambda p: st.t.ppf(p, k - 1)
+        rows.append(dict(test=test, stations=stations, countries=int(np.median(k)), gap=100 * mu.mean(), found=100 * np.mean(np.abs(mu) > f(P_MAIN) * se),
+                         same=100 * np.mean((mu + f(P_SAME) * se < LIMIT) & (mu - f(P_SAME) * se > -LIMIT)), half_width=100 * np.median(f(P_MAIN) * se)))
+    return pd.DataFrame(rows)
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("--meta", default="data_meta"); ap.add_argument("--runs", type=int, default=200); ap.add_argument("--out", default="design/out")
+    ap.add_argument("--kind", default="new", choices=["new", "swap", "placebo"]); ap.add_argument("--least", type=int, nargs="+", default=[20])
+    ap.add_argument("--keep", type=float, default=1.0, help="share of stations kept, to mimic losses to missing days")
+    ap.add_argument("--within", type=float, default=None, help="only twins within this many km")
+    a = ap.parse_args(); t0 = time.time(); rng = np.random.default_rng(20261223); os.makedirs(a.out, exist_ok=True)
+    nets = load_networks(a.meta)
+    if a.keep < 1:
+        nets = {k: g[rng.random(len(g)) < a.keep].reset_index(drop=True) for k, g in nets.items()}
+    S = prepare({k: g for k, g in nets.items() if len(g) >= 60}, rng, a.kind, a.within); W = [w for s in S for w in s["waves"]]
+    print(f"{a.kind}: ready in {time.time() - t0:.0f} s: {len(S)} networks, {len({s['country'] for s in S})} countries, {len(W)} waves, "
+          f"{sum(w['tried'] for w in W)} stations tried (at most 300 a wave), {sum(len(w['far']) for w in W)} matched, {sum(int(w['far'].sum()) for w in W)} of them far", flush=True)
+    tag = a.kind + ("" if a.keep == 1 else f"_keep{a.keep}") + (f"_within{a.within:.0f}" if a.within else ""); res = []
+    for name in ("plain", "sparse"):
+        runs = [world(S, rng, name == "sparse") for _ in range(a.runs)]
+        pd.concat([r.assign(run=i) for i, r in enumerate(runs)]).to_csv(f"{a.out}/worlds_{tag}_{name}.csv.gz", index=False, float_format="%.5g")
+        for least in a.least:
+            for extra in ((1.0, 1.10, 1.15, 1.20) if name == "plain" and a.kind == "new" else (1.0,)):
+                for spread in ((0.0, 0.10) if name == "plain" and a.kind == "new" else (0.0,)):
+                    res.append(judge(runs, rng, spread, np.log(extra), least).assign(world=name, least=least, true_gap=round(100 * (extra - 1)), spread=100 * spread))
         print(name, f"{time.time() - t0:.0f} s", flush=True)
-    T = pd.DataFrame(rows).round(1); T.to_csv(f"{a.out}/operating.csv", index=False); print(T.to_string(index=False))
+    R = pd.concat(res).round(1); R.to_csv(f"{a.out}/operating_{tag}.csv", index=False)
+    R = R[~(R.test.eq("remote vs hidden") & (R.true_gap.gt(0) | R.spread.gt(0)))]
+    print(R[["world", "least", "true_gap", "spread", "test", "stations", "countries", "gap", "found", "same", "half_width"]].to_string(index=False))
 
 
 if __name__ == "__main__":

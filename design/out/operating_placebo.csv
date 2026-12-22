@@ -1,0 +1,13 @@
+test,stations,countries,gap,found,same,half_width,world,least,true_gap,spread
+new vs remote,all,14,0.1,0.0,100.0,1.6,plain,20,0,0.0
+new vs hidden,all,14,-0.0,2.0,100.0,3.0,plain,20,0,0.0
+remote vs hidden,all,14,0.0,2.0,98.0,3.1,plain,20,0,0.0
+new vs remote,far,11,0.1,1.0,96.0,4.7,plain,20,0,0.0
+new vs hidden,far,11,-0.4,0.0,96.0,6.3,plain,20,0,0.0
+remote vs hidden,far,11,-0.6,2.0,96.0,6.0,plain,20,0,0.0
+new vs remote,all,14,0.2,2.0,100.0,1.5,sparse,20,0,0.0
+new vs hidden,all,14,5.1,89.0,93.0,3.2,sparse,20,0,0.0
+remote vs hidden,all,14,4.9,92.0,97.0,2.9,sparse,20,0,0.0
+new vs remote,far,11,0.3,0.0,100.0,4.6,sparse,20,0,0.0
+new vs hidden,far,11,5.6,31.0,47.0,6.2,sparse,20,0,0.0
+remote vs hidden,far,11,5.2,37.0,60.0,6.0,sparse,20,0,0.0
