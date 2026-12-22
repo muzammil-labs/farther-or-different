@@ -1,0 +1,4 @@
+data/
+data_meta/ghcnd-*.txt
+__pycache__/
+*.pyc
