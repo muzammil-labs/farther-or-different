@@ -1,0 +1,10 @@
+use,test,countries,stations,gap,low,high,low90,high90,spread,verdict,direction
+all,ten random folds,13,33454,-2.9586,-8.923,3.3964,-6.4846,0.70038,5.2633,same,-1
+all,ten folds of blocks,13,33454,28.746,10.81,49.584,17.955,40.524,15.919,different,1
+all,"ten random folds, weighted",13,33454,-0.98325,-6.7375,5.1261,-4.3826,2.5369,4.8903,same,-1
+remote,ten random folds,11,4814,-26.381,-41.721,-7.0024,-35.589,-15.855,21.231,different,-1
+remote,ten folds of blocks,11,4814,-0.46065,-19.714,23.411,-11.975,12.56,18.564,unclear,-1
+remote,"ten random folds, weighted",11,4813,-3.5408,-14.415,8.7144,-9.918,3.2879,7.7524,unclear,-1
+area,ten random folds,13,33454,-11.902,-22.36,-0.035006,-18.164,-5.1604,12.142,different,-1
+area,ten folds of blocks,13,33454,19.635,9.7443,30.418,13.761,25.813,5.5755,different,1
+area,"ten random folds, weighted",13,33454,-5.4621,-11.081,0.51236,-8.7826,-2.0206,3.2531,same,-1

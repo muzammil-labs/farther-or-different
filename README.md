@@ -2,11 +2,13 @@
 
 **Five map tests against stations that opened later.** A pre-registered study of yearly rain, 1900 to 2023, at 35,478 new stations in 15 countries. Thirteen have enough stations to count.
 
-**Status, 23 December 2026:** the true errors have been opened once ([RUN-B.md](RUN-B.md)). Distance matching and target weighting promise the real error, leave one out is right within 10%, leave three out and 200 km blocks promise too much. New places are only farther away. One mismatch between text and code was fixed before the opening ([Amendment 1](AMENDMENT-1.md)).
+**Status, 23 December 2026:** the true errors have been opened once ([RUN-B.md](RUN-B.md)). Where stations opened later, leave one out, distance matching and target weighting were right within 10%. Leave three out promised 10% too much and 200 km blocks 30% too much. The 55% of new places that have old look-alikes in the same surroundings had the same error as these. One mismatch between text and code was fixed before the opening ([Amendment 1](AMENDMENT-1.md)).
+
+**After the opening** ([EXPLORE.md](EXPLORE.md), exploratory): which test is right depends on where the map is used. On average, one ratio says so in advance: how uncertain the map says it is at the hidden stations, compared with the places of use. A paper is in preparation. Nothing here is peer reviewed.
 
 Maps are made from stations and used at places without stations. To say how wrong a map is there, people hide stations and predict them from the rest. Five such tests are in use, and they can disagree. Here each test first writes down the error it promises at places where stations opened later. Then the true error is opened.
 
-![What five tests promise against the error really found, average over 13 countries](figures/figure_1_promise_against_truth.png)
+![What five tests promise against the real error, for three uses of the map](figures/paper_1_three_uses.png)
 
 Before the data were opened, made-up rain showed that the answer could have gone either way:
 
@@ -28,14 +30,25 @@ To see why a test is right or wrong, every new station is also compared with old
 | [RUN-A.md](RUN-A.md), [RUN-B.md](RUN-B.md) | What was found, step by step |
 | `src/main.py`, `secondary.py`, `figures.py` | Stages 6 to 8, with `opened.py` |
 | `results/` | Counts, balance, placebo, the saved promises and all results |
-| `checks/` | Three independent recounts |
+| `checks/` | Three recounts, written apart from the main code |
+| [EXPLORE.md](EXPLORE.md), `explore/` | Everything done after the opening, with its code |
+| [`tool/map_error.py`](tool/map_error.py) | One file: how wrong is your station map where you will use it? |
+| `design/run_c/` | Draft of a pre-registration that would test the rule on temperature |
 | `design/` | Design check on made-up rain, with its results |
 | `tests/` | Checks for leaks, matching, weights and verdicts |
+
+## Use the tool
+
+```
+python tool/map_error.py tool/example/stations.csv tool/example/places.csv --log 10
+```
+
+The first file has columns lon, lat, value. The second has lon, lat: the places where you will use the map. It prints what each way of hiding stations promises, corrects it for these places, and writes the error to expect at each of them. The example is Mexico in 1978: rain at 2,251 stations open by 1974, and 212 places where stations opened in the next three years. Hiding 1 to 20 stations promises errors from 0.20 to 0.32. After the correction all eight promises are 0.20 to 0.21, and the error found was 0.22. The method is exploratory. It needs at least 37 stations and works best with 200 or more.
 
 ## Run the design check
 
 ```
-pip install numpy pandas scipy pytest
+pip install -r requirements.txt
 cd data_meta
 curl -O https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-inventory.txt
 curl -O https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt

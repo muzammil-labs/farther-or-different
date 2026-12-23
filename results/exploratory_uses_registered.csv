@@ -1,0 +1,6 @@
+test,countries,registered,low,high,gap,low2,high2,low90,high90,spread,verdict,same_verdict,within_5_percent
+leave one out,13,-3.4062,-9.6717,3.2939,-3.8193,-9.6369,2.3727,-7.2578,-0.25335,5.1155,same,True,False
+leave three out,13,9.5203,2.9705,16.487,9.4104,2.8357,16.405,5.5247,13.439,4.9823,different,True,False
+200 km blocks,13,29.645,13.483,48.108,29.728,13.487,48.293,19.989,40.257,13.511,different,True,False
+distance matching,13,0.14504,-7.0021,7.8415,-0.59632,-7.1459,6.4152,-4.4721,3.4367,5.8499,same,True,True
+target weighting,13,-0.25289,-6.8869,6.8538,-1.0733,-7.0278,5.2625,-4.5925,2.5757,5.2352,same,True,True

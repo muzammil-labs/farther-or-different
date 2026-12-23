@@ -1,0 +1,13 @@
+target,test,countries,inside,half,lowest,pooled,width
+all,leave one out,13,87.65,2.476,75.68,88.54,1
+all,leave three out,13,90.49,2.868,75.68,91.5,1.138
+all,200 km blocks,13,93.54,3.549,75.68,95.25,1.338
+all,distance matching,13,88.59,2.545,75.68,89.47,1.029
+all,target weighting,13,88.91,2.527,75.68,89.2,1.047
+all,"leave one out, scaled",13,88.53,2.568,75.68,89.34,1.036
+remote,leave one out,11,80.11,4.905,69.95,77.49,1
+remote,leave three out,11,84.59,4.679,75.98,82.05,1.126
+remote,200 km blocks,11,89.19,4.074,79.17,88.8,1.362
+remote,distance matching,11,89.48,3.279,81.82,88.56,1.366
+remote,target weighting,11,87.86,3.34,79.17,89,1.433
+remote,"leave one out, scaled",11,90.21,3.346,81.82,89.48,1.403

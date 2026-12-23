@@ -4,7 +4,7 @@
 
 ## Main outcomes
 
-**Promised error against real error at 35,478 new stations.** Average over 13 countries.
+**Promised error against real error at 35,478 new stations.** Average over 13 countries, which hold 35,444 of them.
 
 | Test | Gap | 99% interval | Verdict | Spread between countries | One more country |
 | --- | --- | --- | --- | --- | --- |

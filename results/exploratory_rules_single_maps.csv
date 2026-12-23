@@ -1,0 +1,40 @@
+rule,use,maps,networks,within_10,typical_miss,root_mean_square,less_than_leave_one_out,low,high
+leave one out,all,101,10,51.49,8.872,16.09,0,0,0
+distance matching,all,101,10,54.46,8.679,15.32,-0.7666,-5.864,4.33
+target weighting,all,101,10,54.46,8.743,14.1,-1.983,-8.165,4.2
+"profile, leave one out",all,101,10,56.44,8.472,14.42,-1.668,-9.602,6.265
+"profile, nine ways of hiding",all,101,10,51.49,9.965,15.36,-0.7243,-6.464,5.015
+1 nearest,all,101,10,65.35,7.287,10.55,-5.541,-14.13,3.047
+8 nearest,all,101,10,62.38,7.261,10.11,-5.976,-15.77,3.813
+30 nearest,all,101,10,55.45,8.364,11.03,-5.053,-14.06,3.952
+ratio,all,101,10,52.48,9.262,15.06,-1.023,-7.916,5.87
+"ratio, 30 nearest",all,101,10,65.35,7.39,11.7,-4.39,-10.41,1.632
+profile over uncertainty,all,101,10,54.46,9.2,13.91,-2.181,-10.9,6.534
+"profile over uncertainty, nine ways",all,101,10,57.43,7.82,15.49,-0.5945,-7.021,5.832
+chance,all,101,10,78.35,,8.501,,,
+leave one out,remote,38,6,10.53,57.63,51.37,0,0,0
+distance matching,remote,38,6,26.32,21.79,32.75,-18.62,-53.85,16.61
+target weighting,remote,38,6,44.74,12.9,30.97,-20.4,-56.08,15.28
+"profile, leave one out",remote,38,6,39.47,16.91,29.86,-21.51,-78.01,35
+"profile, nine ways of hiding",remote,38,6,23.68,24.55,33.1,-18.27,-53.64,17.1
+1 nearest,remote,38,6,18.42,16.6,26.02,-25.35,-68.35,17.65
+8 nearest,remote,38,6,28.95,21.05,26.03,-25.34,-60.82,10.14
+30 nearest,remote,38,6,28.95,25.65,28.56,-22.81,-55.97,10.34
+ratio,remote,38,6,31.58,21.54,33.31,-18.06,-62.04,25.91
+"ratio, 30 nearest",remote,38,6,50,10.92,27.63,-23.74,-62.06,14.57
+profile over uncertainty,remote,38,6,36.84,18.71,29.13,-22.24,-78.37,33.89
+"profile over uncertainty, nine ways",remote,38,6,34.21,17.9,32.37,-19,-65.57,27.57
+chance,remote,38,6,57.9,,13.32,,,
+leave one out,area,101,10,12.87,34.74,34.7,0,0,0
+distance matching,area,101,10,29.7,19.54,25.18,-9.527,-20.99,1.938
+target weighting,area,101,10,38.61,13.17,22.02,-12.68,-24.68,-0.6812
+"profile, leave one out",area,101,10,39.6,12.84,21.2,-13.51,-27.02,0.009693
+"profile, nine ways of hiding",area,101,10,28.71,17.05,24.25,-10.46,-20.43,-0.4849
+1 nearest,area,101,10,44.55,11.25,19.24,-15.47,-25.94,-4.987
+8 nearest,area,101,10,40.59,13.24,19.27,-15.44,-24.54,-6.338
+30 nearest,area,101,10,38.61,14.94,21.13,-13.57,-22.59,-4.55
+ratio,area,101,10,40.59,13.88,22.24,-12.47,-25.91,0.9788
+"ratio, 30 nearest",area,101,10,39.6,14.39,18.9,-15.8,-26.18,-5.419
+profile over uncertainty,area,101,10,39.6,14.6,20.32,-14.38,-28.12,-0.6429
+"profile over uncertainty, nine ways",area,101,10,47.52,10.36,21.27,-13.44,-26.93,0.05353
+chance,area,101,10,47.68,,17.74,,,

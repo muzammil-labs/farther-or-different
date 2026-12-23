@@ -1,0 +1,7 @@
+places,countries,stations,gap,low,high,low90,high90,spread,verdict,direction
+all new places,13,35444,-2.1098,-6.056,2.0021,-4.6589,0.50735,3.4507,same,-1
+with look-alikes,11,19350,-1.9463,-5.8056,2.0711,-4.4015,0.57187,2.8617,same,-1
+without look-alikes,13,16083,-1.7821,-7.1267,3.8702,-5.2435,1.8059,4.3233,same,-1
+most remote,11,5019,-0.55014,-10.959,11.076,-7.2566,6.6413,8.6515,same,-1
+"most remote, without look-alikes",8,3089,0.31901,-18.698,23.784,-11.674,13.941,15.093,unclear,1
+area,13,35444,1.8115,-3.9032,7.866,-1.8909,5.6535,1.4216,same,1

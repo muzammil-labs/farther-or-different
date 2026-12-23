@@ -1,0 +1,201 @@
+setting,part,name,countries,stations,gap,low,high,verdict,spread,next_low,next_high,new_stations
+as registered,test,leave one out,13,35444,-3.406,-9.672,3.294,right within 10%,6.211,-21.28,18.52,35478
+as registered,test,leave three out,13,35444,9.52,2.97,16.49,too gloomy,5.487,-8.666,31.33,35478
+as registered,test,200 km blocks,13,35444,29.64,13.48,48.11,too gloomy,13.79,-17.26,103.1,35478
+as registered,test,distance matching,13,35444,0.145,-7.002,7.841,right within 10%,7.076,-20.61,26.33,35478
+as registered,test,target weighting,13,35444,-0.2529,-6.887,6.854,right within 10%,6.382,-19.16,23.08,35478
+as registered,look-alikes,new vs remote,11,19350,1.993,-2.823,7.047,same,3.724,-9.532,14.99,35478
+as registered,look-alikes,new vs hidden,11,19350,0.02451,-4.733,5.02,same,3.527,-10.83,12.2,35478
+as registered,look-alikes,remote vs hidden,11,19350,-2.651,-5.855,0.6613,same,1.722,-8.413,3.473,35478
+8 neighbours in the map (16),test,leave one out,13,35444,-3.182,-9.615,3.71,right within 10%,6.453,-21.7,19.71,35478
+8 neighbours in the map (16),test,leave three out,13,35444,10.1,3.077,17.6,too gloomy,6.054,-9.824,34.42,35478
+8 neighbours in the map (16),test,200 km blocks,13,35444,31.32,14.33,50.84,too gloomy,14.52,-18.13,110.7,35478
+8 neighbours in the map (16),test,distance matching,13,35444,0.4931,-7.019,8.613,right within 10%,7.567,-21.58,28.77,35478
+8 neighbours in the map (16),test,target weighting,13,35444,0.0369,-6.852,7.435,right within 10%,6.749,-19.86,24.88,35478
+8 neighbours in the map (16),look-alikes,new vs remote,11,19350,1.919,-3.28,7.397,same,4.321,-11.18,16.95,35478
+8 neighbours in the map (16),look-alikes,new vs hidden,11,19350,0.4358,-4.389,5.504,same,3.621,-10.7,12.96,35478
+8 neighbours in the map (16),look-alikes,remote vs hidden,11,19350,-2.28,-5.955,1.539,same,2.318,-9.656,5.698,35478
+32 neighbours,test,leave one out,13,35444,-3.64,-9.5,2.6,right within 10%,5.696,-20.16,16.3,35478
+32 neighbours,test,leave three out,13,35444,9.149,3.191,15.45,too gloomy,4.817,-7.002,28.11,35478
+32 neighbours,test,200 km blocks,13,35444,28.14,13.46,44.71,too gloomy,12.32,-14.28,91.55,35478
+32 neighbours,test,distance matching,13,35444,-0.107,-6.646,6.89,right within 10%,6.316,-18.86,22.98,35478
+32 neighbours,test,target weighting,13,35444,-0.6662,-6.626,5.674,right within 10%,5.533,-17.28,19.28,35478
+32 neighbours,look-alikes,new vs remote,11,19350,2.174,-2.394,6.956,same,3.363,-8.392,13.96,35478
+32 neighbours,look-alikes,new vs hidden,11,19350,0.09323,-4.446,4.848,same,3.184,-9.86,11.15,35478
+32 neighbours,look-alikes,remote vs hidden,11,19350,-2.678,-5.612,0.3483,same,1.337,-7.441,2.331,35478
+"one fixed variogram, 150 km and 0.3 (best of 9)",test,leave one out,13,35444,-3.277,-9.91,3.845,right within 10%,6.679,-22.35,20.48,35478
+"one fixed variogram, 150 km and 0.3 (best of 9)",test,leave three out,13,35444,7.905,1.773,14.41,too gloomy,5.02,-8.681,27.5,35478
+"one fixed variogram, 150 km and 0.3 (best of 9)",test,200 km blocks,13,35444,26.78,10.76,45.1,too gloomy,14.06,-19.79,100.4,35478
+"one fixed variogram, 150 km and 0.3 (best of 9)",test,distance matching,13,35444,-0.03937,-7.535,8.064,right within 10%,7.52,-21.89,27.92,35478
+"one fixed variogram, 150 km and 0.3 (best of 9)",test,target weighting,13,35444,0.2841,-6.584,7.657,right within 10%,6.646,-19.41,24.79,35478
+"one fixed variogram, 150 km and 0.3 (best of 9)",look-alikes,new vs remote,11,19350,2.276,-2.797,7.614,same,4.024,-10.1,16.36,35478
+"one fixed variogram, 150 km and 0.3 (best of 9)",look-alikes,new vs hidden,11,19350,0.3098,-4.106,4.929,same,3.016,-9.21,10.83,35478
+"one fixed variogram, 150 km and 0.3 (best of 9)",look-alikes,remote vs hidden,11,19350,-3.091,-6.288,0.2154,same,1.659,-8.69,2.852,35478
+best of 42 variograms,test,leave one out,13,35444,-3.666,-9.527,2.575,right within 10%,5.692,-20.17,16.25,35478
+best of 42 variograms,test,leave three out,13,35444,9.595,3.422,16.14,too gloomy,5.05,-7.313,29.59,35478
+best of 42 variograms,test,200 km blocks,13,35444,30.01,14.47,47.65,too gloomy,13.05,-15.04,98.94,35478
+best of 42 variograms,test,distance matching,13,35444,-0.1068,-6.895,7.176,right within 10%,6.646,-19.71,24.28,35478
+best of 42 variograms,test,target weighting,13,35444,-0.6989,-7.186,6.241,right within 10%,6.234,-19.14,21.95,35478
+best of 42 variograms,look-alikes,new vs remote,11,19350,2.004,-2.569,6.791,same,3.412,-8.668,13.92,35478
+best of 42 variograms,look-alikes,new vs hidden,11,19350,0.1012,-4.327,4.734,same,3.072,-9.541,10.77,35478
+best of 42 variograms,look-alikes,remote vs hidden,11,19350,-2.729,-5.399,0.01567,same,0.9086,-6.448,1.137,35478
+variogram chosen on 1000 stations (200),test,leave one out,13,35444,-3.402,-9.518,3.127,right within 10%,5.981,-20.7,17.67,35478
+variogram chosen on 1000 stations (200),test,leave three out,13,35444,9.737,3.282,16.6,too gloomy,5.343,-8.065,30.99,35478
+variogram chosen on 1000 stations (200),test,200 km blocks,13,35444,29.61,13.37,48.18,too gloomy,13.88,-17.53,103.7,35478
+variogram chosen on 1000 stations (200),test,distance matching,13,35444,0.2144,-6.787,7.742,right within 10%,6.862,-20.02,25.56,35478
+variogram chosen on 1000 stations (200),test,target weighting,13,35444,-0.3035,-6.836,6.687,right within 10%,6.235,-18.83,22.45,35478
+ln(mm + 1) (+ 10),test,leave one out,13,35444,-3.257,-9.227,3.105,right within 10%,5.765,-20.03,17.03,35478
+ln(mm + 1) (+ 10),test,leave three out,13,35444,9.661,3.551,16.13,too gloomy,4.918,-6.878,29.14,35478
+ln(mm + 1) (+ 10),test,200 km blocks,13,35444,30.57,15.86,47.14,too gloomy,12.02,-11.84,93.36,35478
+ln(mm + 1) (+ 10),test,distance matching,13,35444,0.3203,-6.499,7.636,right within 10%,6.598,-19.25,24.64,35478
+ln(mm + 1) (+ 10),test,target weighting,13,35444,-0.09904,-6.49,6.729,right within 10%,6.02,-18.1,21.86,35478
+ln(mm + 1) (+ 10),look-alikes,new vs remote,11,19350,1.872,-3.068,7.063,same,3.902,-10.12,15.46,35478
+ln(mm + 1) (+ 10),look-alikes,new vs hidden,11,19350,0.03727,-4.603,4.903,same,3.343,-10.33,11.6,35478
+ln(mm + 1) (+ 10),look-alikes,remote vs hidden,11,19350,-2.668,-5.729,0.4931,same,1.501,-7.859,2.816,35478
+ln(mm + 50),test,leave one out,13,35444,-3.66,-9.755,2.845,right within 10%,6.052,-21.07,17.59,35478
+ln(mm + 50),test,leave three out,13,35444,9.296,2.986,15.99,too gloomy,5.264,-8.188,30.11,35478
+ln(mm + 50),test,200 km blocks,13,35444,29.42,13.27,47.86,too gloomy,13.87,-17.61,103.3,35478
+ln(mm + 50),test,distance matching,13,35444,-0.08043,-7.035,7.394,right within 10%,6.894,-20.32,25.3,35478
+ln(mm + 50),test,target weighting,13,35444,-0.6037,-7.177,6.435,right within 10%,6.384,-19.44,22.64,35478
+ln(mm + 50),look-alikes,new vs remote,11,19350,2.442,-2.184,7.286,same,3.443,-8.367,14.52,35478
+ln(mm + 50),look-alikes,new vs hidden,11,19350,0.0007287,-4.961,5.221,same,3.853,-11.7,13.25,35478
+ln(mm + 50),look-alikes,remote vs hidden,11,19350,-2.872,-6.162,0.5326,same,1.882,-9.029,3.701,35478
+same place within 0.2 km (1 km),test,leave one out,13,36541,-3.534,-9.847,3.221,right within 10%,6.297,-21.6,18.69,36588
+same place within 0.2 km (1 km),test,leave three out,13,36541,9.317,2.733,16.32,too gloomy,5.567,-9.062,31.41,36588
+same place within 0.2 km (1 km),test,200 km blocks,13,36541,29.36,13.12,47.93,too gloomy,13.95,-17.86,103.7,36588
+same place within 0.2 km (1 km),test,distance matching,13,36541,0.0368,-7.104,7.726,right within 10%,7.088,-20.73,26.24,36588
+same place within 0.2 km (1 km),test,target weighting,13,36541,-0.4465,-7.144,6.734,right within 10%,6.503,-19.63,23.31,36588
+same place within 3 km,test,leave one out,13,31260,-3.808,-10.02,2.831,right within 10%,6.063,-21.26,17.51,31289
+same place within 3 km,test,leave three out,13,31260,8.786,2.109,15.9,too gloomy,5.604,-9.64,30.97,31289
+same place within 3 km,test,200 km blocks,13,31260,28.01,12.24,45.99,too gloomy,13.52,-17.61,98.87,31289
+same place within 3 km,test,distance matching,13,31260,-0.02145,-7.202,7.715,right within 10%,7.046,-20.69,26.03,31289
+same place within 3 km,test,target weighting,13,31260,-0.1586,-6.886,7.055,right within 10%,6.335,-19,23.07,31289
+moved gauge within 1 km only (5 km),test,leave one out,13,38389,-2.916,-9.139,3.732,right within 10%,6.165,-20.75,18.93,38424
+moved gauge within 1 km only (5 km),test,leave three out,13,38389,10.07,3.342,17.24,too gloomy,5.725,-8.885,32.98,38424
+moved gauge within 1 km only (5 km),test,200 km blocks,13,38389,30.27,13.69,49.27,too gloomy,14.22,-17.99,106.9,38424
+moved gauge within 1 km only (5 km),test,distance matching,13,38389,0.3921,-6.766,8.1,right within 10%,7.115,-20.51,26.79,38424
+moved gauge within 1 km only (5 km),test,target weighting,13,38389,-0.1307,-6.915,7.149,right within 10%,6.636,-19.7,24.21,38424
+moved gauge within 10 km,test,leave one out,13,32354,-4.247,-10.67,2.637,right within 10%,6.392,-22.44,18.21,32388
+moved gauge within 10 km,test,leave three out,13,32354,8.538,2.221,15.25,too gloomy,5.146,-8.527,28.79,32388
+moved gauge within 10 km,test,200 km blocks,13,32354,28.46,13.03,46.01,too gloomy,13.09,-16.18,96.89,32388
+moved gauge within 10 km,test,distance matching,13,32354,-0.5295,-7.746,7.252,right within 10%,7.127,-21.3,25.72,32388
+moved gauge within 10 km,test,target weighting,13,32354,-0.4636,-7.208,6.771,right within 10%,6.419,-19.46,23.01,32388
+"waves with 20 old and 6 new stations (40, 12)",test,leave one out,15,35833,-3.03,-9.643,4.068,right within 10%,7.258,-22.95,22.05,35910
+"waves with 20 old and 6 new stations (40, 12)",test,leave three out,15,35833,9.896,2.982,17.27,too gloomy,6.402,-10.36,34.73,35910
+"waves with 20 old and 6 new stations (40, 12)",test,200 km blocks,15,35833,28.64,13.26,46.11,too gloomy,14.39,-18.16,102.2,35910
+"waves with 20 old and 6 new stations (40, 12)",test,distance matching,15,35833,1.005,-6.768,9.427,right within 10%,8.486,-22.75,32.07,35910
+"waves with 20 old and 6 new stations (40, 12)",test,target weighting,15,35833,0.4424,-6.478,7.874,right within 10%,7.292,-20.29,26.57,35910
+waves with 100 old and 30 new,test,leave one out,12,34075,-2.86,-9.367,4.113,right within 10%,5.958,-20.6,18.84,34075
+waves with 100 old and 30 new,test,leave three out,12,34075,9.94,2.506,17.91,too gloomy,5.965,-10.18,34.56,34075
+waves with 100 old and 30 new,test,200 km blocks,12,34075,31.68,16.53,48.8,too gloomy,11.64,-10.79,94.37,34075
+waves with 100 old and 30 new,test,distance matching,12,34075,0.4563,-7.365,8.938,right within 10%,7.343,-21.53,28.6,34075
+waves with 100 old and 30 new,test,target weighting,12,34075,-0.4143,-7.766,7.524,right within 10%,6.781,-20.77,25.18,34075
+no archive rule (two thirds),test,leave one out,14,38871,-2.952,-7.737,2.082,right within 10%,4.553,-16.32,12.55,38938
+no archive rule (two thirds),test,leave three out,14,38871,10.1,3.648,16.95,too gloomy,5.83,-8.8,32.91,38938
+no archive rule (two thirds),test,200 km blocks,14,38871,28.78,15.76,43.27,too gloomy,11.54,-10.92,86.18,38938
+no archive rule (two thirds),test,distance matching,14,38871,0.5719,-5.412,6.935,right within 10%,6.01,-17.15,22.08,38938
+no archive rule (two thirds),test,target weighting,14,38871,-0.6926,-5.877,4.777,right within 10%,4.859,-15.21,16.31,38938
+archive rule at one half,test,leave one out,12,28717,-2.972,-9.266,3.758,right within 10%,5.654,-19.91,17.54,28717
+archive rule at one half,test,leave three out,12,28717,10.01,3.622,16.78,too gloomy,4.798,-6.618,29.59,28717
+archive rule at one half,test,200 km blocks,12,28717,34.11,18.89,51.28,too gloomy,11.56,-8.881,97.39,28717
+archive rule at one half,test,distance matching,12,28717,1.034,-5.888,8.465,right within 10%,6.136,-17.9,24.33,28717
+archive rule at one half,test,target weighting,12,28717,-0.3565,-6.122,5.763,right within 10%,4.741,-15.27,17.18,28717
+another random sample,test,leave one out,13,35444,-3.317,-9.402,3.177,right within 10%,5.908,-20.45,17.5,35478
+another random sample,test,leave three out,13,35444,9.833,3.349,16.72,too gloomy,5.336,-7.974,31.09,35478
+another random sample,test,200 km blocks,13,35444,29.77,13.57,48.28,too gloomy,13.78,-17.18,103.3,35478
+another random sample,test,distance matching,13,35444,0.2745,-6.595,7.649,right within 10%,6.653,-19.44,24.81,35478
+another random sample,test,target weighting,13,35444,-0.1825,-6.585,6.658,right within 10%,6.037,-18.21,21.82,35478
+a third random sample,test,leave one out,13,35444,-3.353,-9.693,3.432,right within 10%,6.256,-21.36,18.78,35478
+a third random sample,test,leave three out,13,35444,9.801,3.229,16.79,too gloomy,5.452,-8.34,31.53,35478
+a third random sample,test,200 km blocks,13,35444,29.75,13.34,48.54,too gloomy,14.02,-17.82,104.9,35478
+a third random sample,test,distance matching,13,35444,0.3045,-6.742,7.883,right within 10%,6.882,-20,25.76,35478
+a third random sample,test,target weighting,13,35444,-0.1077,-6.896,7.176,right within 10%,6.537,-19.45,23.89,35478
+1000 test stations a wave (3000),test,leave one out,13,35444,-3.884,-9.851,2.479,right within 10%,5.816,-20.68,16.46,35478
+1000 test stations a wave (3000),test,leave three out,13,35444,9.131,2.569,16.11,too gloomy,5.497,-9.028,30.92,35478
+1000 test stations a wave (3000),test,200 km blocks,13,35444,29.17,13.08,47.54,too gloomy,13.77,-17.52,102.3,35478
+1000 test stations a wave (3000),test,distance matching,13,35444,-0.3282,-7.22,7.076,right within 10%,6.77,-20.21,24.51,35478
+1000 test stations a wave (3000),test,target weighting,13,35444,-0.7451,-7.224,6.187,right within 10%,6.195,-19.08,21.75,35478
+weighting on thirds (fifths),test,leave one out,13,35444,-3.406,-9.672,3.294,right within 10%,6.211,-21.28,18.52,35478
+weighting on thirds (fifths),test,leave three out,13,35444,9.52,2.97,16.49,too gloomy,5.487,-8.666,31.33,35478
+weighting on thirds (fifths),test,200 km blocks,13,35444,29.64,13.48,48.11,too gloomy,13.79,-17.26,103.1,35478
+weighting on thirds (fifths),test,distance matching,13,35444,0.145,-7.002,7.841,right within 10%,7.076,-20.61,26.33,35478
+weighting on thirds (fifths),test,target weighting,13,35444,-0.5049,-6.89,6.318,right within 10%,6.036,-18.48,21.43,35478
+weighting on tenths,test,leave one out,13,35444,-3.406,-9.672,3.294,right within 10%,6.211,-21.28,18.52,35478
+weighting on tenths,test,leave three out,13,35444,9.52,2.97,16.49,too gloomy,5.487,-8.666,31.33,35478
+weighting on tenths,test,200 km blocks,13,35444,29.64,13.48,48.11,too gloomy,13.79,-17.26,103.1,35478
+weighting on tenths,test,distance matching,13,35444,0.145,-7.002,7.841,right within 10%,7.076,-20.61,26.33,35478
+weighting on tenths,test,target weighting,13,35444,0.3478,-6.323,7.494,right within 10%,6.302,-18.48,23.53,35478
+weighting on distance only,test,leave one out,13,35444,-3.406,-9.672,3.294,right within 10%,6.211,-21.28,18.52,35478
+weighting on distance only,test,leave three out,13,35444,9.52,2.97,16.49,too gloomy,5.487,-8.666,31.33,35478
+weighting on distance only,test,200 km blocks,13,35444,29.64,13.48,48.11,too gloomy,13.79,-17.26,103.1,35478
+weighting on distance only,test,distance matching,13,35444,0.145,-7.002,7.841,right within 10%,7.076,-20.61,26.33,35478
+weighting on distance only,test,target weighting,13,35444,-1.285,-8.134,6.075,right within 10%,6.792,-21.04,23.41,35478
+blocks moved by half a block,test,leave one out,13,35444,-3.406,-9.672,3.294,right within 10%,6.211,-21.28,18.52,35478
+blocks moved by half a block,test,leave three out,13,35444,9.52,2.97,16.49,too gloomy,5.487,-8.666,31.33,35478
+blocks moved by half a block,test,200 km blocks,13,35444,28.46,12.58,46.58,too gloomy,13.71,-17.8,100.8,35478
+blocks moved by half a block,test,distance matching,13,35444,0.145,-7.002,7.841,right within 10%,7.076,-20.61,26.33,35478
+blocks moved by half a block,test,target weighting,13,35444,-0.2529,-6.887,6.854,right within 10%,6.382,-19.16,23.08,35478
+variance over 1-degree cells (3),test,leave one out,13,35444,-3.408,-10.19,3.884,right within 10%,7.055,-23.35,21.73,35478
+variance over 1-degree cells (3),test,leave three out,13,35444,9.104,2.242,16.43,too gloomy,6.051,-10.6,33.15,35478
+variance over 1-degree cells (3),test,200 km blocks,13,35444,28.96,12.01,48.47,too gloomy,15.2,-21.25,111.2,35478
+variance over 1-degree cells (3),test,distance matching,13,35444,0.1394,-7.495,8.404,right within 10%,7.887,-22.62,29.6,35478
+variance over 1-degree cells (3),test,target weighting,13,35444,-0.2978,-7.409,7.36,right within 10%,7.137,-21.11,26,35478
+variance over 1-degree cells (3),look-alikes,new vs remote,11,19350,2.094,-2.769,7.2,same,3.611,-9.185,14.77,35478
+variance over 1-degree cells (3),look-alikes,new vs hidden,11,19350,-0.03892,-5.265,5.475,same,3.828,-11.78,13.27,35478
+variance over 1-degree cells (3),look-alikes,remote vs hidden,11,19350,-2.657,-5.463,0.2315,same,1.142,-6.931,1.813,35478
+variance over 6-degree cells,test,leave one out,13,35444,-3.466,-10.13,3.697,right within 10%,6.728,-22.63,20.44,35478
+variance over 6-degree cells,test,leave three out,13,35444,9.265,2.368,16.63,too gloomy,5.841,-9.926,32.55,35478
+variance over 6-degree cells,test,200 km blocks,13,35444,28.37,10.76,48.79,too gloomy,15.53,-22.53,112.7,35478
+variance over 6-degree cells,test,distance matching,13,35444,0.1305,-7.217,8.06,right within 10%,7.339,-21.29,27.38,35478
+variance over 6-degree cells,test,target weighting,13,35444,-0.2184,-7.578,7.727,right within 10%,7.432,-21.79,27.31,35478
+variance over 6-degree cells,look-alikes,new vs remote,11,19350,1.082,-4.917,7.459,same,5.251,-14.4,19.36,35478
+variance over 6-degree cells,look-alikes,new vs hidden,11,19350,-2.84,-10.88,5.923,same,8.548,-25.52,26.74,35478
+variance over 6-degree cells,look-alikes,remote vs hidden,11,19350,-3.929,-10.74,3.402,same,7.233,-23.29,20.32,35478
+countries with 10 new stations (20),test,leave one out,14,35460,-3.752,-10.07,3.007,right within 10%,6.498,-21.99,18.75,35478
+countries with 10 new stations (20),test,leave three out,14,35460,9.161,2.467,16.29,too gloomy,5.854,-9.725,32,35478
+countries with 10 new stations (20),test,200 km blocks,14,35460,26.42,8.665,47.08,too gloomy,16.77,-25.93,115.8,35478
+countries with 10 new stations (20),test,distance matching,14,35460,-0.1644,-7.139,7.334,right within 10%,7.076,-20.54,25.44,35478
+countries with 10 new stations (20),test,target weighting,14,35460,-0.7857,-8.067,7.072,right within 10%,7.542,-22.19,26.51,35478
+countries with 10 new stations (20),look-alikes,new vs remote,11,19350,1.993,-2.823,7.047,same,3.724,-9.532,14.99,35478
+countries with 10 new stations (20),look-alikes,new vs hidden,11,19350,0.02451,-4.733,5.02,same,3.527,-10.83,12.2,35478
+countries with 10 new stations (20),look-alikes,remote vs hidden,11,19350,-2.651,-5.855,0.6613,same,1.722,-8.413,3.473,35478
+countries with 100 new stations,test,leave one out,10,35251,-2.586,-9.541,4.904,right within 10%,6.157,-21.85,21.42,35478
+countries with 100 new stations,test,leave three out,10,35251,10.07,3.221,17.37,too gloomy,5.064,-8.284,32.09,35478
+countries with 100 new stations,test,200 km blocks,10,35251,34.71,23.44,47,too gloomy,6.729,5.636,71.78,35478
+countries with 100 new stations,test,distance matching,10,35251,0.8296,-7.52,9.933,right within 10%,7.47,-22.73,31.57,35478
+countries with 100 new stations,test,target weighting,10,35251,-0.1979,-7.662,7.87,right within 10%,6.504,-20.9,25.93,35478
+countries with 100 new stations,look-alikes,new vs remote,10,19317,1.747,-3.356,7.12,same,3.929,-10.63,15.85,35478
+countries with 100 new stations,look-alikes,new vs hidden,10,19317,-0.1447,-5.63,5.66,same,4.289,-13.34,15.07,35478
+countries with 100 new stations,look-alikes,remote vs hidden,10,19317,-2.705,-5.468,0.139,same,0.9784,-6.689,1.449,35478
+one twin of each kind (3),test,leave one out,13,35444,-3.406,-9.672,3.294,right within 10%,6.211,-21.28,18.52,35478
+one twin of each kind (3),test,leave three out,13,35444,9.52,2.97,16.49,too gloomy,5.487,-8.666,31.33,35478
+one twin of each kind (3),test,200 km blocks,13,35444,29.64,13.48,48.11,too gloomy,13.79,-17.26,103.1,35478
+one twin of each kind (3),test,distance matching,13,35444,0.145,-7.002,7.841,right within 10%,7.076,-20.61,26.33,35478
+one twin of each kind (3),test,target weighting,13,35444,-0.2529,-6.887,6.854,right within 10%,6.382,-19.16,23.08,35478
+one twin of each kind (3),look-alikes,new vs remote,12,25009,-0.7935,-6.871,5.681,same,5.521,-16.39,17.71,35478
+one twin of each kind (3),look-alikes,new vs hidden,12,25009,-0.6242,-7.988,7.329,same,6.73,-19.32,22.41,35478
+one twin of each kind (3),look-alikes,remote vs hidden,12,25009,0.2316,-3.196,3.781,same,1.343,-4.881,5.619,35478
+ten twins,test,leave one out,13,35444,-3.406,-9.672,3.294,right within 10%,6.211,-21.28,18.52,35478
+ten twins,test,leave three out,13,35444,9.52,2.97,16.49,too gloomy,5.487,-8.666,31.33,35478
+ten twins,test,200 km blocks,13,35444,29.64,13.48,48.11,too gloomy,13.79,-17.26,103.1,35478
+ten twins,test,distance matching,13,35444,0.145,-7.002,7.841,right within 10%,7.076,-20.61,26.33,35478
+ten twins,test,target weighting,13,35444,-0.2529,-6.887,6.854,right within 10%,6.382,-19.16,23.08,35478
+ten twins,look-alikes,new vs remote,11,11625,0.74,-7.815,10.09,same,8.803,-23.38,32.46,35478
+ten twins,look-alikes,new vs hidden,11,11625,-3.768,-12.83,6.231,unclear,9.587,-28.63,29.75,35478
+ten twins,look-alikes,remote vs hidden,11,11625,-3.603,-7.999,1.003,same,3.868,-14.77,9.023,35478
+twins within 250 km (500),test,leave one out,13,35444,-3.406,-9.672,3.294,right within 10%,6.211,-21.28,18.52,35478
+twins within 250 km (500),test,leave three out,13,35444,9.52,2.97,16.49,too gloomy,5.487,-8.666,31.33,35478
+twins within 250 km (500),test,200 km blocks,13,35444,29.64,13.48,48.11,too gloomy,13.79,-17.26,103.1,35478
+twins within 250 km (500),test,distance matching,13,35444,0.145,-7.002,7.841,right within 10%,7.076,-20.61,26.33,35478
+twins within 250 km (500),test,target weighting,13,35444,-0.2529,-6.887,6.854,right within 10%,6.382,-19.16,23.08,35478
+twins within 250 km (500),look-alikes,new vs remote,11,13868,2.032,-3.876,8.304,same,4.974,-12.89,19.51,35478
+twins within 250 km (500),look-alikes,new vs hidden,11,13868,-1.904,-8.594,5.276,same,5.957,-18.8,18.51,35478
+twins within 250 km (500),look-alikes,remote vs hidden,11,13868,-4.286,-6.709,-1.799,different by less than 10%,0,-6.762,-1.744,35478
+calipers doubled,test,leave one out,13,35444,-3.406,-9.672,3.294,right within 10%,6.211,-21.28,18.52,35478
+calipers doubled,test,leave three out,13,35444,9.52,2.97,16.49,too gloomy,5.487,-8.666,31.33,35478
+calipers doubled,test,200 km blocks,13,35444,29.64,13.48,48.11,too gloomy,13.79,-17.26,103.1,35478
+calipers doubled,test,distance matching,13,35444,0.145,-7.002,7.841,right within 10%,7.076,-20.61,26.33,35478
+calipers doubled,test,target weighting,13,35444,-0.2529,-6.887,6.854,right within 10%,6.382,-19.16,23.08,35478
+calipers doubled,look-alikes,new vs remote,12,29725,1.212,-3.646,6.315,same,4.298,-11.4,15.62,35478
+calipers doubled,look-alikes,new vs hidden,12,29725,-0.8593,-7.623,6.4,same,6.579,-19,21.34,35478
+calipers doubled,look-alikes,remote vs hidden,12,29725,-1.273,-6.868,4.657,same,5.436,-16.45,16.66,35478

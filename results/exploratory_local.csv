@@ -1,0 +1,5 @@
+promise,all_gap,all_low,all_high,all_spread,remote_gap,remote_low,remote_high,remote_spread,promised_top_to_bottom,real_top_to_bottom,better_countries,gain
+one number,-3.66,-10.35,3.525,5.023,-28.29,-43.01,-9.777,20.98,1.005,,0,0
+uncertainty,-0.3487,-8.514,8.545,7.37,0.2302,-18.3,22.96,18.16,1.8,1.752,11,0.0246
+nearby errors,-4.761,-9.69,0.4366,4.82,-17.96,-28.65,-5.679,11.8,2.818,2.427,13,0.04274
+both,-1.592,-6.579,3.661,4.708,1.061,-10.02,13.51,9.056,3.181,2.595,13,0.05565

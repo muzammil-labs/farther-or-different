@@ -1,0 +1,19 @@
+use,test,countries,inside,half,lowest,width
+all,leave one out,13,87.65,2.476,75.68,0.3291
+all,leave three out,13,90.49,2.868,75.68,0.3746
+all,200 km blocks,13,93.54,3.549,75.68,0.4405
+all,distance matching,13,88.59,2.538,75.68,0.3388
+all,target weighting,13,88.91,2.527,75.68,0.3446
+all,"leave one out, corrected",13,88.56,2.593,75.68,0.3398
+remote,leave one out,11,80.11,4.905,69.95,0.3121
+remote,leave three out,11,84.59,4.679,75.98,0.3513
+remote,200 km blocks,11,89.19,4.074,79.17,0.425
+remote,distance matching,11,89.48,3.279,81.82,0.4266
+remote,target weighting,11,87.86,3.34,79.17,0.4474
+remote,"leave one out, corrected",11,88.27,2.906,83.12,0.4308
+area,leave one out,13,85.7,2.397,77.28,0.3291
+area,leave three out,13,89.05,1.925,82.92,0.3746
+area,200 km blocks,13,92.87,2.112,85.94,0.4405
+area,distance matching,13,87.99,1.551,84.73,0.3575
+area,target weighting,13,87.43,1.867,81.53,0.3439
+area,"leave one out, corrected",13,88.95,1.398,86.02,0.3568
