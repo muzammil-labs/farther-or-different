@@ -9,7 +9,9 @@ It makes a map by kriging, hides 1 to 20 stations at a time and looks at two thi
 says it is at the hidden stations and at the targets. If the map is as uncertain at the targets as at the hidden stations, a test's
 promise can be used as it is. If not, the promise is off by that factor, and it is corrected. The variogram behind the stated uncertainty
 is the one that foretells the errors of the hidden stations best. No value from the targets is needed.
-The method is exploratory. It was found on yearly rain at 35,478 stations (Section 4 of the paper) and has not been tested elsewhere.
+The method was found on yearly rain at 35,478 stations. In 2024 and 2025, two years read later, the same method in the code of the study promised
+3% too little at the most remote new stations, where leave one out promised 42% too little (design/run_d/RESULTS-D.md). It has not been tested on
+other quantities.
 On made-up maps the expected error is right on average with 200 stations or more. With 40 it is about 5% too low, where leave one out is
 19% too low. The check that it prints is rough with fewer than about 200 stations."""
 import argparse

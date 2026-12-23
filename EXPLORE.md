@@ -118,4 +118,7 @@ What it still holds against the paper: one quantity, one kind of map, and everyt
 
 ## 6. What would confirm it
 
-Yearly mean temperature, with predictions made public first. The draft is `design/run_c/PREREGISTRATION-C.md`. No temperature value has been read. The station lists alone show that temperature should not simply repeat rain: old thermometers lie about as far apart as the gauged area lies from them, so leave one out should be right there, and not 13% too hopeful as on rain.
+Data that had no part in finding it, with the rules made public first.
+
+- **Rain of 2024 and 2025** ([RESULTS-D.md](design/run_d/RESULTS-D.md)): done on 24 December 2026. The ratio held at 3,359 new stations. At the most remote places it foretold a gap of 39%, and 42% was found. Errors grew faster than it says.
+- **Yearly mean temperature** (`design/run_c/PREREGISTRATION-C.md`): the promises are saved, and the true errors are still sealed. The station lists alone show that temperature should not simply repeat rain: old thermometers lie about as far apart as the gauged area lies from them, so leave one out should be right there, and not 13% too hopeful as on rain.

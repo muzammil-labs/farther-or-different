@@ -26,6 +26,7 @@ For whoever carries it out. `PREREGISTRATION-C.md` decides what is done. This fi
 | `rehearse_gate.py` | How often the placebo gate would stop a sound study: 1 time in 300 |
 | `dress.py` | The whole run on made-up temperature in a copy of the repository |
 | `placebo_again.py` | The placebo drawn 40 times ([Amendment 1](AMENDMENT-C1.md)) |
+| `recount.py` | A separate recount that shares no code with the study. Before the opening it gave the same 174 waves, promises and foretold gaps |
 | `tests/` | `pytest temperature/tests`. Never together with `tests/`, because the modules have the same names |
 
 Four ways in which the two studies could have mixed are closed and tested: the folders of `totals.py` are its own wherever it is started, the two test suites run apart, no module of the rain study is imported, and the seal has a git tag of its own (`run-c-frozen`).
@@ -69,6 +70,7 @@ python temperature/explore/three_uses.py
 python temperature/explore/variograms.py
 python temperature/explore/other_rules.py
 python temperature/verdicts.py
+python temperature/recount.py --opened
 ```
 
 `main.py` checks the gate, that everything is committed, and all checksums, and then opens the seal. `verdicts.py` stops if the foretold gaps are not the saved ones, and prints the reading. Report every result, wanted or not, and stop. No push, no paper text.

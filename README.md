@@ -6,6 +6,8 @@
 
 **After the opening** ([EXPLORE.md](EXPLORE.md), exploratory): which test is right depends on where the map is used. On average, one ratio says so in advance: how uncertain the map says it is at the hidden stations, compared with the places of use. A paper is in preparation. Nothing here is peer reviewed.
 
+**Tested on years not read before** ([RESULTS-D.md](design/run_d/RESULTS-D.md)): the ratio was found after the opening, so its rules were made public before the rain of 2024 and 2025 was read. At the most remote places leave one out was foretold to be 39% too hopeful, and it was 42%. All three predictions held. Errors grew faster than the ratio says (power 1.31 instead of 1), and nearly all of these gauges are in the United States.
+
 Maps are made from stations and used at places without stations. To say how wrong a map is there, people hide stations and predict them from the rest. Five such tests are in use, and they can disagree. Here each test first writes down the error it promises at places where stations opened later. Then the true error is opened.
 
 ![What five tests promise against the real error, for three uses of the map](figures/paper_1_three_uses.png)
