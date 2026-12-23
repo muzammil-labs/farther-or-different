@@ -1,0 +1,9 @@
+twin,measure,difference
+remote,1st neighbour,-0.0005
+remote,3rd neighbour,0.0013
+remote,8th neighbour,-0.0035
+remote,one-sidedness,-0.0273
+hidden,1st neighbour,0.0289
+hidden,3rd neighbour,-0.0019
+hidden,8th neighbour,-0.0208
+hidden,one-sidedness,-0.0188

@@ -1,0 +1,16 @@
+country,waves,new,cells,matched,matched_cells,tests,groups
+US,70,35330,180,22072,133,True,True
+AS,36,34491,106,23693,90,True,True
+BR,26,7847,104,5181,61,True,True
+IN,17,7159,53,5151,43,True,True
+CA,43,6638,171,1834,61,True,True
+MX,25,6138,38,3841,35,True,True
+SW,21,2760,19,2081,17,True,True
+GM,18,1880,12,1446,12,True,True
+SF,14,1251,22,600,18,True,True
+FI,7,618,17,396,13,True,True
+RS,4,457,191,81,53,True,True
+NO,5,266,21,126,12,True,True
+NL,2,123,4,103,3,False,False
+KZ,1,35,26,4,4,True,False
+CH,1,29,25,4,4,True,False
