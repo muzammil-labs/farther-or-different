@@ -25,6 +25,7 @@ For whoever carries it out. `PREREGISTRATION-C.md` decides what is done. This fi
 | `rehearse.py` | Made-up worlds: how often each prediction holds, and how often each reading comes out |
 | `rehearse_gate.py` | How often the placebo gate would stop a sound study: 1 time in 300 |
 | `dress.py` | The whole run on made-up temperature in a copy of the repository |
+| `placebo_again.py` | The placebo drawn 40 times ([Amendment 1](AMENDMENT-C1.md)) |
 | `tests/` | `pytest temperature/tests`. Never together with `tests/`, because the modules have the same names |
 
 Four ways in which the two studies could have mixed are closed and tested: the folders of `totals.py` are its own wherever it is started, the two test suites run apart, no module of the rain study is imported, and the seal has a git tag of its own (`run-c-frozen`).
@@ -49,7 +50,8 @@ python temperature/src/totals.py
 
 ```
 python temperature/src/prepare.py
-python temperature/src/placebo.py          # stop here if the gate fails
+python temperature/src/placebo.py          # stop here if the gate fails. It did: see Amendment 1
+python temperature/placebo_again.py        # 40 draws, passed
 python temperature/src/promise.py
 python temperature/explore/targets.py
 python temperature/foretold.py

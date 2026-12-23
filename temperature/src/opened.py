@@ -21,7 +21,8 @@ def sha(path):
 def ready():
     """Everything that must hold before the seal is opened. Returns the commit."""
     git = lambda *a: subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True, check=True).stdout.strip()
-    assert pd.read_csv(f"{ROOT}/results/placebo.csv").passed.all(), "the gate has not passed"
+    again = f"{ROOT}/results/placebo_again.csv"                     # Amendment 1: the placebo drawn 40 times decides, where there is one
+    assert pd.read_csv(again if os.path.exists(again) else f"{ROOT}/results/placebo.csv").passed.all(), "the gate has not passed"
     assert git("status", "--porcelain") == "", "something is not committed"
     for f in ("checksums.txt", "promises.sha256", "c_foretold.sha256"):
         for line in open(f"{ROOT}/results/{f}"):

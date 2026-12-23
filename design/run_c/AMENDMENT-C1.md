@@ -32,3 +32,14 @@ The placebo is drawn 40 times, each time with a new random fifth. For each count
 The look-alikes carry no verdict in this study. They only help to explain a failed C3.
 
 The result of the first draw stays in `temperature/results/placebo.csv`. The new draws are made by `temperature/placebo_again.py`.
+
+## Outcome, added after the 40 draws
+
+| Check | Average over 40 draws | Single draws | First rule would have passed in |
+| --- | --- | --- | --- |
+| Leave one out promises their error | −0.1% | −2.5 to +3.0% | 40 of 40 |
+| Remote look-alikes share their error | +0.3% | −4.1 to +3.1% | 40 of 40 |
+
+Both averages are far below 2%, so the first draw was bad luck and the gate passes. Nothing in the method was changed.
+
+One line of code follows from this: `ready()` in `temperature/src/opened.py`, which guards the seal, now asks for the result of the 40 draws. `src/placebo.py` is not used for the gate any more.

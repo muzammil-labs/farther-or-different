@@ -22,7 +22,7 @@ Left: every year under the same rules. Only 2024 and 2025 had no part in finding
 
 ## What is not as foretold
 
-- **Errors grew faster than the ratio says.** The interval for the power leaves out 1. All six years of this kind since 2014 lie above 1 (1.12, 1.26, 1.18, 1.11, 1.29, 1.35). So in this network the ratio corrects a little too little at the most isolated places.
+- **Errors grew faster than the ratio says.** The interval for the power leaves out 1. All six years under these rules lie above 1 (1.12, 1.26, 1.18, 1.11, 1.29, 1.35). So in this network the ratio corrects a little too little at the most isolated places.
 - **The level is not exact either.** Over all new places together, the corrected promise was 7% too high.
 
 ## Reported without a verdict

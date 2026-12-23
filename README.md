@@ -33,8 +33,8 @@ To see why a test is right or wrong, every new station is also compared with old
 | `checks/` | Three recounts, written apart from the main code |
 | [EXPLORE.md](EXPLORE.md), `explore/` | Everything done after the opening, with its code |
 | [`tool/map_error.py`](tool/map_error.py) | One file: how wrong is your station map where you will use it? |
-| `design/run_c/`, `temperature/` | A pre-registered test of the ratio on yearly temperature: rules, plan, rehearsal and code. No temperature has been read yet |
-| `design/run_d/` | A pre-registered test on rain that has not been read yet: 2024, 2025 and, once it is over, 2026 |
+| `design/run_c/`, `temperature/` | A pre-registered test of the ratio on yearly temperature: rules, [one amendment](design/run_c/AMENDMENT-C1.md), plan, rehearsal and code. The promises are saved, and the true errors are still sealed |
+| [`design/run_d/`](design/run_d/RESULTS-D.md) | A pre-registered test on rain that nobody in this study had read. In 2024 and 2025 the ratio held: 39% foretold, 42% found. 2026 follows in February 2027 |
 | `design/` | Design check on made-up rain, with its results |
 | `data_meta/` | NOAA's station lists of 11 December 2026, and its notes on the files |
 | `tests/` | Checks for leaks, matching, weights and verdicts |

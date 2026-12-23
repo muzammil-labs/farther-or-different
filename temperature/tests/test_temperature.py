@@ -170,6 +170,25 @@ def test_an_interrupted_opening_can_be_finished_and_the_seal_opens_only_once(tmp
         opened.open_seal()
 
 
+def test_the_seal_asks_for_the_forty_draws_of_amendment_1(tmp_path, monkeypatch):
+    import opened
+    git = lambda *a: subprocess.run(["git", "-C", str(tmp_path), "-c", "user.name=t", "-c", "user.email=t", *a], check=True, capture_output=True); git("init", "-q"); (tmp_path / "results").mkdir(); monkeypatch.setattr(opened, "ROOT", str(tmp_path))
+    for f in ("checksums.txt", "promises.sha256", "c_foretold.sha256"):
+        (tmp_path / "results" / f).write_text("")
+    def write(first, again):
+        (tmp_path / "results/placebo.csv").write_text(f"check,passed\na,True\nb,{first}\n"); p = tmp_path / "results/placebo_again.csv"; p.unlink(missing_ok=True)
+        if again is not None:
+            p.write_text(f"check,passed\na,True\nb,{again}\n")
+        git("add", "-A"); git("commit", "-qm", "c", "--allow-empty")
+    for first, again, ok in ((True, None, True), (False, None, False), (False, True, True), (True, False, False)):
+        write(first, again)
+        if ok:
+            assert len(opened.ready()) == 40
+        else:
+            with pytest.raises(AssertionError, match="gate has not passed"):
+                opened.ready()
+
+
 def test_only_the_lists_of_11_december_2026_are_used(tmp_path):
     for f in totals.LISTS:
         (tmp_path / f).write_bytes(gzip.open(f"{RAIN}/data_meta/{f}.gz").read())                                             # the lists in the repository are the right ones
@@ -178,7 +197,7 @@ def test_only_the_lists_of_11_december_2026_are_used(tmp_path):
         totals.our_lists(tmp_path)
 
 
-@pytest.mark.parametrize("script", ["src/totals.py", "src/prepare.py", "src/placebo.py", "src/promise.py", "src/main.py", "explore/targets.py", "explore/three_uses.py", "explore/variograms.py", "explore/other_rules.py", "foretold.py", "verdicts.py", "on_rain.py", "rehearse.py", "rehearse_gate.py", "dress.py"])
+@pytest.mark.parametrize("script", ["src/totals.py", "src/prepare.py", "src/placebo.py", "src/promise.py", "src/main.py", "explore/targets.py", "explore/three_uses.py", "explore/variograms.py", "explore/other_rules.py", "foretold.py", "verdicts.py", "on_rain.py", "rehearse.py", "rehearse_gate.py", "placebo_again.py", "dress.py"])
 def test_every_script_finds_its_modules_from_anywhere(script, tmp_path):
     """Also where Python does not look beside the script (PYTHONSAFEPATH)."""
     code = f"import importlib.util as u; s = u.spec_from_file_location('script', {f'{ROOT}/{script}'!r}); m = u.module_from_spec(s); s.loader.exec_module(m)"; p = subprocess.run([sys.executable, "-c", code], cwd=tmp_path, env=dict(os.environ, PYTHONSAFEPATH="1"), capture_output=True, text=True); assert p.returncode == 0, p.stderr[-600:]
