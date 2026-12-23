@@ -32,7 +32,7 @@ All waves together, promise against the real error, with 90% intervals (`tempera
 | --- | --- | --- |
 | Leave one out as it is | −31% (−40 to −21) | −9% (−13 to −5) |
 | Leave one out with the ratio | −12% (−20 to −3) | −7% (−11 to −3) |
-| Combined way: errors of the 30 nearest hidden stations, with the ratio | −7% (−15 to 0) | −5% (−9 to −1) |
+| Combined way: errors of the 30 nearest hidden stations, with the ratio | −7% (−15 to +1) | −5% (−9 to −1) |
 
 ## Averages over countries, without a verdict
 
