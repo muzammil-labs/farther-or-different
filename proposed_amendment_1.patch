@@ -1,0 +1,24 @@
+--- a/src/geometry.py
++++ b/src/geometry.py
+@@ -60,16 +60,14 @@
+     if kind == "placebo":
+         new = rng.choice(old, len(old) // 5, replace=False)
+         return np.setdiff1d(old, new), new
+-    shut = np.where((f <= T) & (l >= T - 1) & (l <= T + 4))[0]
+-    moved = np.zeros(len(new), bool); back = moved.copy()
+-    if len(shut):
+-        d, i = cKDTree(X[shut]).query(X[new])
+-        moved = (d <= 5.0) & (np.abs(l[shut][i] - f[new]) <= 1)
+-        back = moved & (l[shut][i] < T + 4) & (f[shut][i] <= T - 5)
++    moved, beside, back = np.zeros((3, len(new)), bool)
++    for q, (s, h) in enumerate(zip(new, cKDTree(X).query_ball_point(X[new], 5.0))):
++        h = np.array([j for j in h if f[j] < f[s]], int); ended = np.abs(l[h] - f[s]) <= 1                    # stations that opened earlier; those that closed within a year of this opening
++        moved[q], beside[q] = ended.any(), (np.linalg.norm(X[h] - X[s], axis=1) <= 1.0).any(); back[q] = (ended & (l[h] < T + 4) & (f[h] <= T - 5)).any()
+     if kind == "swap":
+         new = new[back & (cKDTree(X[old]).query(X[new])[0] > 1.0)]
+         return (old, new) if len(new) else None
+-    new = new[~moved & (cKDTree(X[f <= T]).query(X[new])[0] > 1.0)]
++    new = new[~moved & ~beside]
+     return (old, new) if len(new) >= min_new else None
+ 
+ 

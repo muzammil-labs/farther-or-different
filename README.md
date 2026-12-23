@@ -2,7 +2,7 @@
 
 **Five map tests against stations that opened later.** A pre-registered study of yearly rain in 18 countries, 1900 to 2023.
 
-**Status, 23 December 2026:** the design is finished and tested on made-up rain. No rainfall value has been opened.
+**Status, 23 December 2026:** the five tests have made their promises, and the gate passed ([RUN-A.md](RUN-A.md)). The rain at new stations is still sealed.
 
 Maps are made from stations and used at places without stations. To say how wrong a map is there, people hide stations and predict them from the rest. Five such tests are in use, and they can disagree. Here each test first writes down the error it promises at places where stations opened later. Then the true error is opened.
 
@@ -19,6 +19,9 @@ To see why a test is right or wrong, every new station is also compared with old
 | `src/geometry.py` | Stations, cut-off years and look-alikes, from places and dates only |
 | `src/maptests.py` | The five tests |
 | `src/gap.py` | The map, the comparisons, the average over countries and the verdicts |
+| `src/totals.py`, `prepare.py`, `placebo.py`, `promise.py` | Stages 1 to 5, with `common.py` |
+| `results/` | Counts, balance, placebo and the saved promises |
+| `checks/` | Two independent recounts |
 | `design/` | Design check on made-up rain, with its results |
 | `tests/` | Checks for leaks, matching, weights and verdicts |
 
