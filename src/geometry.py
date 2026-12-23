@@ -14,7 +14,7 @@ NBR, NK = 8, 16                         # neighbours that describe the surroundi
 HIDE = [2, 3, 4, 6, 8, 11, 15, 20, 27, 36, 48, 64, 85, 113, 150, 200]      # stations hidden for a hidden twin, itself included
 CAL_D, CAL_S = 0.20, 0.29               # calipers: log distance, one-sidedness
 SCALE = np.array([1.0, 1.0, 1.0, 0.7])
-TWINS = 3
+TWINS, WITHIN = 3, 500.0                # twins of each kind, and how far away they may be (km)
 
 
 def load_networks(folder):
@@ -24,12 +24,25 @@ def load_networks(folder):
     inv = inv[inv.el == "PRCP"].astype({"lat": float, "lon": float, "first": int, "last": int})
     country = inv.id.str[:2]
     inv["net"] = country + np.where(country.isin(["US", "CA"]), inv.id.str[2], "")
+    z = pd.read_fwf(f"{folder}/ghcnd-stations.txt", colspecs=[(0, 11), (31, 37)], names=["id", "elev"], dtype={"id": str}).set_index("id").elev.astype(float)
+    inv["elev"] = inv.id.map(z.where(z > -900))                          # missing for about a fifth of Australian gauges
     return {k: g.reset_index(drop=True) for k, g in inv.groupby("net")}
 
 
 def xyz(lat, lon):
     a, b = np.radians(np.asarray(lat, float)), np.radians(np.asarray(lon, float))
     return R_EARTH * np.c_[np.cos(a) * np.cos(b), np.cos(a) * np.sin(b), np.sin(a)]
+
+
+def first_of_each_place(X, first, ids, km=1.0):
+    """Where stations of a network lie within 1 km of each other, keep only the first to open."""
+    order = np.argsort(first[ids], kind="stable"); rank = np.empty(len(ids), int); rank[order] = np.arange(len(ids)); keep = np.ones(len(ids), bool)
+    a, b = cKDTree(X[ids]).query_pairs(km, output_type="ndarray").T
+    late, early = np.where(rank[a] > rank[b], a, b), np.where(rank[a] > rank[b], b, a)
+    for q in np.argsort(rank[late], kind="stable"):
+        if keep[early[q]]:
+            keep[late[q]] = False
+    return ids[keep]
 
 
 def split_wave(g, X, T, kind="new", rng=None, valid=None, min_old=MIN_OLD, min_new=MIN_NEW):
@@ -39,7 +52,7 @@ def split_wave(g, X, T, kind="new", rng=None, valid=None, min_old=MIN_OLD, min_n
           placebo   a random fifth of the old stations, played as new"""
     f, l = g["first"].values, g["last"].values
     has = l >= T + 4 if valid is None else valid
-    old = np.where((f <= T) & has)[0]; new = np.where((f > T) & (f <= T + 3) & has)[0]
+    old = first_of_each_place(X, f, np.where((f <= T) & has)[0]); new = np.where((f > T) & (f <= T + 3) & has)[0]
     if len(old) < min_old or len(new) < min_new or len(new) > len(old):
         return None
     if np.bincount(f[new] - T).max() > 2 / 3 * len(new):                # one year holds most openings: an archive starting
@@ -84,17 +97,18 @@ def targets(X, old, new):
     return dict(station=new, geo=surroundings(X[old], X[new], d, i), nbr=old[i], d1=d[:, 0])
 
 
-def twins(L, P, B=TWINS, X=None, within=None):
-    """The B different old stations closest in surroundings and inside the calipers; -1 in the whole row if there are fewer."""
-    out = np.full((len(L["station"]), B), -1)
-    k = min(B * (200 if within else 10), len(P["station"]))
-    _, i = cKDTree(P["geo"] * SCALE).query(L["geo"] * SCALE, k=k)
-    gap = np.abs(P["geo"][i] - L["geo"][:, None])
-    ok = (gap[..., :3].max(-1) <= CAL_D) & (gap[..., 3] <= CAL_S) & (P["station"][i] != L["station"][:, None])
-    if within:
-        ok &= np.linalg.norm(X[P["station"][i]] - X[L["station"]][:, None], axis=2) <= within
-    for j in np.where(ok.sum(1) >= B)[0]:
-        r = i[j][ok[j]]; r = r[np.sort(np.unique(P["station"][r], return_index=True)[1])][:B]
-        if len(r) == B:
-            out[j] = r
+def twins(L, P, X, within=WITHIN, B=TWINS):
+    """The B different old stations closest in surroundings, inside the calipers and `within` km; -1 in the whole row if there are fewer."""
+    n = len(L["station"]); out = np.full((n, B), -1); box = 1 / np.array([CAL_D, CAL_D, CAL_D, CAL_S]); tree = cKDTree(P["geo"] * box)
+    for lo in range(0, n, 500):
+        for j, r in enumerate(tree.query_ball_point(L["geo"][lo:lo + 500] * box, 1.0, p=np.inf), lo):
+            r = np.asarray(r, int); s = P["station"][r]; ok = s != L["station"][j]
+            if within:
+                ok &= ((X[s] - X[L["station"][j]]) ** 2).sum(1) <= within ** 2
+            r = r[ok]
+            if len(r) >= B:
+                r = r[np.argsort((((P["geo"][r] - L["geo"][j]) * SCALE) ** 2).sum(1), kind="stable")]
+                r = r[np.sort(np.unique(P["station"][r], return_index=True)[1])][:B]
+                if len(r) == B:
+                    out[j] = r
     return out

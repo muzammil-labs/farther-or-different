@@ -1,32 +1,40 @@
 # Farther away, or different?
 
-**Which map tests tell the truth at stations that opened later?** A pre-registered study of yearly rain in 18 countries, 1900 to 2023.
+**Five map tests against stations that opened later.** A pre-registered study of yearly rain in 18 countries, 1900 to 2023.
 
 **Status, 23 December 2026:** the design is finished and tested on made-up rain. No rainfall value has been opened.
 
-![A new station, its remote twin and its hidden twin on a real map of Australian rain gauges](design/three_groups_idea.png)
+Maps are made from stations and used at places without stations. To say how wrong a map is there, people hide stations and predict them from the rest. Five such tests are in use, and they can disagree. Here each test first writes down the error it promises at places where stations opened later. Then the true error is opened.
 
-Maps are tested by hiding stations and predicting them from the rest. Some tests also hide a station's neighbours. Others give more weight to stations that are already remote. Both assume that a place nobody has measured is like an old station with the same surroundings. We check that where the truth became known: at stations that opened later.
+![What five tests promise, on made-up rain, if new places are only farther away and if they are also harder to map](design/five_tests_two_truths.png)
+
+To see why a test is right or wrong, every new station is also compared with old look-alikes: some that are already remote, and some whose neighbours are hidden.
+
+![A new station, its remote twin and its hidden twin on a real map of Australian rain gauges](design/three_groups_idea.png)
 
 | File | What it is |
 | --- | --- |
 | [PREREGISTRATION.md](PREREGISTRATION.md) | Question, data, rules and verdicts, fixed before the data are opened |
 | [PLAN.md](PLAN.md) | How it is carried out, stage by stage |
-| `src/geometry.py` | Chooses stations and twins from places and dates |
-| `src/gap.py` | The map, the three gaps and the average over countries |
+| `src/geometry.py` | Stations, cut-off years and look-alikes, from places and dates only |
+| `src/maptests.py` | The five tests |
+| `src/gap.py` | The map, the comparisons, the average over countries and the verdicts |
 | `design/` | Design check on made-up rain, with its results |
-| `tests/` | Checks for leaks, matching and weights |
+| `tests/` | Checks for leaks, matching, weights and verdicts |
 
 ## Run the design check
 
 ```
 pip install numpy pandas scipy pytest
-cd data_meta && curl -O https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-inventory.txt && cd ..
+cd data_meta
+curl -O https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-inventory.txt
+curl -O https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt
+cd ..
 python -m pytest -q
 python design/simulate.py --runs 200
 ```
 
-NOAA updates the station list, so counts can differ slightly from the list of 11 December 2026 used here.
+NOAA updates its lists, so counts can differ slightly from the lists of 11 December 2026 used here.
 
 ## Data, licence and use of AI
 
