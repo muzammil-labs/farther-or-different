@@ -1,0 +1,73 @@
+part,name,country,gap,var,n,cells
+test,leave one out,AS,0.0443127,0.00293893,308,73
+test,leave three out,AS,0.163919,0.00323733,308,73
+test,200 km blocks,AS,0.134641,0.00346195,308,73
+test,distance matching,AS,0.0574471,0.00283826,308,73
+test,target weighting,AS,0.0442294,0.00305529,308,73
+look-alikes,new vs remote,AS,0.151123,0.00820063,39,18
+look-alikes,new vs hidden,AS,0.0864145,0.0193697,39,18
+look-alikes,remote vs hidden,AS,-0.0647082,0.0149499,39,18
+test,leave one out,CA,-0.0284227,0.000452074,2476,165
+test,leave three out,CA,0.0811944,0.000577887,2476,165
+test,200 km blocks,CA,0.0894246,0.000512846,2476,165
+test,distance matching,CA,0.000167579,0.000478017,2476,165
+test,target weighting,CA,-0.019766,0.000409586,2476,165
+look-alikes,new vs remote,CA,0.146467,0.00172207,663,54
+look-alikes,new vs hidden,CA,0.0461034,0.00294652,663,54
+look-alikes,remote vs hidden,CA,-0.100364,0.00175336,663,54
+test,leave one out,CH,-0.0811937,0.0333166,35,30
+test,leave three out,CH,0.0355209,0.029848,35,30
+test,200 km blocks,CH,-0.0535379,0.0358341,35,30
+test,distance matching,CH,-0.00130845,0.0323602,35,30
+test,target weighting,CH,0.220165,0.0441437,35,30
+look-alikes,new vs remote,CH,-0.665195,0.178591,3,2
+look-alikes,new vs hidden,CH,-0.851314,0.207689,3,2
+look-alikes,remote vs hidden,CH,-0.186119,0.0582439,3,2
+test,leave one out,FI,-0.212994,0.0191697,70,13
+test,leave three out,FI,-0.134451,0.0159456,70,13
+test,200 km blocks,FI,-0.106701,0.012629,70,13
+test,distance matching,FI,-0.186183,0.0175656,70,13
+test,target weighting,FI,-0.15419,0.0195219,70,13
+look-alikes,new vs remote,FI,0.19526,0.0462872,28,9
+look-alikes,new vs hidden,FI,0.0605397,0.0180913,28,9
+look-alikes,remote vs hidden,FI,-0.134721,0.0222412,28,9
+test,leave one out,GM,-0.0102501,0.00215543,569,12
+test,leave three out,GM,0.0373131,0.00184831,569,12
+test,200 km blocks,GM,0.129583,0.00258975,569,12
+test,distance matching,GM,-0.00102163,0.00212132,569,12
+test,target weighting,GM,0.0211357,0.00190393,569,12
+look-alikes,new vs remote,GM,0.00890238,0.00221473,401,12
+look-alikes,new vs hidden,GM,-0.0556247,0.00189208,401,12
+look-alikes,remote vs hidden,GM,-0.0645271,0.00143258,401,12
+test,leave one out,MX,-0.0284974,0.000745117,2326,35
+test,leave three out,MX,0.011846,0.000796728,2326,35
+test,200 km blocks,MX,0.0725591,0.000899431,2326,35
+test,distance matching,MX,-0.0205564,0.000756153,2326,35
+test,target weighting,MX,-0.018251,0.000751896,2326,35
+look-alikes,new vs remote,MX,0.0885165,0.00240448,1286,34
+look-alikes,new vs hidden,MX,0.0570136,0.00319198,1286,34
+look-alikes,remote vs hidden,MX,-0.031503,0.00108858,1286,34
+test,leave one out,NO,-0.0579674,0.0521612,17,11
+test,leave three out,NO,0.17934,0.0603525,17,11
+test,200 km blocks,NO,-0.111534,0.051275,17,11
+test,distance matching,NO,-0.0291646,0.0467634,17,11
+test,target weighting,NO,0.0741794,0.0769644,17,11
+look-alikes,new vs remote,NO,-1.18792,0.304057,2,2
+look-alikes,new vs hidden,NO,-1.05963,0.0934588,2,2
+look-alikes,remote vs hidden,NO,0.128291,0.590347,2,2
+test,leave one out,SW,4.72446e-05,0.00518226,198,16
+test,leave three out,SW,0.0404207,0.0055126,198,16
+test,200 km blocks,SW,0.106437,0.00619611,198,16
+test,distance matching,SW,0.0150664,0.00529494,198,16
+test,target weighting,SW,0.064743,0.00370172,198,16
+look-alikes,new vs remote,SW,0.0677561,0.00359013,100,15
+look-alikes,new vs hidden,SW,0.0693345,0.00628853,100,15
+look-alikes,remote vs hidden,SW,0.00157843,0.00455242,100,15
+test,leave one out,US,-0.158985,0.000502449,6970,180
+test,leave three out,US,-0.0740714,0.000531428,6970,180
+test,200 km blocks,US,-0.0294804,0.000662353,6970,180
+test,distance matching,US,-0.13068,0.000476087,6970,180
+test,target weighting,US,-0.111669,0.000529769,6970,180
+look-alikes,new vs remote,US,0.0543464,0.000555421,3074,123
+look-alikes,new vs hidden,US,0.00361359,0.000815432,3074,123
+look-alikes,remote vs hidden,US,-0.0507328,0.00037127,3074,123
