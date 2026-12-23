@@ -19,7 +19,7 @@ Compared with leave one out, the average promise is 13% higher for leave three o
 
 ## What did not go as written
 
-1. **Text and code differ on moves.** Section 4 removes a new station that opened within 1 km of *any* earlier station, or within 5 km of *any* that closed within a year of its opening. The code looks at stations open by T for the first, and only at the *nearest* closed one for the second. It keeps 655 stations (1.8%, or 4.2% in the US) that the text removes. In a trial copy that follows the text, 35,478 new stations remain in the same 278 waves and 13 countries, and no country's promise moves by more than 1.4%. The gate does not depend on this rule. `proposed_amendment_1.patch` holds the change. **It is not applied.**
+1. **Text and code differ on moves.** Section 4 removes a new station that opened within 1 km of *any* earlier station, or within 5 km of *any* that closed within a year of its opening. The code looks at stations open by T for the first, and only at the *nearest* closed one for the second. It keeps 655 stations (1.8%, or 4.2% in the US) that the text removes. In a trial copy that follows the text, 35,478 new stations remain in the same 278 waves and 13 countries, and no country's promise moves by more than 1.4%. The gate does not depend on this rule. **Fixed the same day in [Amendment 1](AMENDMENT-1.md),** before any sealed value was opened. The numbers on this page are those before the fix.
 2. **Multi-day totals that overlap another amount** are left out, so that no rain is counted twice (3,368 of 1,000,862). The text does not say.
 3. **Target weighting fails in one wave of a side check** (section 12.2, Canada 1941, one new station): no old station is like it. That wave should be left out for that test.
 

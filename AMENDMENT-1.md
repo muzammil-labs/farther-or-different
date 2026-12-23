@@ -22,7 +22,9 @@ Stages 2 to 5 were done again. Stage 1 is not affected.
 | New gauges at old places | 1,909 | 2,270 |
 | Largest imbalance between twins and new stations | 0.029 SD | 0.029 SD |
 
-RESULTS
+- All 18 tests pass, one of them new for this rule. Made-up rain still gives the table of section 11 within 1 point.
+- The gate gives the same numbers, because the placebo does not use this rule: −0.4% (95% interval −1.1 to 0.4%) for leave one out, 0.6% (−0.4 to 1.6%) for remote twins.
+- No country's promise moved by more than 1.4%. The promises to be judged are now those with SHA-256 `cf33ad89...` (`results/promises.sha256`). Those of Run A, `356e892c...`, stay in the history.
 
 ## Two details the text leaves open, settled now
 

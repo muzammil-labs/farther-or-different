@@ -2,7 +2,7 @@
 
 **Five map tests against stations that opened later.** A pre-registered study of yearly rain in 18 countries, 1900 to 2023.
 
-**Status, 23 December 2026:** the five tests have made their promises, and the gate passed ([RUN-A.md](RUN-A.md)). The rain at new stations is still sealed.
+**Status, 23 December 2026:** the five tests have made their promises, and the gate passed ([RUN-A.md](RUN-A.md)). One mismatch between text and code was fixed ([Amendment 1](AMENDMENT-1.md)). The rain at new stations is still sealed.
 
 Maps are made from stations and used at places without stations. To say how wrong a map is there, people hide stations and predict them from the rest. Five such tests are in use, and they can disagree. Here each test first writes down the error it promises at places where stations opened later. Then the true error is opened.
 
@@ -15,6 +15,7 @@ To see why a test is right or wrong, every new station is also compared with old
 | File | What it is |
 | --- | --- |
 | [PREREGISTRATION.md](PREREGISTRATION.md) | Question, data, rules and verdicts, fixed before the data are opened |
+| [AMENDMENT-1.md](AMENDMENT-1.md) | The one change since, made before anything sealed was opened |
 | [PLAN.md](PLAN.md) | How it is carried out, stage by stage |
 | `src/geometry.py` | Stations, cut-off years and look-alikes, from places and dates only |
 | `src/maptests.py` | The five tests |
