@@ -26,9 +26,11 @@ After stage 5, stop and report what PLAN.md asks for. Do not start Run B. Do not
 **Run B,** only after the results of Run A were read and approved
 
 ```
-Run B. In /home/claude/farther, check that the gate passed, everything is committed, and the sealed files and the promises match their checksums. If not, stop.
-Then do stages 6 to 8 of PLAN.md in order. Open the sealed files once.
-Report every result, wanted or not, and stop. Do not write paper text. Do not push or publish.
+Yes to three things, in this order, in /home/claude/farther:
+1. Apply proposed_amendment_1.patch to src/geometry.py. Write AMENDMENT-1.md with the date, the reason, and that no sealed value had been opened. Redo stages 2 to 5 of PLAN.md. Stop if a check or the gate fails.
+2. Push all commits to my public GitHub repository muzammil-labs/farther-or-different, so the five promises are public before the truth is opened.
+3. Run B: check the gate and all checksums, then do stages 6 to 8 of PLAN.md in order. Open the sealed files once.
+Report every result, wanted or not, and stop. No paper text. Do not push the results of Run B.
 ```
 
 ## Hard rules
