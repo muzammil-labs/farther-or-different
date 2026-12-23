@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Farther away, or different? Five map-validation methods checked at 35,478 rain stations that opened later: rules, code and results"
+type: software
+authors:
+  - family-names: Muzammil
+    given-names: Mohammed
+    email: mohdmuzammil.dev@gmail.com
+    affiliation: "Lords Institute of Engineering and Technology, Hyderabad"
+version: "1.0"
+repository-code: "https://github.com/muzammil-labs/farther-or-different"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - cross-validation
+  - map validation
+  - spatial prediction
+  - kriging
+  - rain gauges
+  - GHCN-Daily
+  - pre-registration
+abstract: "A pre-registered study of yearly rain, 1900 to 2023. Five methods that say how wrong a map is each promised an error for places where stations opened later. The rules, the code and the promises were public before the real errors there were opened. Leave one out, distance matching and target weighting were right within 10%. Leaving out groups of three promised 10% too much, and blocks of 200 km 30% too much. The repository also holds later, exploratory analyses and a small tool."

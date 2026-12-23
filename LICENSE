@@ -2,7 +2,7 @@ MIT License
 
 Copyright (c) 2026 Mohammed Muzammil
 
-This licence covers the code in this repository (src/, design/ and tests/).
+This licence covers all code in this repository (every .py file, in whatever folder).
 Text, figures and result tables are licensed separately under CC BY 4.0; see LICENSE-CC-BY-4.0.md.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy

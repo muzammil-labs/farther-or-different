@@ -33,8 +33,10 @@ To see why a test is right or wrong, every new station is also compared with old
 | `checks/` | Three recounts, written apart from the main code |
 | [EXPLORE.md](EXPLORE.md), `explore/` | Everything done after the opening, with its code |
 | [`tool/map_error.py`](tool/map_error.py) | One file: how wrong is your station map where you will use it? |
-| `design/run_c/` | Draft of a pre-registration that would test the rule on temperature |
+| `design/run_c/`, `temperature/` | A pre-registered test of the ratio on yearly temperature: rules, plan, rehearsal and code. No temperature has been read yet |
+| `design/run_d/` | A pre-registered test on rain that has not been read yet: 2024, 2025 and, once it is over, 2026 |
 | `design/` | Design check on made-up rain, with its results |
+| `data_meta/` | NOAA's station lists of 11 December 2026, and its notes on the files |
 | `tests/` | Checks for leaks, matching, weights and verdicts |
 
 ## Use the tool
@@ -49,15 +51,13 @@ The first file has columns lon, lat, value. The second has lon, lat: the places 
 
 ```
 pip install -r requirements.txt
-cd data_meta
-curl -O https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-inventory.txt
-curl -O https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt
-cd ..
+gunzip -k data_meta/*.gz
 python -m pytest -q
+python -m pytest -q temperature/tests
 python design/simulate.py --runs 200
 ```
 
-NOAA updates its lists, so counts can differ slightly from the lists of 11 December 2026 used here.
+The station lists are those of 11 December 2026. NOAA updates them every day, so the ones used here are part of the repository.
 
 ## Data, licence and use of AI
 

@@ -118,4 +118,4 @@ What it still holds against the paper: one quantity, one kind of map, and everyt
 
 ## 6. What would confirm it
 
-Yearly mean temperature, with predictions made public first. The draft is `design/run_c/PREREGISTRATION-C.md`. No temperature value has been read.
+Yearly mean temperature, with predictions made public first. The draft is `design/run_c/PREREGISTRATION-C.md`. No temperature value has been read. The station lists alone show that temperature should not simply repeat rain: old thermometers lie about as far apart as the gauged area lies from them, so leave one out should be right there, and not 13% too hopeful as on rain.

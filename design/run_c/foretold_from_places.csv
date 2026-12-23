@@ -1,0 +1,241 @@
+use,test,range_km,nugget,countries,foretold
+opened later,leave one out,150,0.01,11,0.44
+opened later,leave one out,150,0.05,11,0.295
+opened later,leave one out,150,0.1,11,0.176
+opened later,leave one out,150,0.3,11,-0.05
+opened later,leave one out,450,0.01,11,0.287
+opened later,leave one out,450,0.05,11,0.0309
+opened later,leave one out,450,0.1,11,-0.102
+opened later,leave one out,450,0.3,11,-0.248
+opened later,leave one out,1.35e+03,0.01,11,-0.0468
+opened later,leave one out,1.35e+03,0.05,11,-0.32
+opened later,leave one out,1.35e+03,0.1,11,-0.378
+opened later,leave one out,1.35e+03,0.3,11,-0.355
+opened later,leave one out,4.05e+03,0.01,11,-0.331
+opened later,leave one out,4.05e+03,0.05,11,-0.453
+opened later,leave one out,4.05e+03,0.1,11,-0.418
+opened later,leave one out,4.05e+03,0.3,11,-0.325
+opened later,leave three out,150,0.01,11,19.4
+opened later,leave three out,150,0.05,11,16
+opened later,leave three out,150,0.1,11,13
+opened later,leave three out,150,0.3,11,6.28
+opened later,leave three out,450,0.01,11,21.5
+opened later,leave three out,450,0.05,11,14.7
+opened later,leave three out,450,0.1,11,10.5
+opened later,leave three out,450,0.3,11,3.73
+opened later,leave three out,1.35e+03,0.01,11,18.8
+opened later,leave three out,1.35e+03,0.05,11,9.52
+opened later,leave three out,1.35e+03,0.1,11,5.59
+opened later,leave three out,1.35e+03,0.3,11,0.909
+opened later,leave three out,4.05e+03,0.01,11,13.1
+opened later,leave three out,4.05e+03,0.05,11,4.27
+opened later,leave three out,4.05e+03,0.1,11,1.69
+opened later,leave three out,4.05e+03,0.3,11,-0.743
+opened later,200 km blocks,150,0.01,11,31.9
+opened later,200 km blocks,150,0.05,11,26.5
+opened later,200 km blocks,150,0.1,11,21.7
+opened later,200 km blocks,150,0.3,11,11.1
+opened later,200 km blocks,450,0.01,11,32.8
+opened later,200 km blocks,450,0.05,11,22
+opened later,200 km blocks,450,0.1,11,15.4
+opened later,200 km blocks,450,0.3,11,5.99
+opened later,200 km blocks,1.35e+03,0.01,11,27.4
+opened later,200 km blocks,1.35e+03,0.05,11,13
+opened later,200 km blocks,1.35e+03,0.1,11,7.68
+opened later,200 km blocks,1.35e+03,0.3,11,2.28
+opened later,200 km blocks,4.05e+03,0.01,11,18
+opened later,200 km blocks,4.05e+03,0.05,11,5.82
+opened later,200 km blocks,4.05e+03,0.1,11,2.95
+opened later,200 km blocks,4.05e+03,0.3,11,0.646
+opened later,distance matching,150,0.01,11,4.28
+opened later,distance matching,150,0.05,11,3.5
+opened later,distance matching,150,0.1,11,2.81
+opened later,distance matching,150,0.3,11,1.25
+opened later,distance matching,450,0.01,11,4.72
+opened later,distance matching,450,0.05,11,3.2
+opened later,distance matching,450,0.1,11,2.23
+opened later,distance matching,450,0.3,11,0.645
+opened later,distance matching,1.35e+03,0.01,11,4.13
+opened later,distance matching,1.35e+03,0.05,11,2.01
+opened later,distance matching,1.35e+03,0.1,11,1.08
+opened later,distance matching,1.35e+03,0.3,11,-0.0482
+opened later,distance matching,4.05e+03,0.01,11,2.84
+opened later,distance matching,4.05e+03,0.05,11,0.761
+opened later,distance matching,4.05e+03,0.1,11,0.138
+opened later,distance matching,4.05e+03,0.3,11,-0.446
+opened later,target weighting,150,0.01,11,-0.266
+opened later,target weighting,150,0.05,11,-0.274
+opened later,target weighting,150,0.1,11,-0.277
+opened later,target weighting,150,0.3,11,-0.256
+opened later,target weighting,450,0.01,11,-0.514
+opened later,target weighting,450,0.05,11,-0.518
+opened later,target weighting,450,0.1,11,-0.494
+opened later,target weighting,450,0.3,11,-0.377
+opened later,target weighting,1.35e+03,0.01,11,-0.766
+opened later,target weighting,1.35e+03,0.05,11,-0.688
+opened later,target weighting,1.35e+03,0.1,11,-0.586
+opened later,target weighting,1.35e+03,0.3,11,-0.363
+opened later,target weighting,4.05e+03,0.01,11,-0.842
+opened later,target weighting,4.05e+03,0.05,11,-0.602
+opened later,target weighting,4.05e+03,0.1,11,-0.455
+opened later,target weighting,4.05e+03,0.3,11,-0.262
+most remote,leave one out,150,0.01,7,-30.6
+most remote,leave one out,150,0.05,7,-27
+most remote,leave one out,150,0.1,7,-23.4
+most remote,leave one out,150,0.3,7,-14.2
+most remote,leave one out,450,0.01,7,-33.8
+most remote,leave one out,450,0.05,7,-26.5
+most remote,leave one out,450,0.1,7,-21
+most remote,leave one out,450,0.3,7,-10.6
+most remote,leave one out,1.35e+03,0.01,7,-32
+most remote,leave one out,1.35e+03,0.05,7,-20.4
+most remote,leave one out,1.35e+03,0.1,7,-14.4
+most remote,leave one out,1.35e+03,0.3,7,-5.98
+most remote,leave one out,4.05e+03,0.01,7,-25.8
+most remote,leave one out,4.05e+03,0.05,7,-12.6
+most remote,leave one out,4.05e+03,0.1,7,-7.85
+most remote,leave one out,4.05e+03,0.3,7,-2.71
+most remote,leave three out,150,0.01,7,-17.2
+most remote,leave three out,150,0.05,7,-15.5
+most remote,leave three out,150,0.1,7,-13.8
+most remote,leave three out,150,0.3,7,-9.1
+most remote,leave three out,450,0.01,7,-20.3
+most remote,leave three out,450,0.05,7,-16.6
+most remote,leave three out,450,0.1,7,-13.6
+most remote,leave three out,450,0.3,7,-7.7
+most remote,leave three out,1.35e+03,0.01,7,-20.1
+most remote,leave three out,1.35e+03,0.05,7,-13.8
+most remote,leave three out,1.35e+03,0.1,7,-10.2
+most remote,leave three out,1.35e+03,0.3,7,-5.14
+most remote,leave three out,4.05e+03,0.01,7,-17
+most remote,leave three out,4.05e+03,0.05,7,-9.3
+most remote,leave three out,4.05e+03,0.1,7,-6.38
+most remote,leave three out,4.05e+03,0.3,7,-3.15
+most remote,200 km blocks,150,0.01,7,-4.49
+most remote,200 km blocks,150,0.05,7,-4.37
+most remote,200 km blocks,150,0.1,7,-4.17
+most remote,200 km blocks,150,0.3,7,-3.14
+most remote,200 km blocks,450,0.01,7,-8.56
+most remote,200 km blocks,450,0.05,7,-8.01
+most remote,200 km blocks,450,0.1,7,-7.19
+most remote,200 km blocks,450,0.3,7,-4.44
+most remote,200 km blocks,1.35e+03,0.01,7,-10.5
+most remote,200 km blocks,1.35e+03,0.05,7,-8.69
+most remote,200 km blocks,1.35e+03,0.1,7,-6.88
+most remote,200 km blocks,1.35e+03,0.3,7,-3.24
+most remote,200 km blocks,4.05e+03,0.01,7,-10.5
+most remote,200 km blocks,4.05e+03,0.05,7,-6.65
+most remote,200 km blocks,4.05e+03,0.1,7,-4.45
+most remote,200 km blocks,4.05e+03,0.3,7,-1.55
+most remote,distance matching,150,0.01,7,-3.41
+most remote,distance matching,150,0.05,7,-3.27
+most remote,distance matching,150,0.1,7,-3.13
+most remote,distance matching,150,0.3,7,-2.72
+most remote,distance matching,450,0.01,7,-4.49
+most remote,distance matching,450,0.05,7,-4.04
+most remote,distance matching,450,0.1,7,-3.67
+most remote,distance matching,450,0.3,7,-2.9
+most remote,distance matching,1.35e+03,0.01,7,-5.02
+most remote,distance matching,1.35e+03,0.05,7,-4.11
+most remote,distance matching,1.35e+03,0.1,7,-3.57
+most remote,distance matching,1.35e+03,0.3,7,-2.75
+most remote,distance matching,4.05e+03,0.01,7,-4.87
+most remote,distance matching,4.05e+03,0.05,7,-3.63
+most remote,distance matching,4.05e+03,0.1,7,-3.12
+most remote,distance matching,4.05e+03,0.3,7,-2.48
+most remote,target weighting,150,0.01,7,-6.89
+most remote,target weighting,150,0.05,7,-6.08
+most remote,target weighting,150,0.1,7,-5.3
+most remote,target weighting,150,0.3,7,-3.27
+most remote,target weighting,450,0.01,7,-7.48
+most remote,target weighting,450,0.05,7,-5.9
+most remote,target weighting,450,0.1,7,-4.73
+most remote,target weighting,450,0.3,7,-2.52
+most remote,target weighting,1.35e+03,0.01,7,-7.11
+most remote,target weighting,1.35e+03,0.05,7,-4.69
+most remote,target weighting,1.35e+03,0.1,7,-3.43
+most remote,target weighting,1.35e+03,0.3,7,-1.59
+most remote,target weighting,4.05e+03,0.01,7,-5.85
+most remote,target weighting,4.05e+03,0.05,7,-3.1
+most remote,target weighting,4.05e+03,0.1,7,-2.06
+most remote,target weighting,4.05e+03,0.3,7,-0.84
+gauged area,leave one out,150,0.01,11,-1.11
+gauged area,leave one out,150,0.05,11,-0.686
+gauged area,leave one out,150,0.1,11,-0.43
+gauged area,leave one out,150,0.3,11,-0.362
+gauged area,leave one out,450,0.01,11,-0.0741
+gauged area,leave one out,450,0.05,11,0.493
+gauged area,leave one out,450,0.1,11,0.498
+gauged area,leave one out,450,0.3,11,-0.22
+gauged area,leave one out,1.35e+03,0.01,11,0.592
+gauged area,leave one out,1.35e+03,0.05,11,0.648
+gauged area,leave one out,1.35e+03,0.1,11,0.177
+gauged area,leave one out,1.35e+03,0.3,11,-0.785
+gauged area,leave one out,4.05e+03,0.01,11,0.875
+gauged area,leave one out,4.05e+03,0.05,11,-0.0387
+gauged area,leave one out,4.05e+03,0.1,11,-0.597
+gauged area,leave one out,4.05e+03,0.3,11,-1.21
+gauged area,leave three out,150,0.01,11,17.6
+gauged area,leave three out,150,0.05,11,14.9
+gauged area,leave three out,150,0.1,11,12.3
+gauged area,leave three out,150,0.3,11,5.95
+gauged area,leave three out,450,0.01,11,21.1
+gauged area,leave three out,450,0.05,11,15.3
+gauged area,leave three out,450,0.1,11,11.1
+gauged area,leave three out,450,0.3,11,3.76
+gauged area,leave three out,1.35e+03,0.01,11,19.6
+gauged area,leave three out,1.35e+03,0.05,11,10.6
+gauged area,leave three out,1.35e+03,0.1,11,6.18
+gauged area,leave three out,1.35e+03,0.3,11,0.474
+gauged area,leave three out,4.05e+03,0.01,11,14.5
+gauged area,leave three out,4.05e+03,0.05,11,4.7
+gauged area,leave three out,4.05e+03,0.1,11,1.51
+gauged area,leave three out,4.05e+03,0.3,11,-1.62
+gauged area,200 km blocks,150,0.01,11,29.9
+gauged area,200 km blocks,150,0.05,11,25.3
+gauged area,200 km blocks,150,0.1,11,20.9
+gauged area,200 km blocks,150,0.3,11,10.8
+gauged area,200 km blocks,450,0.01,11,32.3
+gauged area,200 km blocks,450,0.05,11,22.6
+gauged area,200 km blocks,450,0.1,11,16.1
+gauged area,200 km blocks,450,0.3,11,6.02
+gauged area,200 km blocks,1.35e+03,0.01,11,28.2
+gauged area,200 km blocks,1.35e+03,0.05,11,14.1
+gauged area,200 km blocks,1.35e+03,0.1,11,8.28
+gauged area,200 km blocks,1.35e+03,0.3,11,1.83
+gauged area,200 km blocks,4.05e+03,0.01,11,19.4
+gauged area,200 km blocks,4.05e+03,0.05,11,6.26
+gauged area,200 km blocks,4.05e+03,0.1,11,2.76
+gauged area,200 km blocks,4.05e+03,0.3,11,-0.243
+gauged area,distance matching,150,0.01,11,4.72
+gauged area,distance matching,150,0.05,11,4.07
+gauged area,distance matching,150,0.1,11,3.39
+gauged area,distance matching,150,0.3,11,1.43
+gauged area,distance matching,450,0.01,11,5.81
+gauged area,distance matching,450,0.05,11,4.36
+gauged area,distance matching,450,0.1,11,3.14
+gauged area,distance matching,450,0.3,11,0.623
+gauged area,distance matching,1.35e+03,0.01,11,5.53
+gauged area,distance matching,1.35e+03,0.05,11,2.92
+gauged area,distance matching,1.35e+03,0.1,11,1.42
+gauged area,distance matching,1.35e+03,0.3,11,-0.631
+gauged area,distance matching,4.05e+03,0.01,11,4.13
+gauged area,distance matching,4.05e+03,0.05,11,0.878
+gauged area,distance matching,4.05e+03,0.1,11,-0.274
+gauged area,distance matching,4.05e+03,0.3,11,-1.39
+gauged area,target weighting,150,0.01,11,-0.543
+gauged area,target weighting,150,0.05,11,-0.444
+gauged area,target weighting,150,0.1,11,-0.407
+gauged area,target weighting,150,0.3,11,-0.518
+gauged area,target weighting,450,0.01,11,-0.368
+gauged area,target weighting,450,0.05,11,-0.257
+gauged area,target weighting,450,0.1,11,-0.314
+gauged area,target weighting,450,0.3,11,-0.628
+gauged area,target weighting,1.35e+03,0.01,11,-0.262
+gauged area,target weighting,1.35e+03,0.05,11,-0.349
+gauged area,target weighting,1.35e+03,0.1,11,-0.535
+gauged area,target weighting,1.35e+03,0.3,11,-0.848
+gauged area,target weighting,4.05e+03,0.01,11,-0.252
+gauged area,target weighting,4.05e+03,0.05,11,-0.619
+gauged area,target weighting,4.05e+03,0.1,11,-0.796
+gauged area,target weighting,4.05e+03,0.3,11,-0.972

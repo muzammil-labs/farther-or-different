@@ -1,0 +1,601 @@
+field,number,draw,check,passed,gap,low,high,countries
+A,0,0,leave one out,True,0.444,-1.76,2.69,11
+A,0,0,remote twins,True,-1.34,-3.27,0.627,8
+A,4,0,leave one out,True,-0.0468,-1.14,1.06,11
+A,4,0,remote twins,True,1.46,-0.264,3.21,8
+A,8,0,leave one out,True,0.781,-0.265,1.84,11
+A,8,0,remote twins,True,-0.516,-2.12,1.11,8
+A,12,0,leave one out,True,0.203,-1.62,2.06,11
+A,12,0,remote twins,True,-0.444,-1.98,1.11,8
+A,16,0,leave one out,True,0.558,-1.56,2.73,11
+A,16,0,remote twins,True,-0.111,-1.73,1.53,8
+A,20,0,leave one out,True,-1.06,-2.17,0.0712,11
+A,20,0,remote twins,True,0.283,-1.48,2.08,8
+A,24,0,leave one out,True,-0.991,-7.63,6.13,11
+A,24,0,remote twins,True,-3.05,-14.3,9.7,8
+A,28,0,leave one out,True,0.336,-2.16,2.9,11
+A,28,0,remote twins,True,0.0309,-7.67,8.37,8
+A,32,0,leave one out,True,-0.132,-1.37,1.12,11
+A,32,0,remote twins,True,0.307,-1.33,1.97,8
+A,36,0,leave one out,True,0.883,-0.342,2.12,11
+A,36,0,remote twins,True,-0.579,-2.47,1.35,8
+A,40,0,leave one out,True,-0.778,-3.1,1.6,11
+A,40,0,remote twins,True,1.57,-1.82,5.07,8
+A,44,0,leave one out,True,-1.59,-7.72,4.94,11
+A,44,0,remote twins,True,1.84,-4.1,8.15,8
+A,48,0,leave one out,True,0.35,-8.93,10.6,11
+A,48,0,remote twins,True,0.126,-2.66,3,8
+A,52,0,leave one out,True,0.0975,-1.15,1.36,11
+A,52,0,remote twins,True,0.73,-1.33,2.83,8
+A,56,0,leave one out,True,0.675,-1.96,3.38,11
+A,56,0,remote twins,True,-1.49,-3.2,0.26,8
+A,60,0,leave one out,True,0.78,-2.65,4.33,11
+A,60,0,remote twins,True,-3.12,-14.2,9.37,8
+A,64,0,leave one out,True,0.524,-0.498,1.56,11
+A,64,0,remote twins,True,-0.565,-2.12,1.02,8
+A,68,0,leave one out,True,0.97,-0.00225,1.95,11
+A,68,0,remote twins,True,-1.42,-8.89,6.66,8
+A,72,0,leave one out,True,0.269,-0.933,1.49,11
+A,72,0,remote twins,True,0.638,-1.17,2.48,8
+A,76,0,leave one out,True,0.0897,-1.04,1.23,11
+A,76,0,remote twins,True,0.251,-1.58,2.11,8
+A,80,0,leave one out,True,-0.048,-1.81,1.75,11
+A,80,0,remote twins,True,0.653,-1.06,2.4,8
+A,84,0,leave one out,True,-0.0312,-1.05,1,11
+A,84,0,remote twins,True,0.857,-0.838,2.58,8
+A,88,0,leave one out,True,-0.669,-5.55,4.47,11
+A,88,0,remote twins,True,0.345,-5.74,6.82,8
+A,92,0,leave one out,True,-0.0594,-1.18,1.07,11
+A,92,0,remote twins,True,-0.714,-2.52,1.13,8
+A,96,0,leave one out,True,0.687,-5,6.72,11
+A,96,0,remote twins,True,-0.109,-1.83,1.64,8
+A,100,0,leave one out,True,0.123,-0.948,1.21,11
+A,100,0,remote twins,True,1.76,-2.29,5.98,8
+A,104,0,leave one out,True,0.569,-3.46,4.77,11
+A,104,0,remote twins,True,3.32,-5.87,13.4,8
+A,108,0,leave one out,True,-0.4,-1.3,0.504,11
+A,108,0,remote twins,True,0.331,-1.19,1.88,8
+A,112,0,leave one out,True,2.39,-2.14,7.12,11
+A,112,0,remote twins,True,1.15,-3.13,5.61,8
+A,116,0,leave one out,True,0.207,-1.17,1.6,11
+A,116,0,remote twins,True,0.00573,-3.2,3.31,8
+A,120,0,leave one out,True,-0.0698,-2.32,2.24,11
+A,120,0,remote twins,True,1.38,-0.166,2.95,8
+A,124,0,leave one out,True,-1.46,-7.12,4.54,11
+A,124,0,remote twins,True,2.35,-9.03,15.1,8
+A,128,0,leave one out,True,0.0254,-1.28,1.35,11
+A,128,0,remote twins,True,1.09,-1.38,3.61,8
+A,132,0,leave one out,True,1.42,-2.65,5.65,11
+A,132,0,remote twins,True,0.0343,-4.49,4.78,8
+A,136,0,leave one out,True,1.43,-0.356,3.26,11
+A,136,0,remote twins,True,0.623,-7.95,9.99,8
+A,140,0,leave one out,True,0.131,-0.995,1.27,11
+A,140,0,remote twins,True,-0.163,-1.95,1.65,8
+A,144,0,leave one out,True,0.55,-2.18,3.36,11
+A,144,0,remote twins,True,-0.228,-3.83,3.51,8
+A,148,0,leave one out,True,-0.566,-1.7,0.579,11
+A,148,0,remote twins,True,0.597,-0.887,2.1,8
+A,152,0,leave one out,True,0.278,-9.46,11.1,11
+A,152,0,remote twins,True,-0.231,-2.39,1.98,8
+A,156,0,leave one out,True,0.906,-1.47,3.35,11
+A,156,0,remote twins,True,-0.87,-4.12,2.49,8
+A,160,0,leave one out,True,1.22,-1.96,4.5,11
+A,160,0,remote twins,True,0.287,-1.39,1.99,8
+A,164,0,leave one out,True,-0.195,-4.38,4.17,11
+A,164,0,remote twins,True,-0.0348,-1.71,1.67,8
+A,168,0,leave one out,True,1.89,-2.93,6.96,11
+A,168,0,remote twins,True,0.125,-3.64,4.04,8
+A,172,0,leave one out,True,1.02,-0.465,2.54,11
+A,172,0,remote twins,True,-0.367,-2.09,1.39,8
+A,176,0,leave one out,True,-0.373,-1.28,0.547,11
+A,176,0,remote twins,True,0.0181,-1.48,1.54,8
+A,180,0,leave one out,True,0.0615,-4.73,5.1,11
+A,180,0,remote twins,True,-1.37,-3.03,0.319,8
+A,184,0,leave one out,True,0.201,-0.792,1.2,11
+A,184,0,remote twins,True,0.772,-11.3,14.5,8
+A,188,0,leave one out,True,0.544,-1.38,2.51,11
+A,188,0,remote twins,True,0.0595,-1.63,1.78,8
+A,192,0,leave one out,True,-0.287,-6.98,6.89,11
+A,192,0,remote twins,True,-2.06,-4.74,0.689,8
+A,196,0,leave one out,True,0.125,-1.05,1.31,11
+A,196,0,remote twins,True,0.445,-5.25,6.49,8
+C,0,0,leave one out,True,0.166,-5.28,5.93,11
+C,0,0,remote twins,True,1.12,-4.24,6.77,8
+C,4,0,leave one out,True,0.0658,-1.15,1.3,11
+C,4,0,remote twins,True,-0.41,-2.52,1.75,8
+C,8,0,leave one out,True,-1,-3.92,2,11
+C,8,0,remote twins,True,-0.257,-2.01,1.53,8
+C,12,0,leave one out,True,-0.166,-1.23,0.909,11
+C,12,0,remote twins,True,-0.972,-3.38,1.5,8
+C,16,0,leave one out,True,1.67,-5.65,9.56,11
+C,16,0,remote twins,True,0.747,-1.3,2.83,8
+C,20,0,leave one out,True,0.863,-0.527,2.27,11
+C,20,0,remote twins,True,-1.51,-3.87,0.912,8
+C,24,0,leave one out,True,-0.259,-3.42,3,11
+C,24,0,remote twins,True,-0.233,-2.01,1.58,8
+C,28,0,leave one out,True,-0.72,-5.22,3.99,11
+C,28,0,remote twins,True,0.253,-2.03,2.59,8
+C,32,0,leave one out,True,0.915,-0.123,1.96,11
+C,32,0,remote twins,True,-1.04,-2.79,0.752,8
+C,36,0,leave one out,True,0.417,-1.72,2.6,11
+C,36,0,remote twins,True,0.528,-1.32,2.41,8
+C,40,0,leave one out,True,1.78,-2.11,5.82,11
+C,40,0,remote twins,True,1.29,-0.442,3.06,8
+C,44,0,leave one out,True,0.944,-0.0101,1.91,11
+C,44,0,remote twins,True,-0.359,-2,1.31,8
+C,48,0,leave one out,True,-0.74,-1.9,0.437,11
+C,48,0,remote twins,True,1.25,-0.906,3.46,8
+D,0,0,leave one out,True,0.15,-1.29,1.61,11
+D,0,0,remote twins,True,-0.202,-1.73,1.35,8
+D,4,0,leave one out,True,0.561,-0.66,1.8,11
+D,4,0,remote twins,True,-1.43,-4.44,1.68,8
+D,8,0,leave one out,True,0.468,-0.734,1.68,11
+D,8,0,remote twins,True,-0.957,-12.3,11.9,8
+D,12,0,leave one out,True,3.39,-1.88,8.95,11
+D,12,0,remote twins,True,-2.32,-11,7.24,8
+D,16,0,leave one out,True,1.17,0.115,2.24,11
+D,16,0,remote twins,True,-1.27,-3.03,0.522,8
+D,20,0,leave one out,True,1.81,-2.85,6.7,11
+D,20,0,remote twins,True,-0.845,-2.51,0.846,8
+D,24,0,leave one out,True,0.176,-0.945,1.31,11
+D,24,0,remote twins,True,0.179,-1.42,1.8,8
+D,28,0,leave one out,True,0.396,-0.666,1.47,11
+D,28,0,remote twins,True,-3.31,-6.96,0.476,8
+D,32,0,leave one out,True,-0.126,-4.12,4.03,11
+D,32,0,remote twins,True,-0.224,-2.13,1.72,8
+D,36,0,leave one out,True,-0.194,-1.36,0.984,11
+D,36,0,remote twins,True,-0.37,-3.89,3.28,8
+D,40,0,leave one out,True,-0.244,-2.75,2.32,11
+D,40,0,remote twins,True,0.187,-1.3,1.7,8
+D,44,0,leave one out,True,-0.406,-1.48,0.679,11
+D,44,0,remote twins,True,-0.0619,-1.54,1.44,8
+D,48,0,leave one out,True,0.331,-1.52,2.22,11
+D,48,0,remote twins,True,0.412,-1.91,2.78,8
+A,1,1,leave one out,True,0.282,-4.5,5.3,10
+A,1,1,remote twins,True,-0.0915,-2.9,2.8,8
+A,5,1,leave one out,True,0.977,-1.55,3.57,10
+A,5,1,remote twins,True,-0.0659,-1.74,1.63,8
+A,9,1,leave one out,True,-0.413,-1.49,0.679,10
+A,9,1,remote twins,True,0.875,-8.99,11.8,8
+A,13,1,leave one out,True,0.0194,-1.09,1.14,10
+A,13,1,remote twins,True,-1.16,-5.28,3.13,8
+A,17,1,leave one out,True,0.329,-3.2,3.98,10
+A,17,1,remote twins,True,1.26,-2.16,4.8,8
+A,21,1,leave one out,True,-0.233,-1.51,1.06,10
+A,21,1,remote twins,True,-0.191,-1.81,1.45,8
+A,25,1,leave one out,True,1.12,-0.0967,2.36,10
+A,25,1,remote twins,True,-1.12,-2.97,0.76,8
+A,29,1,leave one out,True,0.507,-9.61,11.8,10
+A,29,1,remote twins,True,1.75,-7.32,11.7,8
+A,33,1,leave one out,True,4.75,-1.42,11.3,10
+A,33,1,remote twins,True,0.625,-0.725,1.99,8
+A,37,1,leave one out,True,-0.00533,-3.45,3.56,10
+A,37,1,remote twins,True,3.2,-5.87,13.2,8
+A,41,1,leave one out,True,0.307,-2.9,3.62,10
+A,41,1,remote twins,True,0.587,-1.09,2.29,8
+A,45,1,leave one out,True,1.83,-2.51,6.36,10
+A,45,1,remote twins,True,-1.89,-6.18,2.59,8
+A,49,1,leave one out,True,0.175,-0.749,1.11,10
+A,49,1,remote twins,True,-2.39,-9.32,5.07,8
+A,53,1,leave one out,True,0.33,-0.712,1.38,10
+A,53,1,remote twins,True,1.21,-1.97,4.5,8
+A,57,1,leave one out,True,0.848,-1.79,3.56,10
+A,57,1,remote twins,True,0.567,-1.07,2.23,8
+A,61,1,leave one out,True,-0.55,-1.76,0.678,10
+A,61,1,remote twins,True,0.97,-3.64,5.8,8
+A,65,1,leave one out,True,2.56,-2.6,7.99,10
+A,65,1,remote twins,True,-1.76,-3.36,-0.133,8
+A,69,1,leave one out,True,0.5,-0.609,1.62,10
+A,69,1,remote twins,True,-0.996,-4.84,3.01,8
+A,73,1,leave one out,True,0.397,-4.82,5.9,10
+A,73,1,remote twins,True,-0.246,-1.94,1.48,8
+A,77,1,leave one out,True,1.55,-1.97,5.19,10
+A,77,1,remote twins,True,-0.412,-1.84,1.03,8
+A,81,1,leave one out,True,1.46,-7.73,11.6,10
+A,81,1,remote twins,True,-0.738,-8.7,7.92,8
+A,85,1,leave one out,True,0.748,-4.86,6.69,10
+A,85,1,remote twins,True,0.309,-1.33,1.97,8
+A,89,1,leave one out,True,0.0743,-2.79,3.03,10
+A,89,1,remote twins,True,-0.551,-5.89,5.09,8
+A,93,1,leave one out,True,0.751,-5.73,7.68,10
+A,93,1,remote twins,True,-0.491,-2.29,1.35,8
+A,97,1,leave one out,True,-0.135,-1.6,1.35,10
+A,97,1,remote twins,True,1.02,-4.33,6.67,8
+A,101,1,leave one out,True,0.943,-1.84,3.81,10
+A,101,1,remote twins,True,-0.657,-2.48,1.2,8
+A,105,1,leave one out,True,0.0521,-1.03,1.14,10
+A,105,1,remote twins,True,1.15,-0.549,2.89,8
+A,109,1,leave one out,True,1.24,0.236,2.25,10
+A,109,1,remote twins,True,-0.112,-4.5,4.48,8
+A,113,1,leave one out,True,0.29,-3.63,4.37,10
+A,113,1,remote twins,True,0.312,-1.31,1.96,8
+A,117,1,leave one out,True,-0.164,-5.04,4.96,10
+A,117,1,remote twins,True,3.23,-8.08,15.9,8
+A,121,1,leave one out,True,-0.565,-1.71,0.593,10
+A,121,1,remote twins,True,0.205,-1.63,2.07,8
+A,125,1,leave one out,True,-0.352,-2.85,2.21,10
+A,125,1,remote twins,True,-0.0579,-3.47,3.47,8
+A,129,1,leave one out,True,-0.244,-2.26,1.82,10
+A,129,1,remote twins,True,1.52,-0.191,3.27,8
+A,133,1,leave one out,True,0.666,-0.417,1.76,10
+A,133,1,remote twins,True,0.152,-8.39,9.49,8
+A,137,1,leave one out,True,-0.36,-1.41,0.702,10
+A,137,1,remote twins,True,-1.79,-18.7,18.6,8
+A,141,1,leave one out,True,0.597,-0.408,1.61,10
+A,141,1,remote twins,True,-2.08,-7.08,3.19,8
+A,145,1,leave one out,True,0.313,-1.27,1.92,10
+A,145,1,remote twins,True,-0.158,-1.8,1.51,8
+A,149,1,leave one out,True,-0.467,-1.46,0.53,10
+A,149,1,remote twins,True,1.79,-2.38,6.14,8
+A,153,1,leave one out,True,0.75,-3.27,4.94,10
+A,153,1,remote twins,True,0.00346,-2.69,2.77,8
+A,157,1,leave one out,True,0.68,-0.27,1.64,10
+A,157,1,remote twins,True,-0.189,-1.63,1.27,8
+A,161,1,leave one out,True,-0.0498,-1.22,1.14,10
+A,161,1,remote twins,True,0.8,-0.861,2.49,8
+A,165,1,leave one out,True,0.0519,-2.78,2.96,10
+A,165,1,remote twins,True,0.703,-0.947,2.38,8
+A,169,1,leave one out,True,-0.113,-1.17,0.955,10
+A,169,1,remote twins,True,1.2,-0.528,2.97,8
+A,173,1,leave one out,True,0.0519,-1.5,1.63,10
+A,173,1,remote twins,True,2.08,-2.81,7.22,8
+A,177,1,leave one out,True,-0.0927,-1.2,1.03,10
+A,177,1,remote twins,True,-1.09,-2.96,0.812,8
+A,181,1,leave one out,True,0.456,-5.73,7.05,10
+A,181,1,remote twins,True,0.384,-1.43,2.24,8
+A,185,1,leave one out,True,2.12,-0.945,5.28,10
+A,185,1,remote twins,True,-0.177,-1.78,1.45,8
+A,189,1,leave one out,True,-1.1,-2.62,0.439,10
+A,189,1,remote twins,True,-2.54,-11.9,7.76,8
+A,193,1,leave one out,True,-0.146,-1.21,0.932,10
+A,193,1,remote twins,True,0.329,-1.55,2.24,8
+A,197,1,leave one out,True,1.13,-5.44,8.15,10
+A,197,1,remote twins,True,-5.54,-21.9,14.3,8
+C,1,1,leave one out,True,0.469,-0.698,1.65,10
+C,1,1,remote twins,True,-5.99,-15.4,4.51,8
+C,5,1,leave one out,True,-0.177,-1.26,0.922,10
+C,5,1,remote twins,True,-3.63,-17,11.9,8
+C,9,1,leave one out,True,-0.42,-1.52,0.694,10
+C,9,1,remote twins,True,0.0889,-1.92,2.14,8
+C,13,1,leave one out,True,0.942,-0.27,2.17,10
+C,13,1,remote twins,True,-5.62,-17.8,8.35,8
+C,17,1,leave one out,True,-1.05,-7.64,6.02,10
+C,17,1,remote twins,True,1.11,-7.06,10,8
+C,21,1,leave one out,True,-0.32,-1.7,1.08,10
+C,21,1,remote twins,True,0.047,-6.7,7.28,8
+C,25,1,leave one out,True,0.551,-1.7,2.86,10
+C,25,1,remote twins,True,-2.08,-10.1,6.61,8
+C,29,1,leave one out,True,0.982,-2.83,4.94,10
+C,29,1,remote twins,True,-1.24,-7.43,5.37,8
+C,33,1,leave one out,True,0.278,-0.969,1.54,10
+C,33,1,remote twins,True,-0.394,-2.32,1.57,8
+C,37,1,leave one out,True,1.19,-2.36,4.88,10
+C,37,1,remote twins,True,0.0291,-1.85,1.94,8
+C,41,1,leave one out,True,0.633,-0.613,1.9,10
+C,41,1,remote twins,True,-1.68,-4.98,1.73,8
+C,45,1,leave one out,True,-0.153,-1.32,1.03,10
+C,45,1,remote twins,True,0.0251,-1.87,1.96,8
+C,49,1,leave one out,True,1.44,-1.14,4.09,10
+C,49,1,remote twins,True,-2.24,-7.56,3.38,8
+D,1,1,leave one out,True,1.98,-1.11,5.16,10
+D,1,1,remote twins,True,-0.81,-9.7,8.95,8
+D,5,1,leave one out,True,0.543,-1.01,2.12,10
+D,5,1,remote twins,True,1.94,-5.8,10.3,8
+D,9,1,leave one out,True,0.746,-0.394,1.9,10
+D,9,1,remote twins,True,-0.8,-2.67,1.11,8
+D,13,1,leave one out,True,-0.383,-1.39,0.638,10
+D,13,1,remote twins,True,-0.796,-2.49,0.925,8
+D,17,1,leave one out,True,0.142,-0.878,1.17,10
+D,17,1,remote twins,True,-0.244,-1.84,1.38,8
+D,21,1,leave one out,True,0.286,-1.35,1.95,10
+D,21,1,remote twins,True,1.47,-0.323,3.29,8
+D,25,1,leave one out,True,0.824,-1.24,2.93,10
+D,25,1,remote twins,True,-0.295,-2.83,2.3,8
+D,29,1,leave one out,True,-4.94,-13.1,4.02,10
+D,29,1,remote twins,True,6.03,-6.91,20.8,8
+D,33,1,leave one out,True,-0.329,-1.4,0.755,10
+D,33,1,remote twins,True,1.99,-3.5,7.78,8
+D,37,1,leave one out,True,-0.192,-1.85,1.49,10
+D,37,1,remote twins,True,0.46,-2.22,3.21,8
+D,41,1,leave one out,True,0.481,-0.594,1.57,10
+D,41,1,remote twins,True,-0.778,-2.63,1.11,8
+D,45,1,leave one out,True,-0.281,-1.46,0.909,10
+D,45,1,remote twins,True,-0.358,-12.5,13.5,8
+D,49,1,leave one out,True,1.25,-4.08,6.87,10
+D,49,1,remote twins,True,-0.498,-2.12,1.15,8
+A,2,2,leave one out,True,0.758,-0.988,2.54,11
+A,2,2,remote twins,True,0.858,-2.5,4.33,7
+A,6,2,leave one out,True,2.68,-8.98,15.8,11
+A,6,2,remote twins,True,1.05,-3.05,5.33,7
+A,10,2,leave one out,True,-0.758,-1.76,0.258,11
+A,10,2,remote twins,True,0.554,-1.28,2.42,7
+A,14,2,leave one out,True,-1.08,-2.2,0.0485,11
+A,14,2,remote twins,True,-0.0666,-5.37,5.53,7
+A,18,2,leave one out,True,0.102,-1.02,1.24,11
+A,18,2,remote twins,True,-0.115,-2.01,1.81,7
+A,22,2,leave one out,True,0.0405,-0.989,1.08,11
+A,22,2,remote twins,True,0.246,-3.56,4.2,7
+A,26,2,leave one out,True,0.354,-1.56,2.3,11
+A,26,2,remote twins,True,0.175,-1.73,2.11,7
+A,30,2,leave one out,True,-0.216,-1.12,0.7,11
+A,30,2,remote twins,True,0.588,-0.973,2.17,7
+A,34,2,leave one out,True,0.408,-0.769,1.6,11
+A,34,2,remote twins,True,0.362,-1.67,2.44,7
+A,38,2,leave one out,True,0.685,-0.3,1.68,11
+A,38,2,remote twins,True,-0.863,-3.83,2.19,7
+A,42,2,leave one out,True,0.182,-2.12,2.53,11
+A,42,2,remote twins,True,-0.0294,-5.23,5.46,7
+A,46,2,leave one out,True,-0.963,-1.95,0.036,11
+A,46,2,remote twins,True,0.821,-3.3,5.12,7
+A,50,2,leave one out,True,0.715,-0.458,1.9,11
+A,50,2,remote twins,True,0.028,-2.27,2.37,7
+A,54,2,leave one out,True,0.541,-1.87,3.01,11
+A,54,2,remote twins,True,-0.98,-3.01,1.09,7
+A,58,2,leave one out,True,-0.414,-2.97,2.21,11
+A,58,2,remote twins,True,-0.493,-2.14,1.18,7
+A,62,2,leave one out,True,0.425,-2.48,3.41,11
+A,62,2,remote twins,True,0.61,-1.21,2.46,7
+A,66,2,leave one out,True,0.607,-0.542,1.77,11
+A,66,2,remote twins,True,-0.674,-2.39,1.08,7
+A,70,2,leave one out,True,2.49,-4.22,9.68,11
+A,70,2,remote twins,True,-0.018,-3.99,4.12,7
+A,74,2,leave one out,True,-0.744,-1.79,0.314,11
+A,74,2,remote twins,True,1.26,-0.586,3.14,7
+A,78,2,leave one out,True,0.0521,-2.35,2.51,11
+A,78,2,remote twins,True,-2.97,-11.2,5.98,7
+A,82,2,leave one out,True,-0.314,-1.47,0.852,11
+A,82,2,remote twins,True,0.946,-0.887,2.81,7
+A,86,2,leave one out,True,-0.287,-1.34,0.78,11
+A,86,2,remote twins,True,1.28,-3.55,6.34,7
+A,90,2,leave one out,True,0.00736,-0.97,0.994,11
+A,90,2,remote twins,True,-0.564,-4.77,3.83,7
+A,94,2,leave one out,True,1.18,-6.13,9.05,11
+A,94,2,remote twins,True,0.0352,-1.7,1.81,7
+A,98,2,leave one out,True,0.937,-1.01,2.93,11
+A,98,2,remote twins,True,0.518,-0.951,2.01,7
+A,102,2,leave one out,True,2.65,-6.04,12.1,11
+A,102,2,remote twins,True,-0.228,-4.47,4.2,7
+A,106,2,leave one out,True,0.388,-0.636,1.42,11
+A,106,2,remote twins,True,-0.0659,-1.54,1.43,7
+A,110,2,leave one out,True,1.59,-7.37,11.4,11
+A,110,2,remote twins,True,0.326,-1.23,1.91,7
+A,114,2,leave one out,True,-0.507,-2.73,1.76,11
+A,114,2,remote twins,True,1.19,-6.74,9.79,7
+A,118,2,leave one out,True,-0.332,-1.54,0.888,11
+A,118,2,remote twins,True,-0.107,-1.79,1.61,7
+A,122,2,leave one out,True,3.82,-4.57,13,11
+A,122,2,remote twins,True,-1.6,-3.25,0.082,7
+A,126,2,leave one out,True,0.0206,-0.976,1.03,11
+A,126,2,remote twins,True,1.17,-2.72,5.21,7
+A,130,2,leave one out,True,0.339,-0.651,1.34,11
+A,130,2,remote twins,True,-0.274,-1.79,1.26,7
+A,134,2,leave one out,True,-0.3,-1.28,0.691,11
+A,134,2,remote twins,True,0.735,-0.861,2.36,7
+A,138,2,leave one out,True,1.37,0.184,2.57,11
+A,138,2,remote twins,False,-2.14,-3.68,-0.577,7
+A,142,2,leave one out,True,3.52,-6.45,14.6,11
+A,142,2,remote twins,True,-0.255,-1.71,1.22,7
+A,146,2,leave one out,True,-0.21,-1.2,0.793,11
+A,146,2,remote twins,True,-0.565,-2.29,1.19,7
+A,150,2,leave one out,True,0.351,-2.48,3.27,11
+A,150,2,remote twins,True,-0.638,-2.18,0.931,7
+A,154,2,leave one out,True,0.374,-0.678,1.44,11
+A,154,2,remote twins,True,-1.5,-5.04,2.17,7
+A,158,2,leave one out,True,0.647,-4.47,6.03,11
+A,158,2,remote twins,True,1.92,0.18,3.69,7
+A,162,2,leave one out,True,-1.73,-5.24,1.92,11
+A,162,2,remote twins,True,2.66,-4.99,10.9,7
+A,166,2,leave one out,True,0.396,-2.25,3.11,11
+A,166,2,remote twins,True,1.06,-4.87,7.36,7
+A,170,2,leave one out,True,0.254,-1.06,1.59,11
+A,170,2,remote twins,True,-0.912,-2.68,0.886,7
+A,174,2,leave one out,True,0.4,-2,2.86,11
+A,174,2,remote twins,True,-1.1,-11.5,10.5,7
+A,178,2,leave one out,True,0.462,-0.51,1.44,11
+A,178,2,remote twins,True,-1.28,-11,9.46,7
+A,182,2,leave one out,True,0.421,-0.705,1.56,11
+A,182,2,remote twins,True,-0.335,-3.65,3.1,7
+A,186,2,leave one out,True,0.347,-1.02,1.74,11
+A,186,2,remote twins,True,-0.436,-3.54,2.77,7
+A,190,2,leave one out,True,-0.484,-1.53,0.57,11
+A,190,2,remote twins,True,0.175,-1.47,1.85,7
+A,194,2,leave one out,True,-0.574,-3.45,2.39,11
+A,194,2,remote twins,True,0.573,-2.03,3.25,7
+A,198,2,leave one out,True,0.958,-7.21,9.85,11
+A,198,2,remote twins,True,0.341,-1.43,2.15,7
+C,2,2,leave one out,True,-0.457,-1.78,0.884,11
+C,2,2,remote twins,True,-1.97,-8.93,5.52,7
+C,6,2,leave one out,True,0.0664,-1.11,1.26,11
+C,6,2,remote twins,True,-1.35,-3.27,0.62,7
+C,10,2,leave one out,True,0.714,-0.412,1.85,11
+C,10,2,remote twins,True,-2.01,-5.83,1.96,7
+C,14,2,leave one out,True,0.841,-1.23,2.96,11
+C,14,2,remote twins,True,0.183,-1.73,2.14,7
+C,18,2,leave one out,True,0.308,-2.25,2.93,11
+C,18,2,remote twins,True,0.151,-1.76,2.1,7
+C,22,2,leave one out,True,1.42,-7.1,10.7,11
+C,22,2,remote twins,True,1.23,-6.24,9.29,7
+C,26,2,leave one out,True,-1.58,-4.62,1.56,11
+C,26,2,remote twins,True,0.291,-2.45,3.11,7
+C,30,2,leave one out,True,0.495,-0.786,1.79,11
+C,30,2,remote twins,True,0.401,-1.97,2.83,7
+C,34,2,leave one out,True,-0.238,-1.4,0.935,11
+C,34,2,remote twins,True,-0.223,-2.3,1.9,7
+C,38,2,leave one out,True,-0.218,-1.39,0.966,11
+C,38,2,remote twins,True,2.66,-2.06,7.6,7
+C,42,2,leave one out,True,0.976,-1.54,3.55,11
+C,42,2,remote twins,True,-1.86,-7.63,4.28,7
+C,46,2,leave one out,True,0.0459,-1.02,1.13,11
+C,46,2,remote twins,True,0.684,-1.95,3.39,7
+D,2,2,leave one out,True,-0.65,-1.84,0.551,11
+D,2,2,remote twins,True,1.38,-0.429,3.23,7
+D,6,2,leave one out,True,-0.502,-2,1.02,11
+D,6,2,remote twins,True,0.573,-2.64,3.89,7
+D,10,2,leave one out,True,0.764,-0.736,2.29,11
+D,10,2,remote twins,True,-0.831,-5.59,4.17,7
+D,14,2,leave one out,True,5.54,-2.46,14.2,11
+D,14,2,remote twins,True,0.903,-0.947,2.79,7
+D,18,2,leave one out,True,1.32,-7.76,11.3,11
+D,18,2,remote twins,True,-0.403,-2.05,1.28,7
+D,22,2,leave one out,True,0.103,-0.905,1.12,11
+D,22,2,remote twins,True,-0.656,-2.24,0.954,7
+D,26,2,leave one out,True,0.278,-2.65,3.3,11
+D,26,2,remote twins,True,0.981,-2.04,4.09,7
+D,30,2,leave one out,True,2.28,-1.97,6.71,11
+D,30,2,remote twins,True,-1.58,-6.94,4.09,7
+D,34,2,leave one out,True,-0.0106,-1.7,1.7,11
+D,34,2,remote twins,True,-1.22,-2.99,0.578,7
+D,38,2,leave one out,True,0.0876,-0.977,1.16,11
+D,38,2,remote twins,True,-0.000392,-1.82,1.85,7
+D,42,2,leave one out,True,0.0964,-0.877,1.08,11
+D,42,2,remote twins,True,-1.1,-2.8,0.629,7
+D,46,2,leave one out,True,1.34,-5.72,8.93,11
+D,46,2,remote twins,True,0.455,-1.66,2.61,7
+A,3,3,leave one out,True,-0.755,-3.1,1.64,10
+A,3,3,remote twins,True,-0.701,-3.58,2.26,8
+A,7,3,leave one out,True,0.00472,-1.07,1.09,10
+A,7,3,remote twins,True,0.571,-1.18,2.35,8
+A,11,3,leave one out,True,-0.676,-1.78,0.444,10
+A,11,3,remote twins,True,-0.395,-1.85,1.08,8
+A,15,3,leave one out,True,0.865,-0.225,1.97,10
+A,15,3,remote twins,True,-0.901,-2.52,0.742,8
+A,19,3,leave one out,True,-0.225,-1.27,0.832,10
+A,19,3,remote twins,True,-0.241,-1.89,1.44,8
+A,23,3,leave one out,True,0.734,-9.75,12.4,10
+A,23,3,remote twins,True,-1.14,-5.49,3.41,8
+A,27,3,leave one out,True,0.583,-0.896,2.08,10
+A,27,3,remote twins,True,-0.873,-2.52,0.804,8
+A,31,3,leave one out,True,-0.969,-2.1,0.174,10
+A,31,3,remote twins,True,2.45,-0.283,5.26,8
+A,35,3,leave one out,True,-0.267,-1.28,0.759,10
+A,35,3,remote twins,True,0.405,-1.37,2.21,8
+A,39,3,leave one out,True,-1.27,-8.62,6.66,10
+A,39,3,remote twins,True,0.838,-0.871,2.58,8
+A,43,3,leave one out,True,0.333,-2.35,3.09,10
+A,43,3,remote twins,True,0.038,-5.92,6.38,8
+A,47,3,leave one out,True,0.0667,-1.04,1.19,10
+A,47,3,remote twins,True,2.71,-1.08,6.65,8
+A,51,3,leave one out,True,-0.523,-1.6,0.563,10
+A,51,3,remote twins,True,-0.364,-3.55,2.93,8
+A,55,3,leave one out,True,0.368,-0.613,1.36,10
+A,55,3,remote twins,True,-0.636,-3.13,1.93,8
+A,59,3,leave one out,True,0.299,-0.787,1.4,10
+A,59,3,remote twins,True,0.29,-6.49,7.56,8
+A,63,3,leave one out,True,0.225,-0.816,1.28,10
+A,63,3,remote twins,True,-0.204,-1.76,1.37,8
+A,67,3,leave one out,True,3.32,-1.98,8.9,10
+A,67,3,remote twins,True,-3.56,-13.1,7.04,8
+A,71,3,leave one out,True,0.869,-3.49,5.42,10
+A,71,3,remote twins,True,-3.23,-10.7,4.84,8
+A,75,3,leave one out,True,1.31,0.269,2.36,10
+A,75,3,remote twins,True,-0.911,-2.39,0.592,8
+A,79,3,leave one out,True,-2.13,-10.2,6.67,10
+A,79,3,remote twins,True,-0.632,-2.49,1.26,8
+A,83,3,leave one out,True,1.1,-4.07,6.54,10
+A,83,3,remote twins,True,-0.533,-2.12,1.08,8
+A,87,3,leave one out,True,0.0557,-3.52,3.76,10
+A,87,3,remote twins,True,-0.765,-2.32,0.814,8
+A,91,3,leave one out,True,-0.326,-14,15.6,10
+A,91,3,remote twins,True,0.0765,-2.08,2.28,8
+A,95,3,leave one out,True,-0.254,-1.34,0.847,10
+A,95,3,remote twins,True,0.728,-0.958,2.44,8
+A,99,3,leave one out,True,0.422,-3.15,4.12,10
+A,99,3,remote twins,True,0.996,-0.611,2.63,8
+A,103,3,leave one out,True,0.18,-1.42,1.8,10
+A,103,3,remote twins,True,-0.306,-2.06,1.48,8
+A,107,3,leave one out,True,-0.152,-1.34,1.05,10
+A,107,3,remote twins,True,1.77,-8.31,13,8
+A,111,3,leave one out,True,-0.298,-1.36,0.773,10
+A,111,3,remote twins,True,0.726,-1.08,2.57,8
+A,115,3,leave one out,True,-0.552,-1.91,0.829,10
+A,115,3,remote twins,True,1.47,-0.145,3.12,8
+A,119,3,leave one out,True,2.06,-6.16,11,10
+A,119,3,remote twins,True,-0.483,-2.6,1.68,8
+A,123,3,leave one out,True,-0.962,-5.39,3.67,10
+A,123,3,remote twins,True,0.544,-1.24,2.36,8
+A,127,3,leave one out,True,0.257,-1.45,2,10
+A,127,3,remote twins,True,-0.24,-1.85,1.4,8
+A,131,3,leave one out,True,-0.218,-1.18,0.749,10
+A,131,3,remote twins,True,0.3,-1.14,1.76,8
+A,135,3,leave one out,True,-0.351,-2.26,1.6,10
+A,135,3,remote twins,True,0.292,-3.4,4.13,8
+A,139,3,leave one out,True,-0.667,-3.65,2.41,10
+A,139,3,remote twins,True,-1.27,-3.02,0.516,8
+A,143,3,leave one out,True,0.179,-1.34,1.72,10
+A,143,3,remote twins,True,0.753,-4.24,6,8
+A,147,3,leave one out,True,-0.302,-1.36,0.764,10
+A,147,3,remote twins,True,1.53,-7.65,11.6,8
+A,151,3,leave one out,True,-1.86,-7.57,4.2,10
+A,151,3,remote twins,True,0.241,-7.23,8.31,8
+A,155,3,leave one out,True,0.189,-0.837,1.22,10
+A,155,3,remote twins,True,1.13,-1.57,3.9,8
+A,159,3,leave one out,True,0.00263,-1.13,1.15,10
+A,159,3,remote twins,True,0.335,-1.5,2.2,8
+A,163,3,leave one out,True,0.491,-0.63,1.62,10
+A,163,3,remote twins,True,-0.853,-2.55,0.876,8
+A,167,3,leave one out,True,0.171,-0.899,1.25,10
+A,167,3,remote twins,True,1.28,-5.42,8.44,8
+A,171,3,leave one out,True,-0.717,-8.4,7.61,10
+A,171,3,remote twins,True,-0.349,-1.97,1.3,8
+A,175,3,leave one out,True,-0.184,-1.74,1.4,10
+A,175,3,remote twins,True,0.85,-0.738,2.46,8
+A,179,3,leave one out,True,0.0396,-1.04,1.13,10
+A,179,3,remote twins,True,-0.283,-2.65,2.14,8
+A,183,3,leave one out,True,0.616,-0.567,1.81,10
+A,183,3,remote twins,True,-0.104,-1.88,1.71,8
+A,187,3,leave one out,True,0.578,-1.88,3.1,10
+A,187,3,remote twins,True,1.17,-0.468,2.84,8
+A,191,3,leave one out,True,0.808,-0.303,1.93,10
+A,191,3,remote twins,True,-0.326,-1.9,1.27,8
+A,195,3,leave one out,True,3.81,-6.51,15.3,10
+A,195,3,remote twins,True,2.03,-3.49,7.85,8
+A,199,3,leave one out,True,-1.16,-8.82,7.15,10
+A,199,3,remote twins,True,0.318,-1.38,2.04,8
+C,3,3,leave one out,True,-0.552,-4.16,3.19,10
+C,3,3,remote twins,True,0.336,-1.74,2.45,8
+C,7,3,leave one out,True,-0.627,-2.08,0.845,10
+C,7,3,remote twins,True,0.331,-5.93,7.01,8
+C,11,3,leave one out,True,0.0806,-1.04,1.21,10
+C,11,3,remote twins,True,-0.349,-1.87,1.19,8
+C,15,3,leave one out,True,-0.184,-1.25,0.891,10
+C,15,3,remote twins,True,0.117,-1.62,1.88,8
+C,19,3,leave one out,True,-0.992,-2.1,0.124,10
+C,19,3,remote twins,True,1.05,-0.863,3,8
+C,23,3,leave one out,True,-0.603,-3.26,2.13,10
+C,23,3,remote twins,True,-0.731,-4.73,3.44,8
+C,27,3,leave one out,True,-1.98,-11.3,8.36,10
+C,27,3,remote twins,True,-4.58,-9.51,0.617,8
+C,31,3,leave one out,True,0.0971,-1.62,1.85,10
+C,31,3,remote twins,True,-0.508,-2.42,1.44,8
+C,35,3,leave one out,True,-0.935,-2.03,0.176,10
+C,35,3,remote twins,True,2.36,-1.09,5.92,8
+C,39,3,leave one out,True,-0.0414,-1.12,1.05,10
+C,39,3,remote twins,True,-0.162,-1.79,1.49,8
+C,43,3,leave one out,True,0.00368,-1.19,1.21,10
+C,43,3,remote twins,True,1.33,-2.62,5.44,8
+C,47,3,leave one out,True,-0.0763,-1.36,1.22,10
+C,47,3,remote twins,True,0.118,-1.96,2.24,8
+D,3,3,leave one out,True,1.59,-3.09,6.51,10
+D,3,3,remote twins,True,-0.0106,-6.74,7.21,8
+D,7,3,leave one out,True,-0.033,-1.16,1.11,10
+D,7,3,remote twins,True,-0.737,-2.5,1.05,8
+D,11,3,leave one out,True,0.281,-0.887,1.46,10
+D,11,3,remote twins,True,-1.14,-2.87,0.628,8
+D,15,3,leave one out,True,0.292,-0.72,1.31,10
+D,15,3,remote twins,True,-0.233,-2.15,1.72,8
+D,19,3,leave one out,True,-0.242,-1.34,0.867,10
+D,19,3,remote twins,True,0.551,-1.05,2.17,8
+D,23,3,leave one out,True,0.169,-0.839,1.19,10
+D,23,3,remote twins,True,-0.0403,-2.58,2.57,8
+D,27,3,leave one out,True,0.898,-4.73,6.86,10
+D,27,3,remote twins,True,-0.757,-8.95,8.18,8
+D,31,3,leave one out,True,-1.29,-8.6,6.61,10
+D,31,3,remote twins,True,-0.0994,-1.66,1.48,8
+D,35,3,leave one out,True,-0.574,-1.65,0.509,10
+D,35,3,remote twins,True,0.912,-1.29,3.16,8
+D,39,3,leave one out,True,0.489,-0.504,1.49,10
+D,39,3,remote twins,True,-0.178,-3.97,3.76,8
+D,43,3,leave one out,True,1.85,-1.48,5.31,10
+D,43,3,remote twins,True,-0.127,-1.88,1.66,8
+D,47,3,leave one out,True,-0.8,-1.85,0.261,10
+D,47,3,remote twins,True,0.435,-2.4,3.35,8

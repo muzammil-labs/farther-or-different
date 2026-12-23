@@ -1,0 +1,6 @@
+draw,new_stations,waves,with_look_alikes,remote_with_look_alikes,worst_difference,tests_20,tests_10,look_alikes_20,look_alikes_10,most_remote_20,most_remote_10
+1,13613,171,45.9,31.2,0.0378,10,11,6,7,5,5
+2,13313,169,45.4,31.8,0.0385,9,10,6,7,4,6
+3,13551,167,45.7,32.6,0.0382,8,11,6,7,4,5
+4,13400,166,45.4,31.2,0.0392,9,10,6,8,5,6
+5,13407,164,46.2,32.8,0.0364,8,9,6,7,4,6

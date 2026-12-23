@@ -1,0 +1,22 @@
+{
+  "title": "Farther away, or different? Five map-validation methods checked at 35,478 rain stations that opened later: rules, code and results",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Muzammil, Mohammed",
+      "affiliation": "Lords Institute of Engineering and Technology, Hyderabad"
+    }
+  ],
+  "description": "<p>A pre-registered study of yearly rain, 1900 to 2023. Maps are made from stations and used at places without stations. To say how wrong a map is there, people hide stations and predict them from the rest. Here five such methods each promised an error for places where stations opened later. The rules, the code and the promises were public before the real errors there were opened, on 23 December 2026.</p><p>Averaged over 13 countries, leave one out, distance matching and target weighting were right within 10%. Leaving out groups of three promised 10% too much, and blocks of 200 km 30% too much. Everything done after the opening is marked as exploratory: three uses of a map, one ratio that foretells how far each method is off, other published corrections, and a small tool.</p><p>Data: GHCN-Daily of the US National Oceanic and Atmospheric Administration, not redistributed here. Code: MIT. Text, figures and result tables: CC BY 4.0. Not peer reviewed.</p><p>AI use: Claude (Anthropic) helped with the literature search, design, code and text, under the author's direction. The author is responsible for the content.</p>",
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "cross-validation",
+    "map validation",
+    "spatial prediction",
+    "kriging",
+    "rain gauges",
+    "GHCN-Daily",
+    "pre-registration"
+  ]
+}
