@@ -1,0 +1,1391 @@
+country,net,T,new_stations,test,test_stations,promised
+AS,AS,1896,394,leave one out,2115,0.11385
+AS,AS,1896,394,leave three out,2115,0.131552
+AS,AS,1896,394,200 km blocks,2115,0.175227
+AS,AS,1896,394,distance matching,2115,0.114234
+AS,AS,1896,394,target weighting,2115,0.110986
+AS,AS,1899,261,leave one out,2234,0.103201
+AS,AS,1899,261,leave three out,2234,0.118262
+AS,AS,1899,261,200 km blocks,2234,0.161717
+AS,AS,1899,261,distance matching,2234,0.103955
+AS,AS,1899,261,target weighting,2234,0.101899
+AS,AS,1902,243,leave one out,2604,0.10412
+AS,AS,1902,243,leave three out,2604,0.118377
+AS,AS,1902,243,200 km blocks,2604,0.164839
+AS,AS,1902,243,distance matching,2604,0.10425
+AS,AS,1902,243,target weighting,2604,0.104045
+AS,AS,1905,330,leave one out,3000,0.104216
+AS,AS,1905,330,leave three out,3000,0.120351
+AS,AS,1905,330,200 km blocks,3000,0.169359
+AS,AS,1905,330,distance matching,3000,0.107202
+AS,AS,1905,330,target weighting,3000,0.10659
+AS,AS,1908,359,leave one out,3000,0.109497
+AS,AS,1908,359,leave three out,3000,0.125442
+AS,AS,1908,359,200 km blocks,3000,0.177334
+AS,AS,1908,359,distance matching,3000,0.117038
+AS,AS,1908,359,target weighting,3000,0.115268
+AS,AS,1911,504,leave one out,3000,0.118595
+AS,AS,1911,504,leave three out,3000,0.131212
+AS,AS,1911,504,200 km blocks,3000,0.181904
+AS,AS,1911,504,distance matching,3000,0.123078
+AS,AS,1911,504,target weighting,3000,0.125677
+AS,AS,1914,297,leave one out,3000,0.108507
+AS,AS,1914,297,leave three out,3000,0.124406
+AS,AS,1914,297,200 km blocks,3000,0.1812
+AS,AS,1914,297,distance matching,3000,0.11266
+AS,AS,1914,297,target weighting,3000,0.113122
+AS,AS,1917,186,leave one out,3000,0.103959
+AS,AS,1917,186,leave three out,3000,0.11508
+AS,AS,1917,186,200 km blocks,3000,0.15934
+AS,AS,1917,186,distance matching,3000,0.107374
+AS,AS,1917,186,target weighting,3000,0.110065
+AS,AS,1920,206,leave one out,3000,0.110252
+AS,AS,1920,206,leave three out,3000,0.126034
+AS,AS,1920,206,200 km blocks,3000,0.175592
+AS,AS,1920,206,distance matching,3000,0.114095
+AS,AS,1920,206,target weighting,3000,0.119542
+AS,AS,1923,245,leave one out,3000,0.112881
+AS,AS,1923,245,leave three out,3000,0.127852
+AS,AS,1923,245,200 km blocks,3000,0.190037
+AS,AS,1923,245,distance matching,3000,0.115509
+AS,AS,1923,245,target weighting,3000,0.115316
+AS,AS,1926,288,leave one out,3000,0.110509
+AS,AS,1926,288,leave three out,3000,0.124326
+AS,AS,1926,288,200 km blocks,3000,0.179888
+AS,AS,1926,288,distance matching,3000,0.11248
+AS,AS,1926,288,target weighting,3000,0.11473
+AS,AS,1929,195,leave one out,3000,0.109351
+AS,AS,1929,195,leave three out,3000,0.122332
+AS,AS,1929,195,200 km blocks,3000,0.174311
+AS,AS,1929,195,distance matching,3000,0.110561
+AS,AS,1929,195,target weighting,3000,0.112255
+AS,AS,1932,177,leave one out,3000,0.11328
+AS,AS,1932,177,leave three out,3000,0.126935
+AS,AS,1932,177,200 km blocks,3000,0.182136
+AS,AS,1932,177,distance matching,3000,0.117568
+AS,AS,1932,177,target weighting,3000,0.11449
+AS,AS,1935,265,leave one out,3000,0.0997325
+AS,AS,1935,265,leave three out,3000,0.117921
+AS,AS,1935,265,200 km blocks,3000,0.169837
+AS,AS,1935,265,distance matching,3000,0.100179
+AS,AS,1935,265,target weighting,3000,0.0996573
+AS,AS,1938,174,leave one out,3000,0.106651
+AS,AS,1938,174,leave three out,3000,0.121988
+AS,AS,1938,174,200 km blocks,3000,0.177483
+AS,AS,1938,174,distance matching,3000,0.111524
+AS,AS,1938,174,target weighting,3000,0.11336
+AS,AS,1941,90,leave one out,3000,0.106554
+AS,AS,1941,90,leave three out,3000,0.120536
+AS,AS,1941,90,200 km blocks,3000,0.180019
+AS,AS,1941,90,distance matching,3000,0.110245
+AS,AS,1941,90,target weighting,3000,0.103327
+AS,AS,1944,146,leave one out,3000,0.115297
+AS,AS,1944,146,leave three out,3000,0.131736
+AS,AS,1944,146,200 km blocks,3000,0.190088
+AS,AS,1944,146,distance matching,3000,0.11671
+AS,AS,1944,146,target weighting,3000,0.115767
+AS,AS,1947,178,leave one out,3000,0.113606
+AS,AS,1947,178,leave three out,3000,0.127523
+AS,AS,1947,178,200 km blocks,3000,0.190132
+AS,AS,1947,178,distance matching,3000,0.114922
+AS,AS,1947,178,target weighting,3000,0.116371
+AS,AS,1950,184,leave one out,3000,0.106167
+AS,AS,1950,184,leave three out,3000,0.120277
+AS,AS,1950,184,200 km blocks,3000,0.17684
+AS,AS,1950,184,distance matching,3000,0.106553
+AS,AS,1950,184,target weighting,3000,0.10939
+AS,AS,1953,178,leave one out,3000,0.11859
+AS,AS,1953,178,leave three out,3000,0.133941
+AS,AS,1953,178,200 km blocks,3000,0.195178
+AS,AS,1953,178,distance matching,3000,0.120516
+AS,AS,1953,178,target weighting,3000,0.118476
+AS,AS,1956,582,leave one out,3000,0.105005
+AS,AS,1956,582,leave three out,3000,0.12223
+AS,AS,1956,582,200 km blocks,3000,0.173699
+AS,AS,1956,582,distance matching,3000,0.105275
+AS,AS,1956,582,target weighting,3000,0.11153
+AS,AS,1959,356,leave one out,3000,0.102163
+AS,AS,1959,356,leave three out,3000,0.115532
+AS,AS,1959,356,200 km blocks,3000,0.178057
+AS,AS,1959,356,distance matching,3000,0.10292
+AS,AS,1959,356,target weighting,3000,0.101444
+AS,AS,1962,343,leave one out,3000,0.100472
+AS,AS,1962,343,leave three out,3000,0.114416
+AS,AS,1962,343,200 km blocks,3000,0.167225
+AS,AS,1962,343,distance matching,3000,0.101399
+AS,AS,1962,343,target weighting,3000,0.101522
+AS,AS,1965,561,leave one out,3000,0.102348
+AS,AS,1965,561,leave three out,3000,0.116697
+AS,AS,1965,561,200 km blocks,3000,0.168039
+AS,AS,1965,561,distance matching,3000,0.105586
+AS,AS,1965,561,target weighting,3000,0.106778
+AS,AS,1968,561,leave one out,3000,0.102476
+AS,AS,1968,561,leave three out,3000,0.119629
+AS,AS,1968,561,200 km blocks,3000,0.19352
+AS,AS,1968,561,distance matching,3000,0.102846
+AS,AS,1968,561,target weighting,3000,0.102634
+AS,AS,1971,369,leave one out,3000,0.102633
+AS,AS,1971,369,leave three out,3000,0.116623
+AS,AS,1971,369,200 km blocks,3000,0.176764
+AS,AS,1971,369,distance matching,3000,0.103612
+AS,AS,1971,369,target weighting,3000,0.10124
+AS,AS,1974,96,leave one out,3000,0.0935748
+AS,AS,1974,96,leave three out,3000,0.106315
+AS,AS,1974,96,200 km blocks,3000,0.160635
+AS,AS,1974,96,distance matching,3000,0.0937012
+AS,AS,1974,96,target weighting,3000,0.091211
+AS,AS,1977,106,leave one out,3000,0.0985207
+AS,AS,1977,106,leave three out,3000,0.11292
+AS,AS,1977,106,200 km blocks,3000,0.171962
+AS,AS,1977,106,distance matching,3000,0.0985154
+AS,AS,1977,106,target weighting,3000,0.0929951
+AS,AS,1980,107,leave one out,3000,0.0972265
+AS,AS,1980,107,leave three out,3000,0.110681
+AS,AS,1980,107,200 km blocks,3000,0.161199
+AS,AS,1980,107,distance matching,3000,0.0975175
+AS,AS,1980,107,target weighting,3000,0.0929834
+AS,AS,1983,110,leave one out,3000,0.101843
+AS,AS,1983,110,leave three out,3000,0.115622
+AS,AS,1983,110,200 km blocks,3000,0.173806
+AS,AS,1983,110,distance matching,3000,0.103338
+AS,AS,1983,110,target weighting,3000,0.101746
+AS,AS,1986,119,leave one out,3000,0.100662
+AS,AS,1986,119,leave three out,3000,0.1166
+AS,AS,1986,119,200 km blocks,3000,0.183814
+AS,AS,1986,119,distance matching,3000,0.103036
+AS,AS,1986,119,target weighting,3000,0.106998
+AS,AS,1989,137,leave one out,3000,0.0987938
+AS,AS,1989,137,leave three out,3000,0.114539
+AS,AS,1989,137,200 km blocks,3000,0.175548
+AS,AS,1989,137,distance matching,3000,0.0987934
+AS,AS,1989,137,target weighting,3000,0.0961032
+AS,AS,1992,163,leave one out,3000,0.0996822
+AS,AS,1992,163,leave three out,3000,0.117278
+AS,AS,1992,163,200 km blocks,3000,0.175033
+AS,AS,1992,163,distance matching,3000,0.10117
+AS,AS,1992,163,target weighting,3000,0.0979031
+AS,AS,1995,153,leave one out,3000,0.0935968
+AS,AS,1995,153,leave three out,3000,0.109777
+AS,AS,1995,153,200 km blocks,3000,0.171986
+AS,AS,1995,153,distance matching,3000,0.0956397
+AS,AS,1995,153,target weighting,3000,0.0952872
+AS,AS,1998,297,leave one out,3000,0.124239
+AS,AS,1998,297,leave three out,3000,0.142368
+AS,AS,1998,297,200 km blocks,3000,0.203197
+AS,AS,1998,297,distance matching,3000,0.124239
+AS,AS,1998,297,target weighting,3000,0.112035
+AS,AS,2001,182,leave one out,3000,0.100771
+AS,AS,2001,182,leave three out,3000,0.117702
+AS,AS,2001,182,200 km blocks,3000,0.173625
+AS,AS,2001,182,distance matching,3000,0.100993
+AS,AS,2001,182,target weighting,3000,0.0988854
+BR,BR,1914,26,leave one out,242,0.241858
+BR,BR,1914,26,leave three out,242,0.278891
+BR,BR,1914,26,200 km blocks,242,0.30535
+BR,BR,1914,26,distance matching,242,0.247394
+BR,BR,1914,26,target weighting,242,0.224696
+BR,BR,1917,48,leave one out,270,0.232442
+BR,BR,1917,48,leave three out,270,0.250675
+BR,BR,1917,48,200 km blocks,270,0.277801
+BR,BR,1917,48,distance matching,270,0.234361
+BR,BR,1917,48,target weighting,270,0.219913
+BR,BR,1920,28,leave one out,280,0.245378
+BR,BR,1920,28,leave three out,280,0.261485
+BR,BR,1920,28,200 km blocks,280,0.303074
+BR,BR,1920,28,distance matching,280,0.246668
+BR,BR,1920,28,target weighting,280,0.213967
+BR,BR,1923,16,leave one out,295,0.278578
+BR,BR,1923,16,leave three out,295,0.290664
+BR,BR,1923,16,200 km blocks,295,0.318072
+BR,BR,1923,16,distance matching,295,0.298918
+BR,BR,1923,16,target weighting,295,0.246294
+BR,BR,1926,12,leave one out,280,0.27728
+BR,BR,1926,12,leave three out,280,0.293108
+BR,BR,1926,12,200 km blocks,280,0.323496
+BR,BR,1926,12,distance matching,280,0.300173
+BR,BR,1926,12,target weighting,280,0.352075
+BR,BR,1929,32,leave one out,274,0.259921
+BR,BR,1929,32,leave three out,274,0.276286
+BR,BR,1929,32,200 km blocks,274,0.280801
+BR,BR,1929,32,distance matching,274,0.269212
+BR,BR,1929,32,target weighting,274,0.250695
+BR,BR,1932,119,leave one out,315,0.27524
+BR,BR,1932,119,leave three out,315,0.295457
+BR,BR,1932,119,200 km blocks,315,0.323136
+BR,BR,1932,119,distance matching,315,0.279274
+BR,BR,1932,119,target weighting,315,0.295982
+BR,BR,1935,190,leave one out,499,0.233194
+BR,BR,1935,190,leave three out,499,0.250148
+BR,BR,1935,190,200 km blocks,499,0.283083
+BR,BR,1935,190,distance matching,499,0.266329
+BR,BR,1935,190,target weighting,499,0.285534
+BR,BR,1938,373,leave one out,726,0.245395
+BR,BR,1938,373,leave three out,726,0.261593
+BR,BR,1938,373,200 km blocks,726,0.306848
+BR,BR,1938,373,distance matching,726,0.277034
+BR,BR,1938,373,target weighting,726,0.277652
+BR,BR,1941,270,leave one out,1049,0.205479
+BR,BR,1941,270,leave three out,1049,0.218648
+BR,BR,1941,270,200 km blocks,1049,0.253037
+BR,BR,1941,270,distance matching,1049,0.2101
+BR,BR,1941,270,target weighting,1049,0.207876
+BR,BR,1944,129,leave one out,1334,0.214632
+BR,BR,1944,129,leave three out,1334,0.225798
+BR,BR,1944,129,200 km blocks,1334,0.250588
+BR,BR,1944,129,distance matching,1334,0.224975
+BR,BR,1944,129,target weighting,1334,0.214712
+BR,BR,1947,74,leave one out,1410,0.226724
+BR,BR,1947,74,leave three out,1410,0.239734
+BR,BR,1947,74,200 km blocks,1410,0.276571
+BR,BR,1947,74,distance matching,1410,0.23326
+BR,BR,1947,74,target weighting,1410,0.225185
+BR,BR,1950,74,leave one out,1542,0.21385
+BR,BR,1950,74,leave three out,1542,0.222204
+BR,BR,1950,74,200 km blocks,1542,0.250851
+BR,BR,1950,74,distance matching,1542,0.213952
+BR,BR,1950,74,target weighting,1542,0.20441
+BR,BR,1953,84,leave one out,1564,0.191927
+BR,BR,1953,84,leave three out,1564,0.202225
+BR,BR,1953,84,200 km blocks,1564,0.224467
+BR,BR,1953,84,distance matching,1564,0.193355
+BR,BR,1953,84,target weighting,1564,0.177013
+BR,BR,1956,168,leave one out,1491,0.195389
+BR,BR,1956,168,leave three out,1491,0.202197
+BR,BR,1956,168,200 km blocks,1491,0.218344
+BR,BR,1956,168,distance matching,1491,0.196346
+BR,BR,1956,168,target weighting,1491,0.196661
+BR,BR,1962,519,leave one out,2243,0.180544
+BR,BR,1962,519,leave three out,2243,0.190168
+BR,BR,1962,519,200 km blocks,2243,0.220564
+BR,BR,1962,519,distance matching,2243,0.197515
+BR,BR,1962,519,target weighting,2243,0.187501
+BR,BR,1965,211,leave one out,2775,0.181517
+BR,BR,1965,211,leave three out,2775,0.192629
+BR,BR,1965,211,200 km blocks,2775,0.223925
+BR,BR,1965,211,distance matching,2775,0.196803
+BR,BR,1965,211,target weighting,2775,0.177469
+BR,BR,1968,384,leave one out,2603,0.156535
+BR,BR,1968,384,leave three out,2603,0.16699
+BR,BR,1968,384,200 km blocks,2603,0.193574
+BR,BR,1968,384,distance matching,2603,0.166301
+BR,BR,1968,384,target weighting,2603,0.154689
+BR,BR,1971,273,leave one out,2949,0.155546
+BR,BR,1971,273,leave three out,2949,0.171311
+BR,BR,1971,273,200 km blocks,2949,0.199091
+BR,BR,1971,273,distance matching,2949,0.18241
+BR,BR,1971,273,target weighting,2949,0.15238
+BR,BR,1974,240,leave one out,3000,0.151835
+BR,BR,1974,240,leave three out,3000,0.158602
+BR,BR,1974,240,200 km blocks,3000,0.181357
+BR,BR,1974,240,distance matching,3000,0.173512
+BR,BR,1974,240,target weighting,3000,0.157486
+BR,BR,1977,85,leave one out,2886,0.144653
+BR,BR,1977,85,leave three out,2886,0.150817
+BR,BR,1977,85,200 km blocks,2886,0.168236
+BR,BR,1977,85,distance matching,2886,0.160693
+BR,BR,1977,85,target weighting,2886,0.149133
+BR,BR,1980,228,leave one out,2045,0.106705
+BR,BR,1980,228,leave three out,2045,0.1167
+BR,BR,1980,228,200 km blocks,2045,0.136582
+BR,BR,1980,228,distance matching,2045,0.119006
+BR,BR,1980,228,target weighting,2045,0.123931
+BR,BR,1983,199,leave one out,2281,0.112882
+BR,BR,1983,199,leave three out,2281,0.122434
+BR,BR,1983,199,200 km blocks,2281,0.13875
+BR,BR,1983,199,distance matching,2281,0.126306
+BR,BR,1983,199,target weighting,2281,0.138324
+BR,BR,1986,39,leave one out,2203,0.132427
+BR,BR,1986,39,leave three out,2203,0.141268
+BR,BR,1986,39,200 km blocks,2203,0.160986
+BR,BR,1986,39,distance matching,2203,0.141164
+BR,BR,1986,39,target weighting,2203,0.155554
+BR,BR,1989,49,leave one out,2366,0.133094
+BR,BR,1989,49,leave three out,2366,0.140897
+BR,BR,1989,49,200 km blocks,2366,0.162934
+BR,BR,1989,49,distance matching,2366,0.139982
+BR,BR,1989,49,target weighting,2366,0.162325
+BR,BR,1992,19,leave one out,2281,0.125683
+BR,BR,1992,19,leave three out,2281,0.135924
+BR,BR,1992,19,200 km blocks,2281,0.154238
+BR,BR,1992,19,distance matching,2281,0.136305
+BR,BR,1992,19,target weighting,2281,0.135757
+CA,CA1,2016,65,leave one out,177,0.115462
+CA,CA1,2016,65,leave three out,177,0.137344
+CA,CA1,2016,65,200 km blocks,177,0.1636
+CA,CA1,2016,65,distance matching,177,0.121579
+CA,CA1,2016,65,target weighting,177,0.134652
+CA,CA1,2019,66,leave one out,191,0.113132
+CA,CA1,2019,66,leave three out,191,0.154846
+CA,CA1,2019,66,200 km blocks,191,0.167016
+CA,CA1,2019,66,distance matching,191,0.115124
+CA,CA1,2019,66,target weighting,191,0.109778
+CA,CAN,1896,20,leave one out,139,0.203528
+CA,CAN,1896,20,leave three out,139,0.229615
+CA,CAN,1896,20,200 km blocks,139,0.202437
+CA,CAN,1896,20,distance matching,139,0.214747
+CA,CAN,1896,20,target weighting,139,0.226598
+CA,CAN,1902,13,leave one out,157,0.211298
+CA,CAN,1902,13,leave three out,157,0.259253
+CA,CAN,1902,13,200 km blocks,157,0.254463
+CA,CAN,1902,13,distance matching,157,0.230231
+CA,CAN,1902,13,target weighting,157,0.190371
+CA,CAN,1905,28,leave one out,183,0.225394
+CA,CAN,1905,28,leave three out,183,0.255366
+CA,CAN,1905,28,200 km blocks,183,0.255873
+CA,CAN,1905,28,distance matching,183,0.242574
+CA,CAN,1905,28,target weighting,183,0.261611
+CA,CAN,1908,37,leave one out,184,0.208469
+CA,CAN,1908,37,leave three out,184,0.260953
+CA,CAN,1908,37,200 km blocks,184,0.275895
+CA,CAN,1908,37,distance matching,184,0.210919
+CA,CAN,1908,37,target weighting,184,0.220083
+CA,CAN,1911,73,leave one out,233,0.189608
+CA,CAN,1911,73,leave three out,233,0.235162
+CA,CAN,1911,73,200 km blocks,233,0.233542
+CA,CAN,1911,73,distance matching,233,0.193671
+CA,CAN,1911,73,target weighting,233,0.199038
+CA,CAN,1914,41,leave one out,326,0.187502
+CA,CAN,1914,41,leave three out,326,0.23344
+CA,CAN,1914,41,200 km blocks,326,0.246277
+CA,CAN,1914,41,distance matching,326,0.199509
+CA,CAN,1914,41,target weighting,326,0.189662
+CA,CAN,1917,35,leave one out,365,0.186395
+CA,CAN,1917,35,leave three out,365,0.220304
+CA,CAN,1917,35,200 km blocks,365,0.245194
+CA,CAN,1917,35,distance matching,365,0.201522
+CA,CAN,1917,35,target weighting,365,0.222587
+CA,CAN,1920,53,leave one out,397,0.173557
+CA,CAN,1920,53,leave three out,397,0.209531
+CA,CAN,1920,53,200 km blocks,397,0.243974
+CA,CAN,1920,53,distance matching,397,0.181366
+CA,CAN,1920,53,target weighting,397,0.181561
+CA,CAN,1923,65,leave one out,377,0.177951
+CA,CAN,1923,65,leave three out,377,0.20085
+CA,CAN,1923,65,200 km blocks,377,0.224573
+CA,CAN,1923,65,distance matching,377,0.177951
+CA,CAN,1923,65,target weighting,377,0.169042
+CA,CAN,1926,35,leave one out,459,0.172098
+CA,CAN,1926,35,leave three out,459,0.201724
+CA,CAN,1926,35,200 km blocks,459,0.239564
+CA,CAN,1926,35,distance matching,459,0.177154
+CA,CAN,1926,35,target weighting,459,0.172712
+CA,CAN,1929,30,leave one out,552,0.167339
+CA,CAN,1929,30,leave three out,552,0.190387
+CA,CAN,1929,30,200 km blocks,552,0.22087
+CA,CAN,1929,30,distance matching,552,0.179335
+CA,CAN,1929,30,target weighting,552,0.163589
+CA,CAN,1932,33,leave one out,592,0.158664
+CA,CAN,1932,33,leave three out,592,0.183725
+CA,CAN,1932,33,200 km blocks,592,0.206795
+CA,CAN,1932,33,distance matching,592,0.174624
+CA,CAN,1932,33,target weighting,592,0.165634
+CA,CAN,1935,43,leave one out,561,0.160163
+CA,CAN,1935,43,leave three out,561,0.196344
+CA,CAN,1935,43,200 km blocks,561,0.220525
+CA,CAN,1935,43,distance matching,561,0.167423
+CA,CAN,1935,43,target weighting,561,0.167403
+CA,CAN,1938,40,leave one out,569,0.147027
+CA,CAN,1938,40,leave three out,569,0.176945
+CA,CAN,1938,40,200 km blocks,569,0.194037
+CA,CAN,1938,40,distance matching,569,0.151123
+CA,CAN,1938,40,target weighting,569,0.144207
+CA,CAN,1941,68,leave one out,582,0.153696
+CA,CAN,1941,68,leave three out,582,0.18019
+CA,CAN,1941,68,200 km blocks,582,0.199884
+CA,CAN,1941,68,distance matching,582,0.171756
+CA,CAN,1941,68,target weighting,582,0.184873
+CA,CAN,1944,34,leave one out,615,0.151215
+CA,CAN,1944,34,leave three out,615,0.176313
+CA,CAN,1944,34,200 km blocks,615,0.20226
+CA,CAN,1944,34,distance matching,615,0.158936
+CA,CAN,1944,34,target weighting,615,0.143631
+CA,CAN,1947,130,leave one out,637,0.134711
+CA,CAN,1947,130,leave three out,637,0.164728
+CA,CAN,1947,130,200 km blocks,637,0.182426
+CA,CAN,1947,130,distance matching,637,0.13761
+CA,CAN,1947,130,target weighting,637,0.12198
+CA,CAN,1950,160,leave one out,746,0.122024
+CA,CAN,1950,160,leave three out,746,0.146851
+CA,CAN,1950,160,200 km blocks,746,0.166916
+CA,CAN,1950,160,distance matching,746,0.122469
+CA,CAN,1950,160,target weighting,746,0.118935
+CA,CAN,1953,128,leave one out,891,0.124191
+CA,CAN,1953,128,leave three out,891,0.149963
+CA,CAN,1953,128,200 km blocks,891,0.163485
+CA,CAN,1953,128,distance matching,891,0.126593
+CA,CAN,1953,128,target weighting,891,0.12674
+CA,CAN,1956,185,leave one out,996,0.130779
+CA,CAN,1956,185,leave three out,996,0.158436
+CA,CAN,1956,185,200 km blocks,996,0.195623
+CA,CAN,1956,185,distance matching,996,0.137022
+CA,CAN,1956,185,target weighting,996,0.128875
+CA,CAN,1959,163,leave one out,866,0.11885
+CA,CAN,1959,163,leave three out,866,0.145188
+CA,CAN,1959,163,200 km blocks,866,0.162545
+CA,CAN,1959,163,distance matching,866,0.118911
+CA,CAN,1959,163,target weighting,866,0.109332
+CA,CAN,1962,232,leave one out,1280,0.105302
+CA,CAN,1962,232,leave three out,1280,0.124527
+CA,CAN,1962,232,200 km blocks,1280,0.162571
+CA,CAN,1962,232,distance matching,1280,0.106804
+CA,CAN,1962,232,target weighting,1280,0.0996846
+CA,CAN,1965,185,leave one out,1373,0.112293
+CA,CAN,1965,185,leave three out,1373,0.130056
+CA,CAN,1965,185,200 km blocks,1373,0.171523
+CA,CAN,1965,185,distance matching,1373,0.11353
+CA,CAN,1965,185,target weighting,1373,0.108942
+CA,CAN,1968,274,leave one out,1408,0.113041
+CA,CAN,1968,274,leave three out,1408,0.129749
+CA,CAN,1968,274,200 km blocks,1408,0.162786
+CA,CAN,1968,274,distance matching,1408,0.115645
+CA,CAN,1968,274,target weighting,1408,0.117859
+CA,CAN,1971,269,leave one out,1551,0.108999
+CA,CAN,1971,269,leave three out,1551,0.122725
+CA,CAN,1971,269,200 km blocks,1551,0.157596
+CA,CAN,1971,269,distance matching,1551,0.113037
+CA,CAN,1971,269,target weighting,1551,0.119863
+CA,CAN,1974,93,leave one out,1661,0.112027
+CA,CAN,1974,93,leave three out,1661,0.129086
+CA,CAN,1974,93,200 km blocks,1661,0.152585
+CA,CAN,1974,93,distance matching,1661,0.11383
+CA,CAN,1974,93,target weighting,1661,0.11306
+CA,CAN,1977,170,leave one out,1553,0.108665
+CA,CAN,1977,170,leave three out,1553,0.122808
+CA,CAN,1977,170,200 km blocks,1553,0.149651
+CA,CAN,1977,170,distance matching,1553,0.111947
+CA,CAN,1977,170,target weighting,1553,0.115742
+CA,CAN,1980,158,leave one out,1572,0.109747
+CA,CAN,1980,158,leave three out,1572,0.122615
+CA,CAN,1980,158,200 km blocks,1572,0.151865
+CA,CAN,1980,158,distance matching,1572,0.114177
+CA,CAN,1980,158,target weighting,1572,0.118772
+CA,CAN,1983,128,leave one out,1590,0.107946
+CA,CAN,1983,128,leave three out,1590,0.12358
+CA,CAN,1983,128,200 km blocks,1590,0.152997
+CA,CAN,1983,128,distance matching,1590,0.111363
+CA,CAN,1983,128,target weighting,1590,0.110268
+CA,CAN,1986,106,leave one out,1554,0.104983
+CA,CAN,1986,106,leave three out,1554,0.11842
+CA,CAN,1986,106,200 km blocks,1554,0.140831
+CA,CAN,1986,106,distance matching,1554,0.105085
+CA,CAN,1986,106,target weighting,1554,0.105472
+CA,CAN,1989,68,leave one out,1413,0.106316
+CA,CAN,1989,68,leave three out,1413,0.118647
+CA,CAN,1989,68,200 km blocks,1413,0.149815
+CA,CAN,1989,68,distance matching,1413,0.106813
+CA,CAN,1989,68,target weighting,1413,0.10541
+CA,CAN,1992,60,leave one out,1262,0.107781
+CA,CAN,1992,60,leave three out,1262,0.124311
+CA,CAN,1992,60,200 km blocks,1262,0.155556
+CA,CAN,1992,60,distance matching,1262,0.107742
+CA,CAN,1992,60,target weighting,1262,0.0992067
+CA,CAN,1995,34,leave one out,1155,0.129815
+CA,CAN,1995,34,leave three out,1155,0.149187
+CA,CAN,1995,34,200 km blocks,1155,0.184456
+CA,CAN,1995,34,distance matching,1155,0.130641
+CA,CAN,1995,34,target weighting,1155,0.139439
+CA,CAN,1998,29,leave one out,1057,0.129165
+CA,CAN,1998,29,leave three out,1057,0.147913
+CA,CAN,1998,29,200 km blocks,1057,0.182079
+CA,CAN,1998,29,distance matching,1057,0.129884
+CA,CAN,1998,29,target weighting,1057,0.123084
+CA,CAN,2001,18,leave one out,961,0.127171
+CA,CAN,2001,18,leave three out,961,0.145075
+CA,CAN,2001,18,200 km blocks,961,0.176276
+CA,CAN,2001,18,distance matching,961,0.12849
+CA,CAN,2001,18,target weighting,961,0.121641
+CA,CAN,2004,23,leave one out,613,0.146885
+CA,CAN,2004,23,leave three out,613,0.171039
+CA,CAN,2004,23,200 km blocks,613,0.187693
+CA,CAN,2004,23,distance matching,613,0.149285
+CA,CAN,2004,23,target weighting,613,0.14023
+CH,CH,1953,37,leave one out,149,0.243615
+CH,CH,1953,37,leave three out,149,0.261521
+CH,CH,1953,37,200 km blocks,149,0.254174
+CH,CH,1953,37,distance matching,149,0.252262
+CH,CH,1953,37,target weighting,149,0.247116
+FI,FI,1965,112,leave one out,364,0.0830035
+FI,FI,1965,112,leave three out,364,0.0901256
+FI,FI,1965,112,200 km blocks,364,0.102858
+FI,FI,1965,112,distance matching,364,0.0835905
+FI,FI,1965,112,target weighting,364,0.082034
+FI,FI,1968,111,leave one out,473,0.0737219
+FI,FI,1968,111,leave three out,473,0.0762036
+FI,FI,1968,111,200 km blocks,473,0.0972134
+FI,FI,1968,111,distance matching,473,0.0739205
+FI,FI,1968,111,target weighting,473,0.07757
+FI,FI,1974,20,leave one out,545,0.0708782
+FI,FI,1974,20,leave three out,545,0.0742761
+FI,FI,1974,20,200 km blocks,545,0.0850679
+FI,FI,1974,20,distance matching,545,0.0737036
+FI,FI,1974,20,target weighting,545,0.070167
+FI,FI,1977,12,leave one out,546,0.0696483
+FI,FI,1977,12,leave three out,546,0.0734284
+FI,FI,1977,12,200 km blocks,546,0.0867932
+FI,FI,1977,12,distance matching,546,0.0697376
+FI,FI,1977,12,target weighting,546,0.0730914
+FI,FI,2007,17,leave one out,179,0.0839682
+FI,FI,2007,17,leave three out,179,0.0900136
+FI,FI,2007,17,200 km blocks,179,0.0985067
+FI,FI,2007,17,distance matching,179,0.0851071
+FI,FI,2007,17,target weighting,179,0.0784252
+GM,GM,1935,25,leave one out,195,0.106759
+GM,GM,1935,25,leave three out,195,0.135588
+GM,GM,1935,25,200 km blocks,195,0.126485
+GM,GM,1935,25,distance matching,195,0.106759
+GM,GM,1935,25,target weighting,195,0.121148
+GM,GM,1944,81,leave one out,293,0.119604
+GM,GM,1944,81,leave three out,293,0.151099
+GM,GM,1944,81,200 km blocks,293,0.171093
+GM,GM,1944,81,distance matching,293,0.124568
+GM,GM,1944,81,target weighting,293,0.117165
+GM,GM,1947,56,leave one out,402,0.095347
+GM,GM,1947,56,leave three out,402,0.123775
+GM,GM,1947,56,200 km blocks,402,0.155714
+GM,GM,1947,56,distance matching,402,0.0961417
+GM,GM,1947,56,target weighting,402,0.105089
+GM,GM,1953,12,leave one out,547,0.10508
+GM,GM,1953,12,leave three out,547,0.123633
+GM,GM,1953,12,200 km blocks,547,0.172152
+GM,GM,1953,12,distance matching,547,0.112318
+GM,GM,1953,12,target weighting,547,0.125148
+GM,GM,1956,18,leave one out,549,0.100617
+GM,GM,1956,18,leave three out,549,0.114272
+GM,GM,1956,18,200 km blocks,549,0.145494
+GM,GM,1956,18,distance matching,549,0.101786
+GM,GM,1956,18,target weighting,549,0.113979
+GM,GM,1962,15,leave one out,567,0.0999297
+GM,GM,1962,15,leave three out,567,0.118957
+GM,GM,1962,15,200 km blocks,567,0.14991
+GM,GM,1962,15,distance matching,567,0.10206
+GM,GM,1962,15,target weighting,567,0.0932521
+GM,GM,1968,33,leave one out,575,0.0901324
+GM,GM,1968,33,leave three out,575,0.105119
+GM,GM,1968,33,200 km blocks,575,0.129573
+GM,GM,1968,33,distance matching,575,0.0927865
+GM,GM,1968,33,target weighting,575,0.0947554
+GM,GM,1974,16,leave one out,581,0.0976865
+GM,GM,1974,16,leave three out,581,0.119151
+GM,GM,1974,16,200 km blocks,581,0.150965
+GM,GM,1974,16,distance matching,581,0.100969
+GM,GM,1974,16,target weighting,581,0.0973333
+GM,GM,1977,18,leave one out,591,0.103287
+GM,GM,1977,18,leave three out,591,0.127793
+GM,GM,1977,18,200 km blocks,591,0.160828
+GM,GM,1977,18,distance matching,591,0.105324
+GM,GM,1977,18,target weighting,591,0.104253
+GM,GM,1980,15,leave one out,592,0.0994021
+GM,GM,1980,15,leave three out,592,0.122943
+GM,GM,1980,15,200 km blocks,592,0.157995
+GM,GM,1980,15,distance matching,592,0.101253
+GM,GM,1980,15,target weighting,592,0.110382
+GM,GM,1983,15,leave one out,594,0.0951174
+GM,GM,1983,15,leave three out,594,0.1171
+GM,GM,1983,15,200 km blocks,594,0.15388
+GM,GM,1983,15,distance matching,594,0.0993246
+GM,GM,1983,15,target weighting,594,0.097587
+GM,GM,1986,19,leave one out,600,0.0932893
+GM,GM,1986,19,leave three out,600,0.117716
+GM,GM,1986,19,200 km blocks,600,0.159972
+GM,GM,1986,19,distance matching,600,0.0978015
+GM,GM,1986,19,target weighting,600,0.0955465
+GM,GM,1989,19,leave one out,576,0.0928931
+GM,GM,1989,19,leave three out,576,0.118782
+GM,GM,1989,19,200 km blocks,576,0.163085
+GM,GM,1989,19,distance matching,576,0.102522
+GM,GM,1989,19,target weighting,576,0.0960817
+GM,GM,1992,18,leave one out,586,0.0899366
+GM,GM,1992,18,leave three out,586,0.109086
+GM,GM,1992,18,200 km blocks,586,0.140487
+GM,GM,1992,18,distance matching,586,0.0976346
+GM,GM,1992,18,target weighting,586,0.0909225
+GM,GM,1995,12,leave one out,573,0.107396
+GM,GM,1995,12,leave three out,573,0.130175
+GM,GM,1995,12,200 km blocks,573,0.17159
+GM,GM,1995,12,distance matching,573,0.1136
+GM,GM,1995,12,target weighting,573,0.0993363
+GM,GM,2001,21,leave one out,512,0.107898
+GM,GM,2001,21,leave three out,512,0.121094
+GM,GM,2001,21,200 km blocks,512,0.1532
+GM,GM,2001,21,distance matching,512,0.11167
+GM,GM,2001,21,target weighting,512,0.114295
+GM,GM,2004,33,leave one out,510,0.0931209
+GM,GM,2004,33,leave three out,510,0.111164
+GM,GM,2004,33,200 km blocks,510,0.148101
+GM,GM,2004,33,distance matching,510,0.0993949
+GM,GM,2004,33,target weighting,510,0.0958818
+IN,IN,1902,66,leave one out,1668,0.143497
+IN,IN,1902,66,leave three out,1668,0.164648
+IN,IN,1902,66,200 km blocks,1668,0.196905
+IN,IN,1902,66,distance matching,1668,0.147228
+IN,IN,1902,66,target weighting,1668,0.140534
+IN,IN,1908,51,leave one out,1799,0.152146
+IN,IN,1908,51,leave three out,1799,0.170148
+IN,IN,1908,51,200 km blocks,1799,0.207151
+IN,IN,1908,51,distance matching,1799,0.156382
+IN,IN,1908,51,target weighting,1799,0.152222
+IN,IN,1911,40,leave one out,1830,0.147623
+IN,IN,1911,40,leave three out,1830,0.16432
+IN,IN,1911,40,200 km blocks,1830,0.21031
+IN,IN,1911,40,distance matching,1830,0.152173
+IN,IN,1911,40,target weighting,1830,0.148742
+IN,IN,1914,47,leave one out,1914,0.178587
+IN,IN,1914,47,leave three out,1914,0.207605
+IN,IN,1914,47,200 km blocks,1914,0.238711
+IN,IN,1914,47,distance matching,1914,0.179211
+IN,IN,1914,47,target weighting,1914,0.169924
+IN,IN,1917,20,leave one out,1992,0.162984
+IN,IN,1917,20,leave three out,1992,0.181046
+IN,IN,1917,20,200 km blocks,1992,0.214967
+IN,IN,1917,20,distance matching,1992,0.173607
+IN,IN,1917,20,target weighting,1992,0.167973
+IN,IN,1920,29,leave one out,2017,0.146028
+IN,IN,1920,29,leave three out,2017,0.165353
+IN,IN,1920,29,200 km blocks,2017,0.204042
+IN,IN,1920,29,distance matching,2017,0.152379
+IN,IN,1920,29,target weighting,2017,0.145932
+IN,IN,1923,15,leave one out,2015,0.161746
+IN,IN,1923,15,leave three out,2015,0.179779
+IN,IN,1923,15,200 km blocks,2015,0.223362
+IN,IN,1923,15,distance matching,2015,0.162462
+IN,IN,1923,15,target weighting,2015,0.168662
+IN,IN,1926,98,leave one out,2050,0.154717
+IN,IN,1926,98,leave three out,2050,0.173489
+IN,IN,1926,98,200 km blocks,2050,0.207615
+IN,IN,1926,98,distance matching,2050,0.155491
+IN,IN,1926,98,target weighting,2050,0.154138
+IN,IN,1929,89,leave one out,2155,0.144772
+IN,IN,1929,89,leave three out,2155,0.160899
+IN,IN,1929,89,200 km blocks,2155,0.193118
+IN,IN,1929,89,distance matching,2155,0.148442
+IN,IN,1929,89,target weighting,2155,0.15637
+IN,IN,1932,47,leave one out,2279,0.153465
+IN,IN,1932,47,leave three out,2279,0.172355
+IN,IN,1932,47,200 km blocks,2279,0.218065
+IN,IN,1932,47,distance matching,2279,0.154214
+IN,IN,1932,47,target weighting,2279,0.17035
+IN,IN,1935,47,leave one out,2318,0.163074
+IN,IN,1935,47,leave three out,2318,0.178186
+IN,IN,1935,47,200 km blocks,2318,0.217405
+IN,IN,1935,47,distance matching,2318,0.167791
+IN,IN,1935,47,target weighting,2318,0.167715
+IN,IN,1938,43,leave one out,2224,0.159185
+IN,IN,1938,43,leave three out,2224,0.17381
+IN,IN,1938,43,200 km blocks,2224,0.224375
+IN,IN,1938,43,distance matching,2224,0.167995
+IN,IN,1938,43,target weighting,2224,0.165048
+IN,IN,1941,19,leave one out,2223,0.171682
+IN,IN,1941,19,leave three out,2223,0.187315
+IN,IN,1941,19,200 km blocks,2223,0.230932
+IN,IN,1941,19,distance matching,2223,0.180638
+IN,IN,1941,19,target weighting,2223,0.171169
+IN,IN,1947,24,leave one out,2129,0.202483
+IN,IN,1947,24,leave three out,2129,0.21654
+IN,IN,1947,24,200 km blocks,2129,0.24793
+IN,IN,1947,24,distance matching,2129,0.203469
+IN,IN,1947,24,target weighting,2129,0.217744
+IN,IN,1953,162,leave one out,2553,0.183935
+IN,IN,1953,162,leave three out,2553,0.201654
+IN,IN,1953,162,200 km blocks,2553,0.247495
+IN,IN,1953,162,distance matching,2553,0.187912
+IN,IN,1953,162,target weighting,2553,0.189224
+IN,IN,1959,94,leave one out,2493,0.200253
+IN,IN,1959,94,leave three out,2493,0.219741
+IN,IN,1959,94,200 km blocks,2493,0.265171
+IN,IN,1959,94,distance matching,2493,0.208984
+IN,IN,1959,94,target weighting,2493,0.192629
+IN,IN,1962,24,leave one out,2176,0.210546
+IN,IN,1962,24,leave three out,2176,0.225318
+IN,IN,1962,24,200 km blocks,2176,0.250981
+IN,IN,1962,24,distance matching,2176,0.213468
+IN,IN,1962,24,target weighting,2176,0.213207
+KZ,KZ,1959,16,leave one out,176,0.182386
+KZ,KZ,1959,16,leave three out,176,0.203202
+KZ,KZ,1959,16,200 km blocks,176,0.194091
+KZ,KZ,1959,16,distance matching,176,0.196781
+KZ,KZ,1959,16,target weighting,176,0.171647
+MX,MX,1923,26,leave one out,64,0.540873
+MX,MX,1923,26,leave three out,64,0.612948
+MX,MX,1923,26,200 km blocks,64,0.577808
+MX,MX,1923,26,distance matching,64,0.562726
+MX,MX,1923,26,target weighting,64,0.550238
+MX,MX,1926,14,leave one out,99,0.35958
+MX,MX,1926,14,leave three out,99,0.373058
+MX,MX,1926,14,200 km blocks,99,0.373007
+MX,MX,1926,14,distance matching,99,0.375068
+MX,MX,1926,14,target weighting,99,0.545388
+MX,MX,1929,15,leave one out,76,0.375135
+MX,MX,1929,15,leave three out,76,0.509737
+MX,MX,1929,15,200 km blocks,76,0.424734
+MX,MX,1929,15,distance matching,76,0.387842
+MX,MX,1929,15,target weighting,76,0.411884
+MX,MX,1935,15,leave one out,96,0.363074
+MX,MX,1935,15,leave three out,96,0.466749
+MX,MX,1935,15,200 km blocks,96,0.414709
+MX,MX,1935,15,distance matching,96,0.369178
+MX,MX,1935,15,target weighting,96,0.367913
+MX,MX,1938,57,leave one out,127,0.342572
+MX,MX,1938,57,leave three out,127,0.358777
+MX,MX,1938,57,200 km blocks,127,0.375682
+MX,MX,1938,57,distance matching,127,0.347692
+MX,MX,1938,57,target weighting,127,0.323383
+MX,MX,1941,133,leave one out,214,0.403118
+MX,MX,1941,133,leave three out,214,0.43987
+MX,MX,1941,133,200 km blocks,214,0.411424
+MX,MX,1941,133,distance matching,214,0.40549
+MX,MX,1941,133,target weighting,214,0.395707
+MX,MX,1944,60,leave one out,357,0.28406
+MX,MX,1944,60,leave three out,357,0.32047
+MX,MX,1944,60,200 km blocks,357,0.335442
+MX,MX,1944,60,distance matching,357,0.294464
+MX,MX,1944,60,target weighting,357,0.275751
+MX,MX,1947,114,leave one out,417,0.293839
+MX,MX,1947,114,leave three out,417,0.320692
+MX,MX,1947,114,200 km blocks,417,0.345715
+MX,MX,1947,114,distance matching,417,0.299645
+MX,MX,1947,114,target weighting,417,0.318221
+MX,MX,1950,130,leave one out,565,0.301144
+MX,MX,1950,130,leave three out,565,0.335251
+MX,MX,1950,130,200 km blocks,565,0.379115
+MX,MX,1950,130,distance matching,565,0.309223
+MX,MX,1950,130,target weighting,565,0.304119
+MX,MX,1953,152,leave one out,715,0.279447
+MX,MX,1953,152,leave three out,715,0.316212
+MX,MX,1953,152,200 km blocks,715,0.377323
+MX,MX,1953,152,distance matching,715,0.282251
+MX,MX,1953,152,target weighting,715,0.28051
+MX,MX,1956,78,leave one out,915,0.266455
+MX,MX,1956,78,leave three out,915,0.290046
+MX,MX,1956,78,200 km blocks,915,0.357083
+MX,MX,1956,78,distance matching,915,0.272139
+MX,MX,1956,78,target weighting,915,0.280633
+MX,MX,1962,266,leave one out,1594,0.22847
+MX,MX,1962,266,leave three out,1594,0.253172
+MX,MX,1962,266,200 km blocks,1594,0.333479
+MX,MX,1962,266,distance matching,1594,0.23454
+MX,MX,1962,266,target weighting,1594,0.235452
+MX,MX,1965,117,leave one out,1508,0.224189
+MX,MX,1965,117,leave three out,1508,0.248006
+MX,MX,1965,117,200 km blocks,1508,0.3461
+MX,MX,1965,117,distance matching,1508,0.231466
+MX,MX,1965,117,target weighting,1508,0.22623
+MX,MX,1968,239,leave one out,1977,0.206759
+MX,MX,1968,239,leave three out,1977,0.234436
+MX,MX,1968,239,200 km blocks,1977,0.332262
+MX,MX,1968,239,distance matching,1977,0.208554
+MX,MX,1968,239,target weighting,1977,0.203195
+MX,MX,1971,226,leave one out,2030,0.205662
+MX,MX,1971,226,leave three out,2030,0.232069
+MX,MX,1971,226,200 km blocks,2030,0.321958
+MX,MX,1971,226,distance matching,2030,0.205255
+MX,MX,1971,226,target weighting,2030,0.199679
+MX,MX,1974,213,leave one out,2251,0.205463
+MX,MX,1974,213,leave three out,2251,0.228675
+MX,MX,1974,213,200 km blocks,2251,0.339667
+MX,MX,1974,213,distance matching,2251,0.209966
+MX,MX,1974,213,target weighting,2251,0.208964
+MX,MX,1977,346,leave one out,2256,0.19905
+MX,MX,1977,346,leave three out,2256,0.215944
+MX,MX,1977,346,200 km blocks,2256,0.316673
+MX,MX,1977,346,distance matching,2256,0.202164
+MX,MX,1977,346,target weighting,2256,0.201674
+MX,MX,1980,251,leave one out,2241,0.193802
+MX,MX,1980,251,leave three out,2241,0.215007
+MX,MX,1980,251,200 km blocks,2241,0.290545
+MX,MX,1980,251,distance matching,2241,0.194674
+MX,MX,1980,251,target weighting,2241,0.194975
+MX,MX,1983,36,leave one out,2027,0.241302
+MX,MX,1983,36,leave three out,2027,0.262728
+MX,MX,1983,36,200 km blocks,2027,0.335736
+MX,MX,1983,36,distance matching,2027,0.244211
+MX,MX,1983,36,target weighting,2027,0.247874
+MX,MX,1986,19,leave one out,1756,0.248798
+MX,MX,1986,19,leave three out,1756,0.26795
+MX,MX,1986,19,200 km blocks,1756,0.326719
+MX,MX,1986,19,distance matching,1756,0.252947
+MX,MX,1986,19,target weighting,1756,0.238548
+MX,MX,1989,27,leave one out,1878,0.269648
+MX,MX,1989,27,leave three out,1878,0.291168
+MX,MX,1989,27,200 km blocks,1878,0.357063
+MX,MX,1989,27,distance matching,1878,0.272804
+MX,MX,1989,27,target weighting,1878,0.27215
+MX,MX,1992,17,leave one out,2018,0.252954
+MX,MX,1992,17,leave three out,2018,0.272792
+MX,MX,1992,17,200 km blocks,2018,0.323182
+MX,MX,1992,17,distance matching,2018,0.257623
+MX,MX,1992,17,target weighting,2018,0.247089
+MX,MX,1995,25,leave one out,1808,0.269409
+MX,MX,1995,25,leave three out,1808,0.292824
+MX,MX,1995,25,200 km blocks,1808,0.365708
+MX,MX,1995,25,distance matching,1808,0.278746
+MX,MX,1995,25,target weighting,1808,0.283794
+MX,MX,1998,35,leave one out,1845,0.265167
+MX,MX,1998,35,leave three out,1845,0.281475
+MX,MX,1998,35,200 km blocks,1845,0.330889
+MX,MX,1998,35,distance matching,1845,0.265481
+MX,MX,1998,35,target weighting,1845,0.274528
+MX,MX,2001,15,leave one out,1900,0.243563
+MX,MX,2001,15,leave three out,1900,0.260806
+MX,MX,2001,15,200 km blocks,1900,0.314484
+MX,MX,2001,15,distance matching,1900,0.243874
+MX,MX,2001,15,target weighting,1900,0.23291
+NL,NL,1992,19,leave one out,315,0.0465758
+NL,NL,1992,19,leave three out,315,0.0501277
+NL,NL,1992,19,200 km blocks,315,0.0608737
+NL,NL,1992,19,distance matching,315,0.0467236
+NL,NL,1992,19,target weighting,315,0.0464277
+NO,NO,1962,12,leave one out,250,0.163211
+NO,NO,1962,12,leave three out,250,0.2
+NO,NO,1962,12,200 km blocks,250,0.232775
+NO,NO,1962,12,distance matching,250,0.182096
+NO,NO,1962,12,target weighting,250,0.17441
+NO,NO,1965,27,leave one out,256,0.163169
+NO,NO,1965,27,leave three out,256,0.199898
+NO,NO,1965,27,200 km blocks,256,0.258776
+NO,NO,1965,27,distance matching,256,0.173061
+NO,NO,1965,27,target weighting,256,0.186929
+NO,NO,1968,20,leave one out,283,0.168782
+NO,NO,1968,20,leave three out,283,0.200674
+NO,NO,1968,20,200 km blocks,283,0.244733
+NO,NO,1968,20,distance matching,283,0.175046
+NO,NO,1968,20,target weighting,283,0.163973
+NO,NO,1977,13,leave one out,311,0.154806
+NO,NO,1977,13,leave three out,311,0.179056
+NO,NO,1977,13,200 km blocks,311,0.257697
+NO,NO,1977,13,distance matching,311,0.161192
+NO,NO,1977,13,target weighting,311,0.142365
+RS,RS,1938,30,leave one out,478,0.163147
+RS,RS,1938,30,leave three out,478,0.194409
+RS,RS,1938,30,200 km blocks,478,0.179214
+RS,RS,1938,30,distance matching,478,0.169588
+RS,RS,1938,30,target weighting,478,0.186656
+RS,RS,1941,21,leave one out,553,0.159241
+RS,RS,1941,21,leave three out,553,0.181855
+RS,RS,1941,21,200 km blocks,553,0.172428
+RS,RS,1941,21,distance matching,553,0.18824
+RS,RS,1941,21,target weighting,553,0.239762
+RS,RS,1944,17,leave one out,612,0.16409
+RS,RS,1944,17,leave three out,612,0.188885
+RS,RS,1944,17,200 km blocks,612,0.180734
+RS,RS,1944,17,distance matching,612,0.183894
+RS,RS,1944,17,target weighting,612,0.218193
+RS,RS,1947,16,leave one out,652,0.164901
+RS,RS,1947,16,leave three out,652,0.182091
+RS,RS,1947,16,200 km blocks,652,0.173306
+RS,RS,1947,16,distance matching,652,0.177555
+RS,RS,1947,16,target weighting,652,0.202007
+SF,SF,1896,20,leave one out,135,0.267154
+SF,SF,1896,20,leave three out,135,0.282016
+SF,SF,1896,20,200 km blocks,135,0.291194
+SF,SF,1896,20,distance matching,135,0.271034
+SF,SF,1896,20,target weighting,135,0.265662
+SF,SF,1899,13,leave one out,157,0.296795
+SF,SF,1899,13,leave three out,157,0.363511
+SF,SF,1899,13,200 km blocks,157,0.433834
+SF,SF,1899,13,distance matching,157,0.335865
+SF,SF,1899,13,target weighting,157,0.381849
+SF,SF,1902,45,leave one out,166,0.239842
+SF,SF,1902,45,leave three out,166,0.256727
+SF,SF,1902,45,200 km blocks,166,0.306817
+SF,SF,1902,45,distance matching,166,0.310119
+SF,SF,1902,45,target weighting,166,0.251026
+SF,SF,1905,32,leave one out,176,0.195026
+SF,SF,1905,32,leave three out,176,0.233514
+SF,SF,1905,32,200 km blocks,176,0.273068
+SF,SF,1905,32,distance matching,176,0.211578
+SF,SF,1905,32,target weighting,176,0.165187
+SF,SF,1908,38,leave one out,269,0.223745
+SF,SF,1908,38,leave three out,269,0.240869
+SF,SF,1908,38,200 km blocks,269,0.309762
+SF,SF,1908,38,distance matching,269,0.229215
+SF,SF,1908,38,target weighting,269,0.204118
+SF,SF,1911,100,leave one out,347,0.220615
+SF,SF,1911,100,leave three out,347,0.249828
+SF,SF,1911,100,200 km blocks,347,0.290187
+SF,SF,1911,100,distance matching,347,0.221414
+SF,SF,1911,100,target weighting,347,0.199696
+SF,SF,1914,48,leave one out,426,0.190729
+SF,SF,1914,48,leave three out,426,0.205109
+SF,SF,1914,48,200 km blocks,426,0.237592
+SF,SF,1914,48,distance matching,426,0.19523
+SF,SF,1914,48,target weighting,426,0.198698
+SF,SF,1917,53,leave one out,360,0.183621
+SF,SF,1917,53,leave three out,360,0.199484
+SF,SF,1917,53,200 km blocks,360,0.2205
+SF,SF,1917,53,distance matching,360,0.189921
+SF,SF,1917,53,target weighting,360,0.190485
+SF,SF,1920,42,leave one out,426,0.200074
+SF,SF,1920,42,leave three out,426,0.224057
+SF,SF,1920,42,200 km blocks,426,0.255837
+SF,SF,1920,42,distance matching,426,0.196252
+SF,SF,1920,42,target weighting,426,0.198613
+SF,SF,1923,79,leave one out,507,0.221989
+SF,SF,1923,79,leave three out,507,0.243596
+SF,SF,1923,79,200 km blocks,507,0.263756
+SF,SF,1923,79,distance matching,507,0.225028
+SF,SF,1923,79,target weighting,507,0.234468
+SF,SF,1926,64,leave one out,683,0.196732
+SF,SF,1926,64,leave three out,683,0.214223
+SF,SF,1926,64,200 km blocks,683,0.243266
+SF,SF,1926,64,distance matching,683,0.198526
+SF,SF,1926,64,target weighting,683,0.196899
+SF,SF,1929,64,leave one out,824,0.191155
+SF,SF,1929,64,leave three out,824,0.203473
+SF,SF,1929,64,200 km blocks,824,0.235509
+SF,SF,1929,64,distance matching,824,0.197556
+SF,SF,1929,64,target weighting,824,0.197109
+SF,SF,1932,36,leave one out,901,0.175804
+SF,SF,1932,36,leave three out,901,0.199569
+SF,SF,1932,36,200 km blocks,901,0.221013
+SF,SF,1932,36,distance matching,901,0.192376
+SF,SF,1932,36,target weighting,901,0.188522
+SF,SF,1935,16,leave one out,904,0.16723
+SF,SF,1935,16,leave three out,904,0.193842
+SF,SF,1935,16,200 km blocks,904,0.230614
+SF,SF,1935,16,distance matching,904,0.183847
+SF,SF,1935,16,target weighting,904,0.170044
+SW,SW,1929,12,leave one out,66,0.17629
+SW,SW,1929,12,leave three out,66,0.176765
+SW,SW,1929,12,200 km blocks,66,0.178421
+SW,SW,1929,12,distance matching,66,0.179009
+SW,SW,1929,12,target weighting,66,0.205882
+SW,SW,1947,69,leave one out,473,0.112461
+SW,SW,1947,69,leave three out,473,0.121549
+SW,SW,1947,69,200 km blocks,473,0.131799
+SW,SW,1947,69,distance matching,473,0.113301
+SW,SW,1947,69,target weighting,473,0.106483
+SW,SW,1950,50,leave one out,576,0.0935983
+SW,SW,1950,50,leave three out,576,0.10296
+SW,SW,1950,50,200 km blocks,576,0.114962
+SW,SW,1950,50,distance matching,576,0.095375
+SW,SW,1950,50,target weighting,576,0.0886174
+SW,SW,1953,33,leave one out,632,0.0913211
+SW,SW,1953,33,leave three out,632,0.0957557
+SW,SW,1953,33,200 km blocks,632,0.106467
+SW,SW,1953,33,distance matching,632,0.0920205
+SW,SW,1953,33,target weighting,632,0.0909643
+SW,SW,1956,63,leave one out,670,0.0847276
+SW,SW,1956,63,leave three out,670,0.0937799
+SW,SW,1956,63,200 km blocks,670,0.0996799
+SW,SW,1956,63,distance matching,670,0.0851148
+SW,SW,1956,63,target weighting,670,0.0811492
+SW,SW,1959,90,leave one out,740,0.085209
+SW,SW,1959,90,leave three out,740,0.0938415
+SW,SW,1959,90,200 km blocks,740,0.105543
+SW,SW,1959,90,distance matching,740,0.0873238
+SW,SW,1959,90,target weighting,740,0.0873694
+SW,SW,1962,55,leave one out,791,0.0922956
+SW,SW,1962,55,leave three out,791,0.0992282
+SW,SW,1962,55,200 km blocks,791,0.114131
+SW,SW,1962,55,distance matching,791,0.0937013
+SW,SW,1962,55,target weighting,791,0.108058
+SW,SW,1965,36,leave one out,779,0.0859613
+SW,SW,1965,36,leave three out,779,0.0976431
+SW,SW,1965,36,200 km blocks,779,0.113694
+SW,SW,1965,36,distance matching,779,0.0863672
+SW,SW,1965,36,target weighting,779,0.0877924
+SW,SW,1968,55,leave one out,755,0.0807301
+SW,SW,1968,55,leave three out,755,0.0905118
+SW,SW,1968,55,200 km blocks,755,0.117558
+SW,SW,1968,55,distance matching,755,0.0887607
+SW,SW,1968,55,target weighting,755,0.0953722
+SW,SW,1971,53,leave one out,768,0.0855879
+SW,SW,1971,53,leave three out,768,0.0946072
+SW,SW,1971,53,200 km blocks,768,0.115694
+SW,SW,1971,53,distance matching,768,0.0882509
+SW,SW,1971,53,target weighting,768,0.0896318
+SW,SW,1974,34,leave one out,752,0.0891976
+SW,SW,1974,34,leave three out,752,0.0980035
+SW,SW,1974,34,200 km blocks,752,0.115096
+SW,SW,1974,34,distance matching,752,0.0948265
+SW,SW,1974,34,target weighting,752,0.092224
+SW,SW,1977,23,leave one out,729,0.0800767
+SW,SW,1977,23,leave three out,729,0.0869853
+SW,SW,1977,23,200 km blocks,729,0.101568
+SW,SW,1977,23,distance matching,729,0.0835174
+SW,SW,1977,23,target weighting,729,0.0920248
+SW,SW,1980,14,leave one out,699,0.0864406
+SW,SW,1980,14,leave three out,699,0.0958019
+SW,SW,1980,14,200 km blocks,699,0.110211
+SW,SW,1980,14,distance matching,699,0.0903963
+SW,SW,1980,14,target weighting,699,0.100953
+SW,SW,1986,45,leave one out,708,0.0968773
+SW,SW,1986,45,leave three out,708,0.106341
+SW,SW,1986,45,200 km blocks,708,0.119935
+SW,SW,1986,45,distance matching,708,0.100617
+SW,SW,1986,45,target weighting,708,0.0977933
+SW,SW,1989,25,leave one out,704,0.0905775
+SW,SW,1989,25,leave three out,704,0.0972907
+SW,SW,1989,25,200 km blocks,704,0.111438
+SW,SW,1989,25,distance matching,704,0.0922667
+SW,SW,1989,25,target weighting,704,0.0861723
+SW,SW,1995,17,leave one out,710,0.0948753
+SW,SW,1995,17,leave three out,710,0.0990657
+SW,SW,1995,17,200 km blocks,710,0.121082
+SW,SW,1995,17,distance matching,710,0.0948474
+SW,SW,1995,17,target weighting,710,0.0876304
+SW,SW,2001,15,leave one out,662,0.0972379
+SW,SW,2001,15,leave three out,662,0.104902
+SW,SW,2001,15,200 km blocks,662,0.125566
+SW,SW,2001,15,distance matching,662,0.0987922
+SW,SW,2001,15,target weighting,662,0.0961397
+SW,SW,2004,44,leave one out,643,0.10292
+SW,SW,2004,44,leave three out,643,0.111257
+SW,SW,2004,44,200 km blocks,643,0.124723
+SW,SW,2004,44,distance matching,643,0.103827
+SW,SW,2004,44,target weighting,643,0.0967182
+SW,SW,2007,25,leave one out,655,0.0937674
+SW,SW,2007,25,leave three out,655,0.102334
+SW,SW,2007,25,200 km blocks,655,0.11433
+SW,SW,2007,25,distance matching,655,0.093716
+SW,SW,2007,25,target weighting,655,0.089018
+US,US1,2010,1394,leave one out,3000,0.091256
+US,US1,2010,1394,leave three out,3000,0.109015
+US,US1,2010,1394,200 km blocks,3000,0.148143
+US,US1,2010,1394,distance matching,3000,0.0987992
+US,US1,2010,1394,target weighting,3000,0.0963095
+US,US1,2013,1246,leave one out,3000,0.0876233
+US,US1,2013,1246,leave three out,3000,0.106979
+US,US1,2013,1246,200 km blocks,3000,0.146362
+US,US1,2013,1246,distance matching,3000,0.0937905
+US,US1,2013,1246,target weighting,3000,0.0903223
+US,US1,2016,1563,leave one out,3000,0.0847287
+US,US1,2016,1563,leave three out,3000,0.101126
+US,US1,2016,1563,200 km blocks,3000,0.141435
+US,US1,2016,1563,distance matching,3000,0.0884232
+US,US1,2016,1563,target weighting,3000,0.0854096
+US,US1,2019,1697,leave one out,3000,0.0844041
+US,US1,2019,1697,leave three out,3000,0.0989369
+US,US1,2019,1697,200 km blocks,3000,0.151
+US,US1,2019,1697,distance matching,3000,0.0877044
+US,US1,2019,1697,target weighting,3000,0.0837018
+US,USC,1896,74,leave one out,346,0.149111
+US,USC,1896,74,leave three out,346,0.160132
+US,USC,1896,74,200 km blocks,346,0.165916
+US,USC,1896,74,distance matching,346,0.158833
+US,USC,1896,74,target weighting,346,0.162985
+US,USC,1899,109,leave one out,472,0.140197
+US,USC,1899,109,leave three out,472,0.158172
+US,USC,1899,109,200 km blocks,472,0.15438
+US,USC,1899,109,distance matching,472,0.14396
+US,USC,1899,109,target weighting,472,0.146242
+US,USC,1902,112,leave one out,564,0.152179
+US,USC,1902,112,leave three out,564,0.160599
+US,USC,1902,112,200 km blocks,564,0.158597
+US,USC,1902,112,distance matching,564,0.208791
+US,USC,1902,112,target weighting,564,0.187618
+US,USC,1905,89,leave one out,697,0.1529
+US,USC,1905,89,leave three out,697,0.162403
+US,USC,1905,89,200 km blocks,697,0.167485
+US,USC,1905,89,distance matching,697,0.157261
+US,USC,1905,89,target weighting,697,0.189487
+US,USC,1908,174,leave one out,772,0.163561
+US,USC,1908,174,leave three out,772,0.174314
+US,USC,1908,174,200 km blocks,772,0.179506
+US,USC,1908,174,distance matching,772,0.165669
+US,USC,1908,174,target weighting,772,0.201994
+US,USC,1911,95,leave one out,939,0.149828
+US,USC,1911,95,leave three out,939,0.164149
+US,USC,1911,95,200 km blocks,939,0.170271
+US,USC,1911,95,distance matching,939,0.153848
+US,USC,1911,95,target weighting,939,0.173279
+US,USC,1914,78,leave one out,985,0.145091
+US,USC,1914,78,leave three out,985,0.166107
+US,USC,1914,78,200 km blocks,985,0.170415
+US,USC,1914,78,distance matching,985,0.150031
+US,USC,1914,78,target weighting,985,0.153211
+US,USC,1917,42,leave one out,1008,0.153878
+US,USC,1917,42,leave three out,1008,0.178768
+US,USC,1917,42,200 km blocks,1008,0.17885
+US,USC,1917,42,distance matching,1008,0.15978
+US,USC,1917,42,target weighting,1008,0.178781
+US,USC,1920,70,leave one out,1072,0.158468
+US,USC,1920,70,leave three out,1072,0.181801
+US,USC,1920,70,200 km blocks,1072,0.183438
+US,USC,1920,70,distance matching,1072,0.158593
+US,USC,1920,70,target weighting,1072,0.16795
+US,USC,1923,65,leave one out,1225,0.14142
+US,USC,1923,65,leave three out,1225,0.163213
+US,USC,1923,65,200 km blocks,1225,0.168604
+US,USC,1923,65,distance matching,1225,0.147346
+US,USC,1923,65,target weighting,1225,0.153659
+US,USC,1926,70,leave one out,1487,0.14337
+US,USC,1926,70,leave three out,1487,0.165029
+US,USC,1926,70,200 km blocks,1487,0.172559
+US,USC,1926,70,distance matching,1487,0.146587
+US,USC,1926,70,target weighting,1487,0.138002
+US,USC,1929,91,leave one out,1702,0.152558
+US,USC,1929,91,leave three out,1702,0.179328
+US,USC,1929,91,200 km blocks,1702,0.186788
+US,USC,1929,91,distance matching,1702,0.157152
+US,USC,1929,91,target weighting,1702,0.145017
+US,USC,1932,33,leave one out,1769,0.14106
+US,USC,1932,33,leave three out,1769,0.165584
+US,USC,1932,33,200 km blocks,1769,0.179733
+US,USC,1932,33,distance matching,1769,0.145953
+US,USC,1932,33,target weighting,1769,0.131285
+US,USC,1935,78,leave one out,1844,0.135327
+US,USC,1935,78,leave three out,1844,0.155798
+US,USC,1935,78,200 km blocks,1844,0.165229
+US,USC,1935,78,distance matching,1844,0.138106
+US,USC,1935,78,target weighting,1844,0.128304
+US,USC,1938,212,leave one out,1855,0.131199
+US,USC,1938,212,leave three out,1855,0.153062
+US,USC,1938,212,200 km blocks,1855,0.166065
+US,USC,1938,212,distance matching,1855,0.132066
+US,USC,1938,212,target weighting,1855,0.122684
+US,USC,1941,88,leave one out,1989,0.131973
+US,USC,1941,88,leave three out,1989,0.15367
+US,USC,1941,88,200 km blocks,1989,0.168652
+US,USC,1941,88,distance matching,1989,0.137696
+US,USC,1941,88,target weighting,1989,0.12264
+US,USC,1944,135,leave one out,2693,0.12554
+US,USC,1944,135,leave three out,2693,0.150112
+US,USC,1944,135,200 km blocks,2693,0.161976
+US,USC,1944,135,distance matching,2693,0.126453
+US,USC,1944,135,target weighting,2693,0.111632
+US,USC,1947,1280,leave one out,3000,0.116957
+US,USC,1947,1280,leave three out,3000,0.135662
+US,USC,1947,1280,200 km blocks,3000,0.178145
+US,USC,1947,1280,distance matching,3000,0.116942
+US,USC,1947,1280,target weighting,3000,0.118479
+US,USC,1950,445,leave one out,3000,0.115648
+US,USC,1950,445,leave three out,3000,0.136812
+US,USC,1950,445,200 km blocks,3000,0.1872
+US,USC,1950,445,distance matching,3000,0.119013
+US,USC,1950,445,target weighting,3000,0.123051
+US,USC,1953,398,leave one out,3000,0.103017
+US,USC,1953,398,leave three out,3000,0.121693
+US,USC,1953,398,200 km blocks,3000,0.15862
+US,USC,1953,398,distance matching,3000,0.106817
+US,USC,1953,398,target weighting,3000,0.102673
+US,USC,1956,313,leave one out,3000,0.112679
+US,USC,1956,313,leave three out,3000,0.131766
+US,USC,1956,313,200 km blocks,3000,0.177645
+US,USC,1956,313,distance matching,3000,0.1155
+US,USC,1956,313,target weighting,3000,0.12074
+US,USC,1959,230,leave one out,3000,0.111799
+US,USC,1959,230,leave three out,3000,0.131306
+US,USC,1959,230,200 km blocks,3000,0.171303
+US,USC,1959,230,distance matching,3000,0.113533
+US,USC,1959,230,target weighting,3000,0.125434
+US,USC,1962,260,leave one out,3000,0.119128
+US,USC,1962,260,leave three out,3000,0.13668
+US,USC,1962,260,200 km blocks,3000,0.184014
+US,USC,1962,260,distance matching,3000,0.122951
+US,USC,1962,260,target weighting,3000,0.131039
+US,USC,1965,151,leave one out,3000,0.114163
+US,USC,1965,151,leave three out,3000,0.135731
+US,USC,1965,151,200 km blocks,3000,0.184087
+US,USC,1965,151,distance matching,3000,0.121903
+US,USC,1965,151,target weighting,3000,0.129701
+US,USC,1968,130,leave one out,3000,0.112697
+US,USC,1968,130,leave three out,3000,0.127023
+US,USC,1968,130,200 km blocks,3000,0.164547
+US,USC,1968,130,distance matching,3000,0.113135
+US,USC,1968,130,target weighting,3000,0.116049
+US,USC,1971,122,leave one out,3000,0.117195
+US,USC,1971,122,leave three out,3000,0.134055
+US,USC,1971,122,200 km blocks,3000,0.174531
+US,USC,1971,122,distance matching,3000,0.120307
+US,USC,1971,122,target weighting,3000,0.122586
+US,USC,1974,106,leave one out,3000,0.112801
+US,USC,1974,106,leave three out,3000,0.129972
+US,USC,1974,106,200 km blocks,3000,0.168787
+US,USC,1974,106,distance matching,3000,0.116356
+US,USC,1974,106,target weighting,3000,0.12155
+US,USC,1977,209,leave one out,3000,0.112077
+US,USC,1977,209,leave three out,3000,0.128968
+US,USC,1977,209,200 km blocks,3000,0.174043
+US,USC,1977,209,distance matching,3000,0.113346
+US,USC,1977,209,target weighting,3000,0.120367
+US,USC,1980,72,leave one out,2816,0.115836
+US,USC,1980,72,leave three out,2816,0.137628
+US,USC,1980,72,200 km blocks,2816,0.16176
+US,USC,1980,72,distance matching,2816,0.119551
+US,USC,1980,72,target weighting,2816,0.118427
+US,USC,1983,54,leave one out,2579,0.118755
+US,USC,1983,54,leave three out,2579,0.142014
+US,USC,1983,54,200 km blocks,2579,0.157721
+US,USC,1983,54,distance matching,2579,0.124862
+US,USC,1983,54,target weighting,2579,0.128548
+US,USC,1986,64,leave one out,2539,0.114762
+US,USC,1986,64,leave three out,2539,0.138138
+US,USC,1986,64,200 km blocks,2539,0.158617
+US,USC,1986,64,distance matching,2539,0.125652
+US,USC,1986,64,target weighting,2539,0.126903
+US,USC,1989,86,leave one out,2748,0.114939
+US,USC,1989,86,leave three out,2748,0.137111
+US,USC,1989,86,200 km blocks,2748,0.158162
+US,USC,1989,86,distance matching,2748,0.11517
+US,USC,1989,86,target weighting,2748,0.115629
+US,USC,1992,93,leave one out,3000,0.120602
+US,USC,1992,93,leave three out,3000,0.142924
+US,USC,1992,93,200 km blocks,3000,0.16067
+US,USC,1992,93,distance matching,3000,0.121746
+US,USC,1992,93,target weighting,3000,0.117382
+US,USC,1995,173,leave one out,3000,0.122298
+US,USC,1995,173,leave three out,3000,0.142153
+US,USC,1995,173,200 km blocks,3000,0.1683
+US,USC,1995,173,distance matching,3000,0.123748
+US,USC,1995,173,target weighting,3000,0.117619
+US,USC,1998,150,leave one out,3000,0.117677
+US,USC,1998,150,leave three out,3000,0.139871
+US,USC,1998,150,200 km blocks,3000,0.160266
+US,USC,1998,150,distance matching,3000,0.121133
+US,USC,1998,150,target weighting,3000,0.115235
+US,USC,2001,155,leave one out,2990,0.118328
+US,USC,2001,155,leave three out,2990,0.139383
+US,USC,2001,155,200 km blocks,2990,0.159188
+US,USC,2001,155,distance matching,2990,0.122592
+US,USC,2001,155,target weighting,2990,0.11828
+US,USC,2004,121,leave one out,3000,0.126381
+US,USC,2004,121,leave three out,3000,0.146406
+US,USC,2004,121,200 km blocks,3000,0.162673
+US,USC,2004,121,distance matching,3000,0.126759
+US,USC,2004,121,target weighting,3000,0.118933
+US,USC,2007,234,leave one out,3000,0.12425
+US,USC,2007,234,leave three out,3000,0.141444
+US,USC,2007,234,200 km blocks,3000,0.164126
+US,USC,2007,234,distance matching,3000,0.12425
+US,USC,2007,234,target weighting,3000,0.12038
+US,USC,2013,76,leave one out,3000,0.113046
+US,USC,2013,76,leave three out,3000,0.13152
+US,USC,2013,76,200 km blocks,3000,0.157216
+US,USC,2013,76,distance matching,3000,0.114824
+US,USC,2013,76,target weighting,3000,0.103718
+US,USC,2016,82,leave one out,3000,0.118984
+US,USC,2016,82,leave three out,3000,0.139919
+US,USC,2016,82,200 km blocks,3000,0.167587
+US,USC,2016,82,distance matching,3000,0.121531
+US,USC,2016,82,target weighting,3000,0.116199
+US,USC,2019,73,leave one out,3000,0.117362
+US,USC,2019,73,leave three out,3000,0.136183
+US,USC,2019,73,200 km blocks,3000,0.156761
+US,USC,2019,73,distance matching,3000,0.118654
+US,USC,2019,73,target weighting,3000,0.105925
+US,USS,1980,79,leave one out,376,0.206831
+US,USS,1980,79,leave three out,376,0.214625
+US,USS,1980,79,200 km blocks,376,0.241138
+US,USS,1980,79,distance matching,376,0.217717
+US,USS,1980,79,target weighting,376,0.268161
+US,USS,1983,51,leave one out,473,0.191355
+US,USS,1983,51,leave three out,473,0.207485
+US,USS,1983,51,200 km blocks,473,0.216531
+US,USS,1983,51,distance matching,473,0.197522
+US,USS,1983,51,target weighting,473,0.178694
+US,USS,1986,29,leave one out,525,0.204898
+US,USS,1986,29,leave three out,525,0.210439
+US,USS,1986,29,200 km blocks,525,0.245091
+US,USS,1986,29,distance matching,525,0.210627
+US,USS,1986,29,target weighting,525,0.216034
+US,USS,1989,17,leave one out,553,0.205654
+US,USS,1989,17,leave three out,553,0.216381
+US,USS,1989,17,200 km blocks,553,0.245343
+US,USS,1989,17,distance matching,553,0.223596
+US,USS,1989,17,target weighting,553,0.22393
+US,USS,1992,23,leave one out,566,0.212694
+US,USS,1992,23,leave three out,566,0.22436
+US,USS,1992,23,200 km blocks,566,0.265561
+US,USS,1992,23,distance matching,566,0.224351
+US,USS,1992,23,target weighting,566,0.230465
+US,USS,1995,28,leave one out,587,0.206387
+US,USS,1995,28,leave three out,587,0.218635
+US,USS,1995,28,200 km blocks,587,0.261454
+US,USS,1995,28,distance matching,587,0.211702
+US,USS,1995,28,target weighting,587,0.217966
+US,USS,1998,38,leave one out,618,0.212996
+US,USS,1998,38,leave three out,618,0.228969
+US,USS,1998,38,200 km blocks,618,0.269149
+US,USS,1998,38,distance matching,618,0.230697
+US,USS,1998,38,target weighting,618,0.235349
+US,USS,2001,34,leave one out,663,0.206206
+US,USS,2001,34,leave three out,663,0.221101
+US,USS,2001,34,200 km blocks,663,0.256889
+US,USS,2001,34,distance matching,663,0.211444
+US,USS,2001,34,target weighting,663,0.207715
+US,USS,2004,27,leave one out,694,0.220781
+US,USS,2004,27,leave three out,694,0.243678
+US,USS,2004,27,200 km blocks,694,0.282759
+US,USS,2004,27,distance matching,694,0.236597
+US,USS,2004,27,target weighting,694,0.265136
+US,USS,2007,55,leave one out,724,0.216722
+US,USS,2007,55,leave three out,724,0.236076
+US,USS,2007,55,200 km blocks,724,0.27588
+US,USS,2007,55,distance matching,724,0.232752
+US,USS,2007,55,target weighting,724,0.211098
+US,USS,2010,45,leave one out,775,0.210854
+US,USS,2010,45,leave three out,775,0.236321
+US,USS,2010,45,200 km blocks,775,0.272318
+US,USS,2010,45,distance matching,775,0.219736
+US,USS,2010,45,target weighting,775,0.196859
+US,USW,1929,15,leave one out,114,0.240853
+US,USW,1929,15,leave three out,114,0.268534
+US,USW,1929,15,200 km blocks,114,0.256452
+US,USW,1929,15,distance matching,114,0.240646
+US,USW,1929,15,target weighting,114,0.241025
+US,USW,1935,24,leave one out,124,0.187617
+US,USW,1935,24,leave three out,124,0.215219
+US,USW,1935,24,200 km blocks,124,0.197836
+US,USW,1935,24,distance matching,124,0.187617
+US,USW,1935,24,target weighting,124,0.16397
+US,USW,1938,34,leave one out,150,0.183684
+US,USW,1938,34,leave three out,150,0.209748
+US,USW,1938,34,200 km blocks,150,0.207239
+US,USW,1938,34,distance matching,150,0.183684
+US,USW,1938,34,target weighting,150,0.165514
+US,USW,1941,18,leave one out,193,0.161399
+US,USW,1941,18,leave three out,193,0.193182
+US,USW,1941,18,200 km blocks,193,0.174934
+US,USW,1941,18,distance matching,193,0.170846
+US,USW,1941,18,target weighting,193,0.143481
+US,USW,1944,48,leave one out,256,0.193064
+US,USW,1944,48,leave three out,256,0.231024
+US,USW,1944,48,200 km blocks,256,0.214395
+US,USW,1944,48,distance matching,256,0.193064
+US,USW,1944,48,target weighting,256,0.181905
+US,USW,1947,291,leave one out,405,0.188206
+US,USW,1947,291,leave three out,405,0.235984
+US,USW,1947,291,200 km blocks,405,0.223834
+US,USW,1947,291,distance matching,405,0.190489
+US,USW,1947,291,target weighting,405,0.19137
+US,USW,1950,50,leave one out,662,0.17261
+US,USW,1950,50,leave three out,662,0.21694
+US,USW,1950,50,200 km blocks,662,0.227009
+US,USW,1950,50,distance matching,662,0.181819
+US,USW,1950,50,target weighting,662,0.170624
+US,USW,1953,23,leave one out,681,0.158431
+US,USW,1953,23,leave three out,681,0.190163
+US,USW,1953,23,200 km blocks,681,0.204923
+US,USW,1953,23,distance matching,681,0.166485
+US,USW,1953,23,target weighting,681,0.157907
+US,USW,1956,27,leave one out,678,0.169075
+US,USW,1956,27,leave three out,678,0.198679
+US,USW,1956,27,200 km blocks,678,0.21068
+US,USW,1956,27,distance matching,678,0.17744
+US,USW,1956,27,target weighting,678,0.157571
+US,USW,1959,26,leave one out,690,0.16357
+US,USW,1959,26,leave three out,690,0.19317
+US,USW,1959,26,200 km blocks,690,0.19188
+US,USW,1959,26,distance matching,690,0.166712
+US,USW,1959,26,target weighting,690,0.163565
+US,USW,1998,60,leave one out,854,0.175959
+US,USW,1998,60,leave three out,854,0.203124
+US,USW,1998,60,200 km blocks,854,0.211922
+US,USW,1998,60,distance matching,854,0.179356
+US,USW,1998,60,target weighting,854,0.167079
+US,USW,2001,74,leave one out,903,0.16925
+US,USW,2001,74,leave three out,903,0.184357
+US,USW,2001,74,200 km blocks,903,0.190215
+US,USW,2001,74,distance matching,903,0.16925
+US,USW,2001,74,target weighting,903,0.169553
+US,USW,2004,49,leave one out,971,0.178798
+US,USW,2004,49,leave three out,971,0.203108
+US,USW,2004,49,200 km blocks,971,0.215088
+US,USW,2004,49,distance matching,971,0.180112
+US,USW,2004,49,target weighting,971,0.175325
+US,USW,2007,78,leave one out,1043,0.180037
+US,USW,2007,78,leave three out,1043,0.205026
+US,USW,2007,78,200 km blocks,1043,0.216386
+US,USW,2007,78,distance matching,1043,0.181959
+US,USW,2007,78,target weighting,1043,0.276945
