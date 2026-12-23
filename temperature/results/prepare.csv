@@ -1,0 +1,4 @@
+kind,networks,countries,waves,stations,twice,for_tests,for_groups,matched,matched_far,worst_balance,worst_country,remote_twins,hidden_twins
+new,12,9,174,12969,0,9,7,43.1,31.2,0.036,0.17 AS,14438,13868
+swap,10,8,109,727,0,6,4,51.4,46.4,0.037,0.09 GM,1117,1100
+placebo,12,9,183,38674,,9,7,53.9,46.4,0.043,0.13 AS,43979,39703

@@ -1,0 +1,10 @@
+country,waves,new,cells,matched,matched_cells,tests,groups
+US,69,6970,180,3074,123,True,True
+CA,36,2476,165,663,54,True,True
+MX,24,2326,35,1286,34,True,True
+GM,18,569,12,401,12,True,True
+AS,12,308,73,39,18,True,True
+SW,8,198,16,100,15,True,True
+FI,5,70,13,28,9,True,True
+CH,1,35,30,3,2,True,False
+NO,1,17,11,2,2,True,False

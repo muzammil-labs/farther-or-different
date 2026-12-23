@@ -1,0 +1,19 @@
+check,country,gap,var,n,cells,counts
+leave one out,AS,0.0194664,0.000833712,875,92,True
+remote twins,AS,0.0267637,0.00942642,88,23,True
+leave one out,CA,-0.00457698,0.000218822,5305,173,True
+remote twins,CA,0.0533314,0.000794455,1258,54,True
+leave one out,CH,0.0466994,0.0332192,29,24,True
+remote twins,CH,-0.174229,0.357418,3,3,False
+leave one out,FI,0.034911,0.00360948,178,15,True
+remote twins,FI,0.0773796,0.0212581,50,10,True
+leave one out,GM,-0.0498808,0.000506854,1639,12,True
+remote twins,GM,0.0342938,0.000981851,1191,12,True
+leave one out,MX,-0.0134928,0.000194384,5178,39,True
+remote twins,MX,0.0128805,0.000525699,3019,33,True
+leave one out,NO,0.173316,0.0712172,13,10,True
+remote twins,NO,-6.2382,0.187734,1,1,False
+leave one out,SW,-0.0895002,0.00114564,455,18,True
+remote twins,SW,0.11493,0.00611459,227,16,True
+leave one out,US,-0.0141701,4.72502e-05,25002,181,True
+remote twins,US,0.0162941,0.00010136,14998,129,True

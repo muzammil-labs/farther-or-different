@@ -1,0 +1,3 @@
+check,countries,mean,low,high,spread,next_low,next_high,verdict,direction,passed
+leave one out,9,-0.0170629,-0.039509,0.00538319,0.0164289,-0.0622176,0.0280918,same,-1,True
+remote twins,7,0.0217651,0.00134717,0.042183,0,0.000315218,0.0432149,different by less than 10%,1,False
