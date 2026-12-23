@@ -16,6 +16,10 @@
 
 **In plain numbers.** At the most remote places leave one out was foretold to be 38.7% too hopeful. It was 41.5% too hopeful. Corrected by the ratio, it would have been 4.5% off.
 
+![Foretold and found gap of leave one out at the most remote places in six years, and real errors of ten groups of new places against the uncertainty that the map states](test_of_the_ratio.png)
+
+Left: every year under the same rules. Only 2024 and 2025 had no part in finding the ratio. Right: the new places of these two years, sorted by the uncertainty that the map states there. Intervals are 90% and count 3-degree cells.
+
 ## What is not as foretold
 
 - **Errors grew faster than the ratio says.** The interval for the power leaves out 1. All six years of this kind since 2014 lie above 1 (1.12, 1.26, 1.18, 1.11, 1.29, 1.35). So in this network the ratio corrects a little too little at the most isolated places.
