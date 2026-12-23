@@ -1,0 +1,9 @@
+part,name,countries,stations,gap,low,high,verdict,spread,next_low,next_high
+test,leave one out,13,35444,-3.4062,-9.6717,3.2939,right within 10%,6.2107,-21.278,18.523
+test,leave three out,13,35444,9.5203,2.9705,16.487,too gloomy,5.4871,-8.666,31.328
+test,200 km blocks,13,35444,29.645,13.483,48.108,too gloomy,13.785,-17.255,103.13
+test,distance matching,13,35444,0.14504,-7.0021,7.8415,right within 10%,7.0756,-20.614,26.332
+test,target weighting,13,35444,-0.25289,-6.8869,6.8538,right within 10%,6.3823,-19.164,23.082
+look-alikes,new vs remote,11,19350,1.9928,-2.8228,7.047,same,3.7241,-9.5318,14.985
+look-alikes,new vs hidden,11,19350,0.024507,-4.7333,5.0199,same,3.5272,-10.826,12.196
+look-alikes,remote vs hidden,11,19350,-2.6513,-5.8549,0.66126,same,1.7225,-8.4132,3.473

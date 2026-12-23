@@ -1,0 +1,121 @@
+part,name,country,gap,var,n,cells
+test,leave one out,AS,-0.045558,0.000275206,9115,107
+test,leave three out,AS,0.0879985,0.000277713,9115,107
+test,200 km blocks,AS,0.462255,0.00165362,9115,107
+test,distance matching,AS,-0.0272748,0.000276794,9115,107
+test,target weighting,AS,-0.029745,0.00023746,9115,107
+look-alikes,new vs remote,AS,0.0518681,0.00026559,5987,79
+look-alikes,new vs hidden,AS,0.0236353,0.000252412,5987,79
+look-alikes,remote vs hidden,AS,-0.0282328,0.00017513,5987,79
+test,leave one out,BR,0.0949333,0.00146286,3886,108
+test,leave three out,BR,0.157496,0.00148023,3886,108
+test,200 km blocks,BR,0.291421,0.00121,3886,108
+test,distance matching,BR,0.174004,0.00158613,3886,108
+test,target weighting,BR,0.143596,0.00150778,3886,108
+look-alikes,new vs remote,BR,-0.0466956,0.00125505,1759,67
+look-alikes,new vs hidden,BR,-0.0597383,0.00140232,1759,67
+look-alikes,remote vs hidden,BR,-0.0130426,0.00105445,1759,67
+test,leave one out,CA,-0.0497312,0.000747052,3357,163
+test,leave three out,CA,0.112646,0.000869369,3357,163
+test,200 km blocks,CA,0.276994,0.0038909,3357,163
+test,distance matching,CA,-0.0198226,0.000724991,3357,163
+test,target weighting,CA,-0.02993,0.000803938,3357,163
+look-alikes,new vs remote,CA,0.0225608,0.00220379,1005,56
+look-alikes,new vs hidden,CA,0.0292933,0.000873303,1005,56
+look-alikes,remote vs hidden,CA,0.00673251,0.00160374,1005,56
+test,leave one out,CH,-0.35268,0.0484662,37,31
+test,leave three out,CH,-0.281756,0.0441474,37,31
+test,200 km blocks,CH,-0.310249,0.0536515,37,31
+test,distance matching,CH,-0.317803,0.0477214,37,31
+test,target weighting,CH,-0.338409,0.0494127,37,31
+look-alikes,new vs remote,CH,0.397601,0.181067,3,2
+look-alikes,new vs hidden,CH,0.331405,0.175495,3,2
+look-alikes,remote vs hidden,CH,-0.066196,0.102738,3,2
+test,leave one out,FI,0.077031,0.00693208,271,14
+test,leave three out,FI,0.136082,0.00503087,271,14
+test,200 km blocks,FI,0.3107,0.00480321,271,14
+test,distance matching,FI,0.0838057,0.00677409,271,14
+test,target weighting,FI,0.0923063,0.00626393,271,14
+look-alikes,new vs remote,FI,-0.147961,0.00916748,172,11
+look-alikes,new vs hidden,FI,-0.0843152,0.00688048,172,11
+look-alikes,remote vs hidden,FI,0.0636462,0.00496975,172,11
+test,leave one out,GM,-0.0173885,0.000946453,426,12
+test,leave three out,GM,0.190603,0.000981739,426,12
+test,200 km blocks,GM,0.399092,0.00314723,426,12
+test,distance matching,GM,0.0193336,0.000780405,426,12
+test,target weighting,GM,0.0211729,0.00143204,426,12
+look-alikes,new vs remote,GM,-0.00964764,0.0018698,322,11
+look-alikes,new vs hidden,GM,-0.263957,0.014041,322,11
+look-alikes,remote vs hidden,GM,-0.254309,0.0135727,322,11
+test,leave one out,IN,-0.125617,0.00509854,914,48
+test,leave three out,IN,-0.021835,0.00519072,914,48
+test,200 km blocks,IN,0.170705,0.00579841,914,48
+test,distance matching,IN,-0.100653,0.00505978,914,48
+test,target weighting,IN,-0.109106,0.00491342,914,48
+look-alikes,new vs remote,IN,0.0415915,0.00481262,559,39
+look-alikes,new vs hidden,IN,0.029638,0.00449639,559,39
+look-alikes,remote vs hidden,IN,-0.0119535,0.00182711,559,39
+test,leave one out,KZ,-0.264584,0.0286959,16,14
+test,leave three out,KZ,-0.156509,0.0315502,16,14
+test,200 km blocks,KZ,-0.202382,0.0291778,16,14
+test,distance matching,KZ,-0.188617,0.0305015,16,14
+test,target weighting,KZ,-0.325269,0.027356,16,14
+look-alikes,new vs remote,KZ,0.22648,0.107787,5,5
+look-alikes,new vs hidden,KZ,0.493391,0.0882246,5,5
+look-alikes,remote vs hidden,KZ,0.266911,0.0724154,5,5
+test,leave one out,MX,-0.0772777,0.000574652,2622,37
+test,leave three out,MX,0.0258452,0.000571655,2622,37
+test,200 km blocks,MX,0.253402,0.00266988,2622,37
+test,distance matching,MX,-0.0610566,0.000556609,2622,37
+test,target weighting,MX,-0.0658089,0.000561015,2622,37
+look-alikes,new vs remote,MX,0.0687736,0.00140359,1450,33
+look-alikes,new vs hidden,MX,0.0827928,0.00284852,1450,33
+look-alikes,remote vs hidden,MX,0.0140192,0.00163102,1450,33
+test,leave one out,NL,0.186383,0.016949,18,3
+test,leave three out,NL,0.259877,0.019068,18,3
+test,200 km blocks,NL,0.454104,0.00962161,18,3
+test,distance matching,NL,0.186304,0.0165941,18,3
+test,target weighting,NL,0.216914,0.0136896,18,3
+look-alikes,new vs remote,NL,-0.247536,0.0718706,11,3
+look-alikes,new vs hidden,NL,-0.287266,0.0813452,11,3
+look-alikes,remote vs hidden,NL,-0.0397301,0.0169736,11,3
+test,leave one out,NO,-0.0540695,0.00794817,72,19
+test,leave three out,NO,0.130785,0.00945082,72,19
+test,200 km blocks,NO,0.373645,0.0267386,72,19
+test,distance matching,NO,0.00394563,0.00877885,72,19
+test,target weighting,NO,-0.0109386,0.00726693,72,19
+look-alikes,new vs remote,NO,0.117344,0.0154111,33,9
+look-alikes,new vs hidden,NO,-0.0386436,0.0340729,33,9
+look-alikes,remote vs hidden,NO,-0.155987,0.00846554,33,9
+test,leave one out,RS,-0.152906,0.0100706,84,69
+test,leave three out,RS,-0.00937607,0.0103667,84,69
+test,200 km blocks,RS,-0.0703352,0.0104902,84,69
+test,distance matching,RS,-0.0592808,0.0102922,84,69
+test,target weighting,RS,0.0986898,0.0119069,84,69
+look-alikes,new vs remote,RS,0.248569,0.121154,8,7
+look-alikes,new vs hidden,RS,0.736509,0.10824,8,7
+look-alikes,remote vs hidden,RS,0.487939,0.0784194,8,7
+test,leave one out,SF,0.0653309,0.00220182,650,20
+test,leave three out,SF,0.164772,0.00342477,650,20
+test,200 km blocks,SF,0.302781,0.0039039,650,20
+test,distance matching,SF,0.112778,0.00234358,650,20
+test,target weighting,SF,0.0679254,0.00231922,650,20
+look-alikes,new vs remote,SF,-0.0772888,0.00273199,292,18
+look-alikes,new vs hidden,SF,-0.0656381,0.00753165,292,18
+look-alikes,remote vs hidden,SF,0.0116506,0.00927309,292,18
+test,leave one out,SW,-0.00639727,0.00103188,756,18
+test,leave three out,SW,0.0801057,0.000808454,756,18
+test,200 km blocks,SW,0.211169,0.00185955,756,18
+test,distance matching,SW,0.0171204,0.00100164,756,18
+test,target weighting,SW,0.0171391,0.00119333,756,18
+look-alikes,new vs remote,SW,0.0253952,0.000874878,571,16
+look-alikes,new vs hidden,SW,-0.00337568,0.000444275,571,16
+look-alikes,remote vs hidden,SW,-0.0287709,0.00133138,571,16
+test,leave one out,US,-0.111241,0.000241084,13254,177
+test,leave three out,US,0.0421972,0.000326275,13254,177
+test,200 km blocks,US,0.264982,0.000987995,13254,177
+test,distance matching,US,-0.0702394,0.000249348,13254,177
+test,target weighting,US,-0.0726228,0.00022942,13254,177
+look-alikes,new vs remote,US,0.0601137,0.000298661,7200,131
+look-alikes,new vs hidden,US,0.0108864,0.000399851,7200,131
+look-alikes,remote vs hidden,US,-0.0492273,0.000233367,7200,131
