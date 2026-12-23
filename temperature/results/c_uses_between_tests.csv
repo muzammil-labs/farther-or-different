@@ -1,0 +1,5 @@
+test,against,more,low,high,countries_higher,countries
+leave three out,leave one out,10.21,2.904,18.04,9,9
+200 km blocks,leave one out,8.876,1.697,16.56,8,9
+distance matching,leave one out,2.676,0.1987,5.216,9,9
+target weighting,leave one out,7.543,-3.264,19.56,8,9

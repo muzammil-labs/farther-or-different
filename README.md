@@ -8,6 +8,8 @@
 
 **Tested on years not read before** ([RESULTS-D.md](design/run_d/RESULTS-D.md)): the ratio was found after the opening, so its rules were made public before the rain of 2024 and 2025 was read. At the most remote places leave one out was foretold to be 39% too hopeful, and it was 42%. All three predictions held. Errors grew faster than the ratio says (power 1.31 instead of 1), and nearly all of these gauges are in the United States.
 
+**Tested on temperature** ([RESULTS-C.md](design/run_c/RESULTS-C.md)): again with rules and promises made public first, at 12,969 new stations. One of three predictions held, and two stayed unclear. The ratio foretold a gap of 22% at the most remote places, and 31% was found. So for temperature it is supported, but not settled.
+
 Maps are made from stations and used at places without stations. To say how wrong a map is there, people hide stations and predict them from the rest. Five such tests are in use, and they can disagree. Here each test first writes down the error it promises at places where stations opened later. Then the true error is opened.
 
 ![What five tests promise against the real error, for three uses of the map](figures/paper_1_three_uses.png)
@@ -35,7 +37,7 @@ To see why a test is right or wrong, every new station is also compared with old
 | `checks/` | Three recounts, written apart from the main code |
 | [EXPLORE.md](EXPLORE.md), `explore/` | Everything done after the opening, with its code |
 | [`tool/map_error.py`](tool/map_error.py) | One file: how wrong is your station map where you will use it? |
-| `design/run_c/`, `temperature/` | A pre-registered test of the ratio on yearly temperature: rules, [one amendment](design/run_c/AMENDMENT-C1.md), plan, rehearsal and code. The promises are saved, and the true errors are still sealed |
+| [`design/run_c/`](design/run_c/RESULTS-C.md), `temperature/` | A pre-registered test of the ratio on yearly temperature, with [one amendment](design/run_c/AMENDMENT-C1.md): supported, not settled. 22% foretold, 31% found |
 | [`design/run_d/`](design/run_d/RESULTS-D.md) | A pre-registered test on rain that nobody in this study had read. In 2024 and 2025 the ratio held: 39% foretold, 42% found. 2026 follows in February 2027 |
 | `design/` | Design check on made-up rain, with its results |
 | `data_meta/` | NOAA's station lists of 11 December 2026, and its notes on the files |

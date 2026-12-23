@@ -1,0 +1,7 @@
+use,rule,countries,stations,gap,low,high,low90,high90,spread,verdict,direction
+all,leave one out,9,12969,-3.5328,-12.168,5.9515,-8.4183,1.6134,4.6234,same,-1
+all,difference of variances added,9,12969,-3.8882,-10.496,3.207,-7.6081,-0.018587,2.1268,same,-1
+remote,leave one out,7,1657,-17.432,-52.17,42.537,-37.979,9.924,34.075,unclear,-1
+remote,difference of variances added,7,1657,2.7267,-29.546,49.782,-15.697,25.177,21.197,unclear,1
+area,leave one out,9,12969,-10.482,-22.109,2.8796,-17.125,-3.3073,6.9842,unclear,-1
+area,difference of variances added,9,12969,-4.2575,-13.359,5.8001,-9.4137,1.1921,2.6679,unclear,-1

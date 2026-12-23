@@ -1,0 +1,10 @@
+rule,gain,low,high,countries_better,countries
+"profile, leave one out",-0.2687,-3.972,3.435,4,9
+"profile, nine ways of hiding",0.2162,-1.703,2.135,4,9
+1 nearest,-255.4,-394.5,-116.3,0,9
+8 nearest,0.07066,-2.976,3.118,4,9
+30 nearest,3.14,0.06242,6.218,7,9
+ratio,0.8889,-0.5585,2.336,7,9
+"ratio, 30 nearest",2.964,-0.5014,6.43,8,9
+profile over uncertainty,0.5913,-1.895,3.078,4,9
+"profile over uncertainty, nine ways",0.1003,-1.817,2.017,3,9

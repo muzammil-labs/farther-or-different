@@ -1,0 +1,4 @@
+chosen,old_power,old_power_low,old_power_high,new_power,new_power_low,new_power_high,new_level,new_level_low,new_level_high,new_countries,cases,slope,typical_miss,largest_miss
+old stations,1.171,1.047,1.295,1.07,0.6775,1.463,3.91,-0.9502,9.008,9,48,0.7564,5.312,10.62
+registered,1.245,0.8335,1.656,1.178,0.68,1.676,3.922,-0.9871,9.075,9,48,0.9731,4.41,8.483
+"one for all: 150 km, 0.3",1.875,0.9164,2.834,1.385,0.6534,2.116,4.004,-0.9199,9.172,9,48,1.095,5.149,15.81

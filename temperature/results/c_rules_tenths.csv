@@ -1,0 +1,201 @@
+sort,rule,tenth,gap,low,high,countries
+by_uncertainty,leave one out,1,-0.15427,-0.26627,-0.042265,6
+by_uncertainty,leave one out,2,-0.052668,-0.14738,0.04204,5
+by_uncertainty,leave one out,3,-0.017851,-0.11792,0.082222,5
+by_uncertainty,leave one out,4,0.034904,-0.064539,0.13435,5
+by_uncertainty,leave one out,5,0.025735,-0.14366,0.19513,5
+by_uncertainty,leave one out,6,-0.026682,-0.20129,0.14792,5
+by_uncertainty,leave one out,7,0.082916,-0.002945,0.16878,7
+by_uncertainty,leave one out,8,0.060797,-0.03665,0.15824,5
+by_uncertainty,leave one out,9,0.093495,-0.0079813,0.19497,5
+by_uncertainty,leave one out,10,0.30657,-0.0261,0.63924,6
+by_uncertainty,"profile, leave one out",1,0.034793,-0.082686,0.15227,6
+by_uncertainty,"profile, leave one out",2,0.048318,-0.050764,0.1474,5
+by_uncertainty,"profile, leave one out",3,0.062496,-0.036423,0.16141,5
+by_uncertainty,"profile, leave one out",4,0.094358,-0.0070333,0.19575,5
+by_uncertainty,"profile, leave one out",5,0.048182,-0.16073,0.2571,5
+by_uncertainty,"profile, leave one out",6,-0.006055,-0.17564,0.16353,5
+by_uncertainty,"profile, leave one out",7,0.093019,0.0042629,0.18178,7
+by_uncertainty,"profile, leave one out",8,0.049462,-0.064585,0.16351,5
+by_uncertainty,"profile, leave one out",9,0.025985,-0.075279,0.12725,5
+by_uncertainty,"profile, leave one out",10,-0.027387,-0.25267,0.1979,6
+by_uncertainty,"profile, nine ways of hiding",1,0.019835,-0.10745,0.14712,6
+by_uncertainty,"profile, nine ways of hiding",2,0.038558,-0.063593,0.14071,5
+by_uncertainty,"profile, nine ways of hiding",3,0.044359,-0.057185,0.1459,5
+by_uncertainty,"profile, nine ways of hiding",4,0.081141,-0.020831,0.18311,5
+by_uncertainty,"profile, nine ways of hiding",5,0.072545,-0.064973,0.21006,5
+by_uncertainty,"profile, nine ways of hiding",6,-0.012762,-0.17047,0.14495,5
+by_uncertainty,"profile, nine ways of hiding",7,0.095659,0.0093696,0.18195,7
+by_uncertainty,"profile, nine ways of hiding",8,0.062323,-0.063983,0.18863,5
+by_uncertainty,"profile, nine ways of hiding",9,0.068062,-0.037896,0.17402,5
+by_uncertainty,"profile, nine ways of hiding",10,0.192,-0.034221,0.41823,6
+by_uncertainty,1 nearest,1,-0.076368,-0.18298,0.030241,6
+by_uncertainty,1 nearest,2,-0.072784,-0.36748,0.22192,5
+by_uncertainty,1 nearest,3,0.02194,-0.074484,0.11836,5
+by_uncertainty,1 nearest,4,0.048739,-0.050397,0.14788,5
+by_uncertainty,1 nearest,5,0.054378,-0.045049,0.15381,5
+by_uncertainty,1 nearest,6,-0.00045735,-0.097385,0.09647,5
+by_uncertainty,1 nearest,7,0.039163,-0.048783,0.12711,7
+by_uncertainty,1 nearest,8,-0.0060933,-0.17327,0.16108,5
+by_uncertainty,1 nearest,9,-0.013809,-0.1593,0.13168,5
+by_uncertainty,1 nearest,10,-0.11418,-0.34904,0.12067,6
+by_uncertainty,8 nearest,1,-0.043662,-0.12251,0.035184,6
+by_uncertainty,8 nearest,2,0.013791,-0.087417,0.115,5
+by_uncertainty,8 nearest,3,-0.015015,-0.086551,0.056521,5
+by_uncertainty,8 nearest,4,0.053012,-0.027618,0.13364,5
+by_uncertainty,8 nearest,5,0.079371,-0.014097,0.17284,5
+by_uncertainty,8 nearest,6,0.0039199,-0.12947,0.13731,5
+by_uncertainty,8 nearest,7,0.060429,-0.0069445,0.1278,7
+by_uncertainty,8 nearest,8,0.066518,-0.087276,0.22031,5
+by_uncertainty,8 nearest,9,0.046395,-0.042615,0.1354,5
+by_uncertainty,8 nearest,10,0.045322,-0.2107,0.30134,6
+by_uncertainty,30 nearest,1,-0.092677,-0.17576,-0.0095953,6
+by_uncertainty,30 nearest,2,0.016169,-0.067453,0.099791,5
+by_uncertainty,30 nearest,3,0.0057111,-0.066199,0.077621,5
+by_uncertainty,30 nearest,4,0.063735,-0.013558,0.14103,5
+by_uncertainty,30 nearest,5,0.071461,-0.023165,0.16609,5
+by_uncertainty,30 nearest,6,-0.01464,-0.15251,0.12323,5
+by_uncertainty,30 nearest,7,0.075469,0.010956,0.13998,7
+by_uncertainty,30 nearest,8,0.066489,-0.079095,0.21207,5
+by_uncertainty,30 nearest,9,0.050881,-0.023426,0.12519,5
+by_uncertainty,30 nearest,10,0.14432,-0.10577,0.39441,6
+by_uncertainty,ratio,1,0.04445,-0.066082,0.15498,6
+by_uncertainty,ratio,2,0.051061,-0.043982,0.1461,5
+by_uncertainty,ratio,3,0.052985,-0.044489,0.15046,5
+by_uncertainty,ratio,4,0.080379,-0.019017,0.17978,5
+by_uncertainty,ratio,5,0.049495,-0.12373,0.22272,5
+by_uncertainty,ratio,6,-0.018088,-0.18965,0.15348,5
+by_uncertainty,ratio,7,0.074345,-0.011553,0.16024,7
+by_uncertainty,ratio,8,0.026593,-0.073943,0.12713,5
+by_uncertainty,ratio,9,0.013085,-0.088088,0.11426,5
+by_uncertainty,ratio,10,0.034122,-0.21793,0.28618,6
+by_uncertainty,"ratio, 30 nearest",1,-0.011535,-0.091433,0.068364,6
+by_uncertainty,"ratio, 30 nearest",2,0.055191,-0.013444,0.12383,5
+by_uncertainty,"ratio, 30 nearest",3,0.026804,-0.043481,0.097088,5
+by_uncertainty,"ratio, 30 nearest",4,0.081154,0.0047808,0.15753,5
+by_uncertainty,"ratio, 30 nearest",5,0.078284,-0.01626,0.17283,5
+by_uncertainty,"ratio, 30 nearest",6,-0.016329,-0.16259,0.12994,5
+by_uncertainty,"ratio, 30 nearest",7,0.069966,0.0048377,0.13509,7
+by_uncertainty,"ratio, 30 nearest",8,0.036072,-0.090869,0.16301,5
+by_uncertainty,"ratio, 30 nearest",9,-0.0019989,-0.077713,0.073715,5
+by_uncertainty,"ratio, 30 nearest",10,-0.033474,-0.24424,0.1773,6
+by_uncertainty,profile over uncertainty,1,0.089349,-0.074748,0.25345,6
+by_uncertainty,profile over uncertainty,2,0.11157,0.014407,0.20873,5
+by_uncertainty,profile over uncertainty,3,0.085987,-0.013541,0.18552,5
+by_uncertainty,profile over uncertainty,4,0.10254,0.0018559,0.20322,5
+by_uncertainty,profile over uncertainty,5,0.080258,-0.05585,0.21637,5
+by_uncertainty,profile over uncertainty,6,-0.0049236,-0.19274,0.18289,5
+by_uncertainty,profile over uncertainty,7,0.061434,-0.042418,0.16529,7
+by_uncertainty,profile over uncertainty,8,0.013999,-0.082105,0.1101,5
+by_uncertainty,profile over uncertainty,9,-0.00024122,-0.099448,0.098966,5
+by_uncertainty,profile over uncertainty,10,-0.086747,-0.35874,0.18525,6
+by_uncertainty,"profile over uncertainty, nine ways",1,0.035857,-0.11799,0.1897,6
+by_uncertainty,"profile over uncertainty, nine ways",2,0.084219,-0.016631,0.18507,5
+by_uncertainty,"profile over uncertainty, nine ways",3,0.060719,-0.040025,0.16146,5
+by_uncertainty,"profile over uncertainty, nine ways",4,0.084207,-0.017221,0.18563,5
+by_uncertainty,"profile over uncertainty, nine ways",5,0.068489,-0.048732,0.18571,5
+by_uncertainty,"profile over uncertainty, nine ways",6,-0.020331,-0.19108,0.15042,5
+by_uncertainty,"profile over uncertainty, nine ways",7,0.063931,-0.063396,0.19126,7
+by_uncertainty,"profile over uncertainty, nine ways",8,0.051987,-0.11686,0.22084,5
+by_uncertainty,"profile over uncertainty, nine ways",9,0.042131,-0.089302,0.17356,5
+by_uncertainty,"profile over uncertainty, nine ways",10,0.10717,-0.10139,0.31573,6
+by_distance,leave one out,1,-0.088654,-0.20874,0.031435,6
+by_distance,leave one out,2,-0.032854,-0.16751,0.1018,6
+by_distance,leave one out,3,-0.004588,-0.10009,0.090914,6
+by_distance,leave one out,4,0.036301,-0.050213,0.12282,6
+by_distance,leave one out,5,0.00086076,-0.16829,0.17001,6
+by_distance,leave one out,6,0.044898,-0.050296,0.14009,6
+by_distance,leave one out,7,0.081608,-0.012774,0.17599,6
+by_distance,leave one out,8,0.08148,-0.049934,0.21289,6
+by_distance,leave one out,9,0.083112,-0.080376,0.2466,7
+by_distance,leave one out,10,0.15279,-0.23415,0.53973,7
+by_distance,"profile, leave one out",1,0.12329,-0.023232,0.26982,6
+by_distance,"profile, leave one out",2,0.078398,-0.01324,0.17004,6
+by_distance,"profile, leave one out",3,0.081163,-0.015685,0.17801,6
+by_distance,"profile, leave one out",4,0.10352,0.016827,0.19022,6
+by_distance,"profile, leave one out",5,0.058655,-0.098199,0.21551,6
+by_distance,"profile, leave one out",6,0.073592,-0.021099,0.16828,6
+by_distance,"profile, leave one out",7,0.08744,-0.0069976,0.18188,6
+by_distance,"profile, leave one out",8,0.054066,-0.077678,0.18581,6
+by_distance,"profile, leave one out",9,-0.012869,-0.13838,0.11265,7
+by_distance,"profile, leave one out",10,-0.12946,-0.40375,0.14483,7
+by_distance,"profile, nine ways of hiding",1,0.11097,-0.067209,0.28914,6
+by_distance,"profile, nine ways of hiding",2,0.052098,-0.040452,0.14465,6
+by_distance,"profile, nine ways of hiding",3,0.058861,-0.038296,0.15602,6
+by_distance,"profile, nine ways of hiding",4,0.08318,-0.0035788,0.16994,6
+by_distance,"profile, nine ways of hiding",5,0.06446,-0.051271,0.18019,6
+by_distance,"profile, nine ways of hiding",6,0.067087,-0.028133,0.16231,6
+by_distance,"profile, nine ways of hiding",7,0.098101,0.0021481,0.19405,6
+by_distance,"profile, nine ways of hiding",8,0.082446,-0.084998,0.24989,6
+by_distance,"profile, nine ways of hiding",9,0.061624,-0.12581,0.24906,7
+by_distance,"profile, nine ways of hiding",10,0.020016,-0.28151,0.32154,7
+by_distance,1 nearest,1,-0.071937,-0.18633,0.04246,6
+by_distance,1 nearest,2,-0.029449,-0.11918,0.060277,6
+by_distance,1 nearest,3,-0.0092903,-0.11515,0.096566,6
+by_distance,1 nearest,4,0.063215,-0.020424,0.14685,6
+by_distance,1 nearest,5,-0.003478,-0.084917,0.077961,6
+by_distance,1 nearest,6,-0.0073462,-0.088019,0.073327,6
+by_distance,1 nearest,7,0.091351,-0.048345,0.23105,6
+by_distance,1 nearest,8,0.086291,-0.011183,0.18377,6
+by_distance,1 nearest,9,-0.043786,-0.13147,0.043903,7
+by_distance,1 nearest,10,-0.13444,-0.44733,0.17845,7
+by_distance,8 nearest,1,-0.055512,-0.1491,0.038075,6
+by_distance,8 nearest,2,0.015226,-0.041821,0.072272,6
+by_distance,8 nearest,3,0.012357,-0.06265,0.087364,6
+by_distance,8 nearest,4,0.066731,0.0018834,0.13158,6
+by_distance,8 nearest,5,0.054459,-0.0097977,0.11872,6
+by_distance,8 nearest,6,0.055211,-0.01591,0.12633,6
+by_distance,8 nearest,7,0.08731,0.012894,0.16173,6
+by_distance,8 nearest,8,0.082413,-0.031204,0.19603,6
+by_distance,8 nearest,9,-0.00083972,-0.16084,0.15916,7
+by_distance,8 nearest,10,0.064937,-0.21992,0.34979,7
+by_distance,30 nearest,1,-0.074067,-0.17049,0.02236,6
+by_distance,30 nearest,2,0.0010468,-0.057678,0.059771,6
+by_distance,30 nearest,3,0.025771,-0.051359,0.1029,6
+by_distance,30 nearest,4,0.054921,-0.013983,0.12382,6
+by_distance,30 nearest,5,0.068044,0.0012,0.13489,6
+by_distance,30 nearest,6,0.057705,-0.0081367,0.12355,6
+by_distance,30 nearest,7,0.091198,0.018786,0.16361,6
+by_distance,30 nearest,8,0.086099,-0.01073,0.18293,6
+by_distance,30 nearest,9,0.025094,-0.083992,0.13418,7
+by_distance,30 nearest,10,0.06955,-0.24619,0.38529,7
+by_distance,ratio,1,0.07308,-0.012094,0.15825,6
+by_distance,ratio,2,0.07471,-0.016975,0.16639,6
+by_distance,ratio,3,0.068504,-0.025638,0.16265,6
+by_distance,ratio,4,0.089132,0.0038209,0.17444,6
+by_distance,ratio,5,0.036614,-0.12399,0.19722,6
+by_distance,ratio,6,0.057516,-0.036504,0.15154,6
+by_distance,ratio,7,0.071672,-0.02236,0.1657,6
+by_distance,ratio,8,0.053669,-0.046818,0.15416,6
+by_distance,ratio,9,0.0052039,-0.16377,0.17417,7
+by_distance,ratio,10,-0.09531,-0.43857,0.24795,7
+by_distance,"ratio, 30 nearest",1,0.0091926,-0.072786,0.091172,6
+by_distance,"ratio, 30 nearest",2,0.0493,-0.011797,0.1104,6
+by_distance,"ratio, 30 nearest",3,0.053972,-0.022085,0.13003,6
+by_distance,"ratio, 30 nearest",4,0.072789,0.0028068,0.14277,6
+by_distance,"ratio, 30 nearest",5,0.068769,-0.0091451,0.14668,6
+by_distance,"ratio, 30 nearest",6,0.056334,-0.0099474,0.12261,6
+by_distance,"ratio, 30 nearest",7,0.073274,0.00054872,0.146,6
+by_distance,"ratio, 30 nearest",8,0.065801,-0.00044572,0.13205,6
+by_distance,"ratio, 30 nearest",9,-0.030326,-0.14656,0.085909,7
+by_distance,"ratio, 30 nearest",10,-0.11327,-0.43207,0.20552,7
+by_distance,profile over uncertainty,1,0.088106,-0.057425,0.23364,6
+by_distance,profile over uncertainty,2,0.087337,-0.0017511,0.17642,6
+by_distance,profile over uncertainty,3,0.084894,-0.0091238,0.17891,6
+by_distance,profile over uncertainty,4,0.11084,0.023843,0.19785,6
+by_distance,profile over uncertainty,5,0.066872,-0.053459,0.1872,6
+by_distance,profile over uncertainty,6,0.072797,-0.020355,0.16595,6
+by_distance,profile over uncertainty,7,0.075794,-0.018131,0.16972,6
+by_distance,profile over uncertainty,8,0.04662,-0.074686,0.16793,6
+by_distance,profile over uncertainty,9,-0.019253,-0.10938,0.070878,7
+by_distance,profile over uncertainty,10,-0.2011,-0.54771,0.14551,7
+by_distance,"profile over uncertainty, nine ways",1,0.055834,-0.082087,0.19376,6
+by_distance,"profile over uncertainty, nine ways",2,0.051885,-0.043007,0.14678,6
+by_distance,"profile over uncertainty, nine ways",3,0.058063,-0.037294,0.15342,6
+by_distance,"profile over uncertainty, nine ways",4,0.090473,0.0037782,0.17717,6
+by_distance,"profile over uncertainty, nine ways",5,0.064106,-0.034711,0.16292,6
+by_distance,"profile over uncertainty, nine ways",6,0.068756,-0.025619,0.16313,6
+by_distance,"profile over uncertainty, nine ways",7,0.087507,-0.0082339,0.18325,6
+by_distance,"profile over uncertainty, nine ways",8,0.072738,-0.090432,0.23591,6
+by_distance,"profile over uncertainty, nine ways",9,0.036976,-0.15038,0.22434,7
+by_distance,"profile over uncertainty, nine ways",10,-0.053918,-0.36291,0.25508,7

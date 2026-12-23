@@ -63,7 +63,7 @@ The choice on old stations, described above, replaced it. It uses no new station
 
 ## 4. Every parameter
 
-`explore/parameters.py` changes each fixed number of the design that no registered check varied, one at a time, on changed copies of `src/`: 30 changes in all. The results are in `results/parameters.csv` and in Tables 9 and 10 of the paper.
+`explore/parameters.py` changes each fixed number of the design that no registered check varied, one at a time, on changed copies of `src/`: 30 changes in all. The results are in `results/parameters.csv` and in Tables 10 and 11 of the paper.
 
 - **No verdict for the five tests changed.** Leave one out stayed between −4.2 and −2.6%, leave three out between 7.9 and 10.1%, 200 km blocks between 26.4 and 34.7%, distance matching between −0.5 and 1.0%, target weighting between −1.3 and 0.4%.
 - **Two of the 14 changes run for the look-alikes mattered there.** With ten twins instead of three, new stations against hidden twins became unclear (−3.8%). With twins from within 250 km, remote twins had 4.3% less error than hidden twins.
@@ -121,4 +121,4 @@ What it still holds against the paper: one quantity, one kind of map, and everyt
 Data that had no part in finding it, with the rules made public first.
 
 - **Rain of 2024 and 2025** ([RESULTS-D.md](design/run_d/RESULTS-D.md)): done on 24 December 2026. The ratio held at 3,359 new stations. At the most remote places it foretold a gap of 39%, and 42% was found. Errors grew faster than it says.
-- **Yearly mean temperature** (`design/run_c/PREREGISTRATION-C.md`): the promises are saved, and the true errors are still sealed. The station lists alone show that temperature should not simply repeat rain: old thermometers lie about as far apart as the gauged area lies from them, so leave one out should be right there, and not 13% too hopeful as on rain.
+- **Yearly mean temperature** ([RESULTS-C.md](design/run_c/RESULTS-C.md)): done on 24 December 2026, at 12,969 new stations. The ratio is supported, but not settled. It foretold a gap of 22% at the most remote places, and 31% was found. New thermometers were also about 8% harder to map than old ones at the same stated uncertainty.

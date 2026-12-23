@@ -1,0 +1,7 @@
+test,maps,mean,spread,within_10,within_20,within_10_without_noise,typical_miss
+leave one out,43,-7.012,13.73,51.16,76.74,45.48,9.52
+leave three out,43,0.5603,15.51,44.19,69.77,46.08,11.89
+200 km blocks,43,5.727,15.47,37.21,67.44,43.65,15.57
+distance matching,43,-5.26,12.65,51.16,83.72,50.9,9.818
+target weighting,43,-4.062,8.149,55.81,88.37,69.9,8.717
+"leave one out, corrected",43,-5.803,9.93,58.14,81.4,58.06,8.32
