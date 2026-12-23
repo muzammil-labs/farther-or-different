@@ -1,6 +1,6 @@
 test,only farther,10% worse,15% worse,pre_registered,sd_of_one_world
-leave one out,-2.1,-11.0,-14.8,"(-2, -11, -15)",1.2
-leave three out,2.8,-6.5,-10.6,"(3, -6, -11)",1.4
-200 km blocks,11.9,1.7,-2.7,"(12, 2, -2)",1.7
+leave one out,-2.1,-11.0,-14.9,"(-2, -11, -15)",1.2
+leave three out,2.8,-6.6,-10.6,"(3, -6, -11)",1.4
+200 km blocks,11.8,1.6,-2.8,"(12, 2, -2)",1.7
 distance matching,-0.7,-9.7,-13.6,"(-1, -10, -14)",1.1
 target weighting,-1.1,-10.1,-14.0,"(-1, -10, -14)",0.9
