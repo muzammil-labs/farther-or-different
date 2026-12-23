@@ -1,6 +1,6 @@
 # Pre-registration C: does the rule hold for temperature?
 
-**DRAFT, not yet public.** Author: Mohammed Muzammil. It becomes binding when it is pushed, before any temperature value is read.
+**DRAFT 1 of 23 December 2026, public but not binding.** Author: Mohammed Muzammil. The binding version will be a later commit named "Pre-registration C, final", pushed before any temperature value is read.
 
 ## 1. Question
 
