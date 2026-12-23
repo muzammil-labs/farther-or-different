@@ -1,0 +1,9 @@
+places,way,both_years,y2024,y2025
+most remote,leave one out as it is,-41.51,-43.5,-39.49
+most remote,with the ratio,-5.819,-5.286,-6.362
+most remote,errors of the 30 nearest stations,-38.64,-40.38,-36.88
+most remote,"30 nearest, with the ratio (the combined way)",-3.194,-1.812,-4.601
+all new places,leave one out as it is,-2.663,-3.872,-1.392
+all new places,with the ratio,5.196,4.157,6.288
+all new places,errors of the 30 nearest stations,-11.37,-13.1,-9.559
+all new places,"30 nearest, with the ratio (the combined way)",-2.058,-3.144,-0.9161

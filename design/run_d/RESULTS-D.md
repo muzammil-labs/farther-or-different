@@ -33,6 +33,19 @@ Left: every year under the same rules. Only 2024 and 2025 had no part in finding
 | 2025 | 1,613 | 275 | −36% | −39% | 1.35 (1.22 to 1.47) | 1.12 (0.74 to 1.50) | +8% |
 | Opened after 2022 | 1,774 | 319 | −39% | −43% | 1.35 (1.23 to 1.47) | 1.12 (0.78 to 1.46) | +6% |
 
+## Not announced in the rules: other ways
+
+These ways were public in `EXPLORE.md` before the two years were read, but the rules of run D did not name them. So this table is a hint, not a test (`other_ways.py`). It gives the promise against the real error.
+
+| | Most remote | All new places |
+| --- | --- | --- |
+| Leave one out as it is | −42% | −3% |
+| With the ratio | −6% | +5% |
+| Errors of the 30 nearest stations | −39% | −11% |
+| The 30 nearest, with the ratio: the combined way, used by the tool | −3% | −2% |
+
+The second row differs a little from the 4.5% above, because the paper's version of the ratio averages error over uncertainty station by station.
+
 ## A separate recount
 
 `recount.py` shares no code with the study. It gives the same waves, stations, variograms and all twelve numbers, to five decimals. It also tests all old stations instead of the 3,000 that were drawn at random for each large wave. Then the power is 1.31, the share 1.07 and the level +8%, and all three still hold.
