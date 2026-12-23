@@ -28,7 +28,7 @@ def one_wave(job):
 def main():
     ap = argparse.ArgumentParser(); way = ap.add_mutually_exclusive_group(required=True); way.add_argument("--rehearse", action="store_true"); way.add_argument("--open", action="store_true"); a = ap.parse_args(); t0 = time.time()
     out, keep = (f"{ROOT}/data/rehearsal", f"{ROOT}/data/rehearsal/main.pkl") if a.rehearse else (f"{ROOT}/results", f"{ROOT}/data/main.pkl"); os.makedirs(out, exist_ok=True)
-    if a.open:
+    if a.open and not os.path.exists(f"{ROOT}/results/opened.json"):  # once; a second run uses the opened copy
         open_seal()
     with Pool(2) as pool:
         W = pool.map(one_wave, [(n, T, a.rehearse) for n, T in waves_of("new")], chunksize=1)
