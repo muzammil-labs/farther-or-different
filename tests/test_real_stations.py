@@ -44,6 +44,10 @@ def test_every_saved_wave_keeps_the_rules():
                 if q:
                     assert ok[q["st"]].all() and ok[q["nbr"]].all() and (opened[q["nbr"]] <= T).all() and not np.isin(q["nbr"], new).any() and not (q["nbr"] == q["st"][:, None]).any()
             assert kind == "placebo" or ((opened[new] > T) & (opened[new] <= T + 3)).all()
+            if kind == "new":                                       # no moved gauge: no earlier station within 1 km, none within 5 km that closed within a year (Amendment 1)
+                for n in new:
+                    d = np.linalg.norm(X - X[n], axis=1); early = opened < opened[n]
+                    assert not (early & (d <= 1)).any() and not (early & (d <= 5) & (abs(g["last"].values - opened[n]) <= 1)).any()
             for k in ("remote", "hidden"):
                 if r[k]:
                     m = r["matched"]; ix = r[k]["ix"]; far = np.linalg.norm(X[r[k]["st"][ix]] - X[new[m]][:, None], axis=2); d = np.abs(around(X, r[k])[0][ix] - L[m][:, None])

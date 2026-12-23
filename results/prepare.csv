@@ -1,4 +1,4 @@
 kind,networks,countries,waves,stations,twice,for_tests,for_groups,matched,matched_far,worst_balance,worst_country,remote_twins,hidden_twins
-new,19,15,278,36133,0,13,11,54.5,37.6,0.029,0.12 NO,47708,45488
-swap,14,11,158,1909,0,7,6,56.6,45.2,0.027,0.09 SW,3175,3157
+new,19,15,278,35478,0,13,11,54.6,37.5,0.029,0.12 NO,47224,45049
+swap,14,11,160,2270,0,7,6,54.2,44.4,0.026,0.10 BR,3536,3509
 placebo,19,15,290,105022,,14,12,63.4,51.7,0.031,0.18 RS,138802,123315
