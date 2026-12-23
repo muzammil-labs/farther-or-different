@@ -91,6 +91,14 @@ In the order of sections 12 and 13. Settings the pre-registration leaves to this
 - **Remote new stations:** call `five_tests` again with only those stations as the target.
 - **Elevation trend:** one straight line per wave, fitted without the hidden stations by updating `X'X` and `X'y`, never by refitting. Krige what is left over. Stations without an elevation are left out.
 - **Forest:** 200 trees, leaves of at least 5, a third of the features per split, at most 3,000 rows per tree. Ten random folds and ten folds of whole 200 km squares. Neighbour values never come from the held-out fold.
+- **Fixed on 23 December, before opening** (`src/secondary.py`, rehearsed on made-up rain with known answers):
+  - Intervals use the levels of the main outcomes: 99% for tests, 98.3% for pairs. Results of section 12 carry no verdict.
+  - Ageing uses the stations with a valid total in all three years, in waves that count in all three.
+  - Both richer maps use only stations with an elevation. Folds of squares: squares in random order, each to the smallest fold so far. A fold is predicted if at least 40 stations are left to learn from.
+  - Twins within 200 m of elevation: a station without an elevation has no such twin.
+  - One network per country changes only the United States and Canada. The other countries keep their main result.
+  - RMSE: half the log ratio of mean squared errors.
+  - New stations without twins: their mean error against that of the matched ones, by country.
 - Two workers, one thread each. Save after every network and wave.
 
 ### Stage 8. Figures (`src/figures.py`)
