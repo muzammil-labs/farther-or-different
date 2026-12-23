@@ -1,6 +1,6 @@
 # Farther away, or different?
 
-**Five map tests against stations that opened later.** A pre-registered study of yearly rain in 18 countries, 1900 to 2023.
+**Five map tests against stations that opened later.** A pre-registered study of yearly rain, 1900 to 2023, at 35,478 new stations in 15 countries. Thirteen have enough stations to count.
 
 **Status, 23 December 2026:** the true errors have been opened once ([RUN-B.md](RUN-B.md)). Distance matching and target weighting promise the real error, leave one out is right within 10%, leave three out and 200 km blocks promise too much. New places are only farther away. One mismatch between text and code was fixed before the opening ([Amendment 1](AMENDMENT-1.md)).
 

@@ -17,8 +17,9 @@ look = lambda verdict: (BLUE, "o") if verdict.startswith(("right", "same", "slig
 
 
 def style():
-    plt.rcParams.update({"font.size": 10, "axes.labelsize": 10, "axes.titlesize": 10, "axes.titlelocation": "left", "legend.fontsize": 9, "xtick.labelsize": 9, "ytick.labelsize": 9, "axes.spines.top": False, "axes.spines.right": False,
-                         "axes.linewidth": 0.8, "legend.frameon": False, "savefig.dpi": 400, "savefig.bbox": "tight", "pdf.fonttype": 42, "axes.unicode_minus": True})
+    plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10, "axes.labelsize": 10, "axes.titlesize": 10, "axes.titlelocation": "left", "legend.fontsize": 9, "xtick.labelsize": 9, "ytick.labelsize": 9, "axes.spines.top": False, "axes.spines.right": False,
+                         "axes.linewidth": 0.8, "legend.frameon": False, "savefig.dpi": 400, "savefig.bbox": "tight", "pdf.fonttype": 42, "axes.unicode_minus": True,
+                         "patch.linewidth": 0.6, **{f"{t}tick.major.{k}": v for t in "xy" for k, v in (("size", 3.0), ("width", 0.6))}})
 
 
 def percent_axis(ax, ticks, low, high):
