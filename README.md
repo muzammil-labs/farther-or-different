@@ -10,7 +10,7 @@
 
 **Tested on temperature** ([RESULTS-C.md](design/run_c/RESULTS-C.md)): again with rules and promises made public first, at 12,969 new stations. One of three predictions held, and two stayed unclear. The ratio foretold a gap of 22% at the most remote places, and 31% was found. So for temperature it is supported, but not settled.
 
-**A harder test: small and clustered samples** ([rules](clustered/PREREGISTRATION-F.md)). Maps are made from 100 stations of a network, spread or clustered, and checked at all others. On 14 rain years that were already open (2,112 maps, 14 countries) leave one out promised 10 to 44% too little. The ratio was 4 to 6% too low, and of ten published ways only an error profile over distance came close. Predictions written after these years held in the 28 other open years. The rules for the next round are public before any of it is tried: 14 years that nobody in this study has read, and maps from the 100 oldest stations of each network.
+**A third test, with the rules public first: small and clustered samples** ([rules](clustered/PREREGISTRATION-F.md), [results](clustered/RESULTS-F.md)). Maps are made from only 100 stations of a network and checked at all others. In 14 rain years that the study had not read, the ratio was 2 to 5% too low on average, with random stations, moderate and strong clusters, or half of the area empty. Leave one out was 11 to 44% too low. The same maps from the 100 oldest stations of each network, tried in no year before, gave −5% for the ratio and −15% for leave one out, over 18 countries. All 14 verdicts held. For the oldest stations two published ways came closer than the ratio, and for one map every promise is rough.
 
 **Maps made from environmental data** ([RESULTS-E.md](environment/RESULTS-E.md)): a random forest on terrain, climate, satellite and weather-model data, alone and with kriged residuals, shows the same picture at 21,193 new stations. Where stations opened later, random folds were right (3% too hopeful), 200 km squares 22 to 24% and folds of similar predictors 45 to 48% too gloomy. At the most remote places random folds were 30% too hopeful.
 
@@ -44,7 +44,7 @@ To see why a test is right or wrong, every new station is also compared with old
 | [`design/run_c/`](design/run_c/RESULTS-C.md), `temperature/` | A pre-registered test of the ratio on yearly temperature, with [one amendment](design/run_c/AMENDMENT-C1.md): supported, not settled. 22% foretold, 31% found |
 | [`design/run_d/`](design/run_d/RESULTS-D.md) | A pre-registered test on rain that nobody in this study had read. In 2024 and 2025 the ratio held: 39% foretold, 42% found. 2026 follows in February 2027 |
 | [`benchmark/`](benchmark/README.md) | The 278 waves as two small files, and a script that scores any way of judging a map |
-| [`clustered/`](clustered/PREREGISTRATION-F.md) | The harder test with small and clustered samples: code, results on the 42 open years, and the rules for 14 unread ones and for maps from the oldest stations |
+| [`clustered/`](clustered/RESULTS-F.md) | The third test, with small and clustered samples and the oldest stations: rules, code, what the 42 open years had shown, and results |
 | [`environment/`](environment/RESULTS-E.md) | Two maps made from height, climate-model and satellite data, with [rules and expectations](environment/PLAN-E.md) written down before the first look: 16 of 20 came true, 4 unclear |
 | `design/` | Design check on made-up rain, with its results |
 | `data_meta/` | NOAA's station lists of 11 December 2026, and its notes on the files |

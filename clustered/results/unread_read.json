@@ -1,0 +1,18 @@
+{
+ "read": "2026-12-24 12:08:35 IST",
+ "public": "2bccc0818c9d9edb9c31cd83deb35ce3ed386262",
+ "files": [
+  "clustered/PREREGISTRATION-F.md",
+  "clustered/compare.py",
+  "clustered/maps.py",
+  "clustered/unread.py",
+  "environment/forest.py",
+  "explore/three_uses.py",
+  "src/common.py",
+  "src/gap.py",
+  "src/geometry.py",
+  "src/maptests.py",
+  "src/opened.py",
+  "src/totals.py"
+ ]
+}

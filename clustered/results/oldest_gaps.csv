@@ -1,0 +1,29 @@
+places,design,way,countries,gap,low90,high90,low99,high99,verdict,spread,off_in_a_country,off_for_one_map
+all countries,oldest,leave one out,18,-15.275,-22.516,-7.358,-26.991,-1.6787,too hopeful,21.536,20.4,51.008
+all countries,oldest,ten random folds,18,-13.967,-21.322,-5.9248,-25.869,-0.15541,too hopeful,21.525,19.153,49.437
+all countries,oldest,200 km blocks,18,0.19141,-9.4016,10.8,-15.276,18.482,unclear,24.257,20.357,43.75
+all countries,oldest,distance matching,18,-4.7161,-10.124,1.017,-13.554,5.0254,unclear,13.912,12.062,28.604
+all countries,oldest,matched folds,18,-7.4838,-13.167,-1.4286,-16.757,2.8226,unclear,15.096,13.322,34.14
+all countries,oldest,target weighting,18,-5.6471,-10.432,-0.60679,-13.483,2.8987,unclear,12.12,9.5052,32.189
+all countries,oldest,"target weighting, nine ways of hiding",18,0.010262,-5.2095,5.5175,-8.534,9.3526,right within 10%,12.655,9.2387,24.909
+all countries,oldest,weighting by sampling intensity,18,-2.4397,-7.7818,3.2119,-11.176,7.1565,right within 10%,13.183,12.212,30.267
+all countries,oldest,model with uneven variance,18,4.698,-1.7918,11.617,-5.8894,16.477,unclear,15.09,13.913,33.554
+all countries,oldest,profile over distance,18,-9.3145,-16.089,-1.9932,-20.318,3.2081,unclear,18.676,19.478,34.435
+all countries,oldest,"ratio, variogram of the map",18,-7.3271,-13.005,-1.2789,-16.592,2.9668,unclear,15.109,13.76,33.767
+all countries,oldest,ratio,18,-4.7676,-9.8751,0.62933,-13.124,4.3925,unclear,13.107,11.099,26.995
+all countries,oldest,"ratio, aimed",18,-4.4603,-9.7944,1.1892,-13.181,5.1361,unclear,13.642,11.8,29.574
+all countries,oldest,combined,18,-6.3681,-10.018,-2.5698,-12.37,0.045039,unclear,9.2398,9.6961,25.262
+without the United States,oldest,leave one out,17,-14.231,-21.805,-5.9235,-26.522,0.11557,unclear,21.571,19.102,46.545
+without the United States,oldest,ten random folds,17,-12.916,-20.614,-4.4723,-25.407,1.6663,unclear,21.573,17.917,45.392
+without the United States,oldest,200 km blocks,17,1.9843,-7.9196,12.953,-14.037,20.992,unclear,23.817,19.595,40.617
+without the United States,oldest,distance matching,17,-3.7015,-9.2396,2.1746,-12.786,6.3294,unclear,13.627,11.357,25.831
+without the United States,oldest,matched folds,17,-6.6418,-12.563,-0.31928,-16.335,4.1747,unclear,15.092,12.653,32.158
+without the United States,oldest,target weighting,17,-5.3,-10.38,0.067971,-13.644,3.8506,unclear,12.437,9.3304,32.808
+without the United States,oldest,"target weighting, nine ways of hiding",17,0.43871,-5.0915,6.2911,-8.6406,10.42,right within 10%,12.947,9.3677,25.483
+without the United States,oldest,weighting by sampling intensity,17,-2.0331,-7.7088,3.9916,-11.342,8.2531,right within 10%,13.526,12.371,31.243
+without the United States,oldest,model with uneven variance,17,4.5465,-2.349,11.929,-6.7315,17.188,unclear,15.585,14.336,32.137
+without the United States,oldest,profile over distance,17,-8.0188,-14.962,-0.50887,-19.337,4.8871,unclear,18.26,18.384,30.146
+without the United States,oldest,"ratio, variogram of the map",17,-6.109,-11.845,0.0004985,-15.507,4.3342,unclear,14.553,12.68,29.15
+without the United States,oldest,ratio,17,-4.1437,-9.502,1.5319,-12.938,5.5392,unclear,13.237,10.768,26.305
+without the United States,oldest,"ratio, aimed",17,-3.3737,-8.7935,2.3682,-12.269,6.4231,right within 10%,13.236,11.026,26.704
+without the United States,oldest,combined,17,-5.7695,-9.5426,-1.839,-11.996,0.89792,unclear,9.1684,9.2226,24.303
