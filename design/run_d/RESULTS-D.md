@@ -4,7 +4,9 @@
 
 ## Outcome
 
-3,359 new stations in 6 waves (US1, USC and CA1 in both years), 553 of them among the most remote.
+3,359 values at 2,390 new stations, in 6 waves (US1, USC and CA1 in both years). 969 stations are new in both years. 553 of the values, from 413 stations, are among the most remote.
+
+*Corrected on 24 December 2026: the first version of this page called the 3,359 values stations. No result changes. The intervals treat all values of a 3-degree cell as one group, so a station that counts in both years is not taken for two.*
 
 | | Named in advance | Found | 90% interval | Band | Verdict |
 | --- | --- | --- | --- | --- | --- |
@@ -27,7 +29,7 @@ Left: every year under the same rules. Only 2024 and 2025 had no part in finding
 
 ## Reported without a verdict
 
-| | New stations | Most remote | Foretold | Found | D1 | D2 | D3 |
+| | New values | Most remote | Foretold | Found | D1 | D2 | D3 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2024 | 1,746 | 278 | −41% | −43% | 1.29 (1.18 to 1.40) | 1.07 (0.81 to 1.34) | +6% |
 | 2025 | 1,613 | 275 | −36% | −39% | 1.35 (1.22 to 1.47) | 1.12 (0.74 to 1.50) | +8% |
@@ -46,6 +48,24 @@ These ways were public in `EXPLORE.md` before the two years were read, but the r
 
 The second row differs a little from the 4.5% above, because the paper's version of the ratio averages error over uncertainty station by station.
 
+## Not announced: what a reader asked for
+
+A strict reader of the paper asked for these on the same day (`other_ways.py`, files `other_checks.csv`, `five_methods.csv`, `stations.csv`).
+
+- **Over all new places the correction did not help.** Leave one out was 3% too hopeful as it was. The ratio foretold 9%, so after the correction it was 7% too high.
+- **The faster growth comes mostly from the least certain tenth of the places.** Without it the power is 1.06 (0.87 to 1.26).
+- **With the variogram of the map itself** the power would be 1.73, the share 1.37 and the level +6%. The variogram chosen for the uncertainty did better on growth and share.
+- **Old and new places.** 924 of the 2,390 stations had also been new in the rain study, in the year 2023. Those that opened after 2022 are in the table above: nothing had been read from them, and they give the same picture.
+- **All five methods.** Gap in percent with its 90% interval, and what the ratio foretells:
+
+| | All new places | Foretold | Most remote | Foretold |
+| --- | --- | --- | --- | --- |
+| Leave one out | −3 (−7 to 2) | −9 | −42 (−48 to −34) | −39 |
+| Leave three out | 17 (11 to 23) | 8 | −30 (−38 to −20) | −28 |
+| 200 km blocks | 68 (57 to 80) | 62 | 2 (−10 to 16) | 9 |
+| Distance matching | 6 (1 to 11) | −2 | −9 (−20 to 3) | −7 |
+| Target weighting | 2 (−3 to 7) | −2 | −5 (−16 to 8) | −7 |
+
 ## A separate recount
 
 `recount.py` shares no code with the study. It gives the same waves, stations, variograms and all twelve numbers, to five decimals. It also tests all old stations instead of the 3,000 that were drawn at random for each large wave. Then the power is 1.31, the share 1.07 and the level +8%, and all three still hold.
@@ -54,4 +74,4 @@ One more thing came out of a slip in the first version of the recount. It chose 
 
 ## Limits
 
-Ninety-three percent of these stations belong to one volunteer network in the United States. The archive was public before the rules were, so for these two years the order of work rests on the public commits and on our word. The year 2026 will not need that.
+Ninety-three percent of these values come from one volunteer network in the United States. The archive was public before the rules were, so for these two years the order of work rests on the public commits and on our word. The year 2026 will not need that.

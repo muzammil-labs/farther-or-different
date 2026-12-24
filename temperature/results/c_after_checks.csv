@@ -1,0 +1,4 @@
+check,C1,C2,C3,C1_se,C2_se,C3_se,foretold_remote,gap_remote
+as registered,1.31,1.509,-0.077286,0.073404,0.3224,0.020846,-0.24952,-0.37652
+without the most uncertain tenth,0.94758,,,0.20617,,,,
+variogram of the map itself,1.4306,1.657,-0.078464,0.39475,0.35403,0.020846,-0.22723,-0.37652

@@ -31,7 +31,7 @@ def main():
         G = pd.read_csv(path); r.errorbar(G.x, G.y, [G.y - G.low, G.high - G.y], fmt="none", ecolor=color, lw=1.3, zorder=2); r.scatter(G.x, G.y, s=28, marker=marker, color=color, lw=0, zorder=3)
     for axis in (r.xaxis, r.yaxis):
         axis.set_major_locator(matplotlib.ticker.FixedLocator(k)); axis.set_major_formatter(matplotlib.ticker.FixedFormatter([f"{v:g}\u00d7" for v in k])); axis.set_minor_locator(matplotlib.ticker.NullLocator())
-    r.set_xlabel("Uncertainty that the map states at new\nplaces, against hidden stations"); r.set_ylabel("Real error against\nleave-one-out's promise"); r.set_title("All new places, in ten groups each", fontsize=9)
+    r.set_xlabel("Stated uncertainty at new places,\nagainst hidden stations"); r.set_ylabel("Real error against\nleave-one-out's promise"); r.set_title("All new places, in ten groups each", fontsize=9)
     r.text(2.62, 0.95, "leave-one-out, as it is", fontsize=8, color="#5A5A5A", ha="right", va="top"); r.text(2.62, 1.72, "as the\nratio says", fontsize=8, color="#111111", ha="right", va="top"); r.text(0.66, 2.75, "Temperature", fontsize=8.5, color=ORANGE, va="center"); r.text(0.66, 2.35, "Rain, 2024 and 2025", fontsize=8.5, color=BLUE, va="center")
     for ax, s, at in ((l, "a", -0.3), (r, "b", -0.22)):
         ax.text(at, 1.04, s, transform=ax.transAxes, fontsize=11, fontweight="bold")

@@ -1,0 +1,11 @@
+places,method,foretold,found,low90,high90
+remote,leave 1 out,-38.73,-41.51,-48.38,-33.73
+remote,leave 3 out,-27.72,-29.69,-38.39,-19.76
+remote,200 km blocks,9.447,2.046,-10.21,15.98
+remote,distance matching,-7.386,-8.97,-19.83,3.36
+remote,target weighting,-7.246,-5.092,-16.32,7.64
+all,leave 1 out,-8.751,-2.663,-7.001,1.878
+all,leave 3 out,7.589,16.86,10.86,23.18
+all,200 km blocks,62.43,68.33,56.98,80.5
+all,distance matching,-1.909,5.982,1.099,11.1
+all,target weighting,-2.206,2.038,-3.126,7.476

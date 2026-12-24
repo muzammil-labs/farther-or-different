@@ -120,5 +120,5 @@ What it still holds against the paper: one quantity, one kind of map, and everyt
 
 Data that had no part in finding it, with the rules made public first.
 
-- **Rain of 2024 and 2025** ([RESULTS-D.md](design/run_d/RESULTS-D.md)): done on 24 December 2026. The ratio held at 3,359 new stations. At the most remote places it foretold a gap of 39%, and 42% was found. Errors grew faster than it says.
-- **Yearly mean temperature** ([RESULTS-C.md](design/run_c/RESULTS-C.md)): done on 24 December 2026, at 12,969 new stations. The ratio is supported, but not settled. It foretold a gap of 22% at the most remote places, and 31% was found. New thermometers were also about 8% harder to map than old ones at the same stated uncertainty.
+- **Rain of 2024 and 2025** ([RESULTS-D.md](design/run_d/RESULTS-D.md)): done on 24 December 2026. All three predictions held, on 3,359 values from 2,390 new stations. At the most remote places the ratio foretold a gap of 39%, and 42% was found. Errors grew faster than it says, mostly at the least certain tenth of the places.
+- **Yearly mean temperature** ([RESULTS-C.md](design/run_c/RESULTS-C.md)): done on 24 December 2026, at 12,969 new stations. The ratio is supported, but not settled. It foretold a gap of 22% at the most remote places, and 31% was found. New thermometers had 8% larger errors than equally remote old ones, but no more than old ones whose neighbours were hidden.
