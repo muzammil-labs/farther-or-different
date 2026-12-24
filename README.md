@@ -67,6 +67,6 @@ To try a method of your own on the 278 maps, see [`benchmark/`](benchmark/README
 
 Data: NOAA GHCN-Daily (Menne et al. 2012, doi 10.7289/V5D21VHZ). Code: MIT. Text, figures and tables: CC BY 4.0.
 
-Claude (Anthropic) searched the literature, proposed the designs, wrote the code, ran the analyses, made the figures and drafted the texts. The author chose the question, decided what was made public and when the sealed files were opened, and is responsible for the content.
+Claude (Anthropic) searched the literature, proposed the designs, wrote the code, ran the analyses, made the figures and drafted the texts. Separate Claude instances checked the work, and two of them rebuilt the main results with their own code (Appendix H of the paper). None of this is peer review by people. The author led and managed the project: he chose the question, set the goals and priorities, approved each stage, decided what was made public and when the sealed files were opened, and is responsible for the content.
 
 Mohammed Muzammil, mohdmuzammil.dev@gmail.com

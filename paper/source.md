@@ -252,7 +252,7 @@ For a kriged map one number tells beforehand how far a method is off on average:
 
 GHCN-Daily is public (https://doi.org/10.7289/V5D21VHZ). The yearly files were read on 23 December 2026, those for Section 5 on 24 December. Their sizes, dates and checksums and the station lists are in the repository, as the archive is updated daily. The pre-registrations, the amendments, the code of the study, the promises, the results, the later analyses, the benchmark and the tool are at https://github.com/muzammil-labs/farther-or-different. Its history, with GitHub's own log of pushes, shows that the rules and the promises were there before the results. The benchmark holds the 278 waves with the rain found at the new stations, and a script that scores any way of judging a map. A recent review calls for such benchmarks in this field (Nowosad et al., 2026).
 
-**Use of AI.** Claude (Anthropic) searched the literature, proposed the designs, wrote the code, ran the analyses, made the figures and drafted this text. Separate Claude instances checked it, and two of them rebuilt the main results with their own code (Appendix H). None of this is peer review by people. The author chose the question, decided what was made public and when the sealed files were opened, and is responsible for the content.
+**Use of AI.** The author led and managed the project: he chose the question, set the goals and priorities, approved each stage, decided what was made public and when, and is responsible for the content. Technical work and drafting: Claude (Anthropic). Details are in the README of the repository.
 
 **Licence.** Text and figures: CC BY 4.0. Code: MIT.
 
