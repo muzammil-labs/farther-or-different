@@ -5,3 +5,7 @@ scipy==1.18.1
 matplotlib==3.11.2
 scikit-learn==1.9.1
 pytest==9.1.1
+# Only for environment/predictors.py
+pillow==13.0.0
+h5py==3.16.0
+numcodecs==0.18.0

@@ -96,7 +96,7 @@ The same auditor then checked the new version with its own code and random sampl
 | The first chance band for single maps (10, 14 and 17%) drew whole cells again, so it counted regional differences that a good promise can foresee | Replaced by the scatter of the errors around the combined promise: 9, 13 and 18% |
 | Intervals from drawing 10 or 6 networks again are too narrow | Replaced by leaving out one network at a time. Two of the three gains no longer exclude zero |
 | The plain mean of the 30 nearest errors was run but not shown | Now in Table 5. It repairs little more than a third, which is the case for the ratio |
-| The power of 1 is an average. Single countries range from 0.3 to 1.9 | Said in Section 4.2. In Brazil it is clearly below 1 (0.5, standard error 0.2) |
+| The power of 1 is an average. Single countries range from 0.3 to 1.9 | Said in Appendix D. In Brazil it is clearly below 1 (0.5, standard error 0.2) |
 | The tool judged its variogram on the errors that chose it | Now on other stations |
 
 ### A reader who argued for rejection

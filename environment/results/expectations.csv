@@ -1,0 +1,21 @@
+expectation,map,says,outcome
+E1,forest,random folds right where stations opened later,yes
+E1,kriged,random folds right where stations opened later,yes
+E2,forest,blocks folds too gloomy there,yes
+E2,forest,environment folds too gloomy there,yes
+E2,kriged,blocks folds too gloomy there,yes
+E2,kriged,environment folds too gloomy there,yes
+E3,forest,matching right there,yes
+E3,forest,weighting right there,yes
+E3,kriged,matching right there,yes
+E3,kriged,weighting right there,yes
+E4,forest,random folds too hopeful at the most remote places,yes
+E4,kriged,random folds too hopeful at the most remote places,yes
+E5,kriged,"ratio foretells the gap of random folds, all",yes
+E5,kriged,"ratio foretells the gap of random folds, area",unclear
+E6,forest,smaller real error than plain kriging at the most remote places,unclear
+E6,kriged,smaller real error than plain kriging at the most remote places,unclear
+E7,forest,"errors of nearby stations right, all",yes
+E7,forest,"errors of nearby stations right, area",unclear
+E7,kriged,"errors of nearby stations right, all",yes
+E7,kriged,"errors of nearby stations right, area",yes

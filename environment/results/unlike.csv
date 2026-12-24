@@ -1,0 +1,11 @@
+places,hidden,countries,ratio,low,high
+new,old,10,0.9102,0.8064,1.027
+new,random,10,0.9344,0.8281,1.054
+new,matching,10,0.9645,0.8596,1.082
+new,blocks,10,1.447,1.263,1.657
+new,environment,10,2.148,1.814,2.544
+"new, remote",old,8,0.6072,0.4874,0.7564
+"new, remote",random,8,0.624,0.501,0.7773
+"new, remote","matching, remote",8,0.9202,0.7142,1.186
+"new, remote",blocks,8,0.9816,0.7678,1.255
+"new, remote",environment,8,1.508,1.146,1.985

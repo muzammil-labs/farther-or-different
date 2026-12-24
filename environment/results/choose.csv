@@ -1,0 +1,15 @@
+map,what,countries,gap,low,high
+forest,"found, all",10,-0.379529,-5.39055,4.8969
+forest,"found, remote",8,-0.804161,-17.3508,19.0552
+forest,"found, area",10,-1.6846,-8.07594,5.15112
+forest,promised by random,10,-1.11273,-5.73202,3.73291
+forest,promised by matching,10,-1.70027,-6.77354,3.64908
+forest,promised by blocks,10,-15.548,-23.3836,-6.91113
+forest,promised by environment,10,-20.5861,-30.5727,-9.16298
+kriged,"found, all",10,-6.0112,-9.47191,-2.4182
+kriged,"found, remote",8,-5.81451,-18.6215,9.00796
+kriged,"found, area",10,-7.2611,-12.5553,-1.64638
+kriged,promised by random,10,-6.78879,-11.4435,-1.88946
+kriged,promised by matching,10,-7.22593,-11.8037,-2.4105
+kriged,promised by blocks,10,-19.3014,-27.6306,-10.0135
+kriged,promised by environment,10,-23.626,-34.0461,-11.5596

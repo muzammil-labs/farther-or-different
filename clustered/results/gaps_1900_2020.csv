@@ -1,0 +1,113 @@
+places,design,way,countries,gap,low90,high90,low99,high99,verdict,spread,off_in_a_country,off_for_one_map
+all countries,random,leave one out,13,-9.9656,-13.564,-6.2175,-16.044,-3.4469,too hopeful,7.9727,12.707,22.988
+all countries,random,ten random folds,13,-8.5161,-12.162,-4.7184,-14.676,-1.9114,too hopeful,7.9282,11.434,22.097
+all countries,random,200 km blocks,13,5.2563,-0.26167,11.08,-4.0227,15.432,unclear,10.633,8.2979,20.455
+all countries,random,distance matching,13,-3.593,-6.7112,-0.37062,-8.8752,1.9953,right within 10%,6.3349,6.1537,17.269
+all countries,random,matched folds,13,-5.0426,-8.3208,-1.6473,-10.591,0.85047,right within 10%,6.7577,7.5777,19.427
+all countries,random,target weighting,13,-3.042,-5.2065,-0.8281,-6.722,0.78312,right within 10%,4.1215,4.3581,18.104
+all countries,random,"target weighting, nine ways of hiding",13,1.0469,-2.1581,4.3569,-4.3836,6.7858,right within 10%,6.1509,4.8194,18.009
+all countries,random,weighting by sampling intensity,13,2.988,0.34989,5.6956,-1.4919,7.6717,right within 10%,4.812,5.6309,18.881
+all countries,random,model with uneven variance,13,10.647,4.6831,16.951,0.62358,21.669,too gloomy,10.918,12.707,29.251
+all countries,random,profile over distance,13,-10.289,-14.561,-5.8036,-17.486,-2.4652,too hopeful,9.5548,13.725,26.679
+all countries,random,"ratio, variogram of the map",13,-5.4212,-8.3369,-2.4127,-10.363,-0.20673,right within 10%,5.9944,7.5525,18.622
+all countries,random,ratio,13,-3.4184,-6.1668,-0.58948,-8.0807,1.4804,right within 10%,5.5323,5.8948,16.569
+all countries,random,"ratio, aimed",13,-2.5364,-5.9581,1.0098,-8.3269,3.6198,right within 10%,6.9346,6.1789,18.329
+all countries,random,combined,13,-5.2175,-8.0796,-2.2663,-10.07,-0.10352,right within 10%,5.9057,7.291,17.846
+all countries,moderate,leave one out,13,-13.349,-16.603,-9.9688,-18.85,-7.4754,too hopeful,7.4031,15.416,26.334
+all countries,moderate,ten random folds,13,-11.744,-15.091,-8.2656,-17.403,-5.6986,too hopeful,7.477,13.589,25.008
+all countries,moderate,200 km blocks,13,3.1684,-2.9931,9.7213,-7.1649,14.652,right within 10%,12.16,9.4124,21.837
+all countries,moderate,distance matching,13,-4.6303,-7.4716,-1.7017,-9.4479,0.44367,right within 10%,5.7685,6.6926,17.927
+all countries,moderate,matched folds,13,-5.9146,-9.1553,-2.5583,-11.4,-0.089503,too hopeful,6.7296,7.8605,20.608
+all countries,moderate,target weighting,13,-3.1135,-5.0454,-1.1423,-6.4008,0.28922,right within 10%,3.496,4.2414,18.889
+all countries,moderate,"target weighting, nine ways of hiding",13,0.72512,-2.0535,3.5826,-3.99,5.6718,right within 10%,5.1487,4.1702,18.37
+all countries,moderate,weighting by sampling intensity,13,0.65708,-2.1437,3.538,-4.0952,5.6448,right within 10%,5.2826,4.092,19.188
+all countries,moderate,model with uneven variance,13,7.3632,1.7346,13.303,-2.1018,17.743,unclear,10.623,9.5332,27.412
+all countries,moderate,profile over distance,13,-9.4113,-13.304,-5.3435,-15.981,-2.3285,too hopeful,8.5425,12.485,25.509
+all countries,moderate,"ratio, variogram of the map",13,-6.2512,-8.7586,-3.6748,-10.507,-1.7925,right within 10%,5.0685,7.662,19.414
+all countries,moderate,ratio,13,-3.4996,-5.8454,-1.0952,-7.4851,0.65765,right within 10%,4.5909,5.057,16.562
+all countries,moderate,"ratio, aimed",13,-2.3791,-5.6041,0.95608,-7.8408,3.4063,right within 10%,6.4465,5.8809,18.724
+all countries,moderate,combined,13,-5.4297,-7.9587,-2.8311,-9.7225,-0.93268,right within 10%,5.1174,6.7347,17.768
+all countries,strong,leave one out,13,-34.99,-40.133,-29.405,-43.553,-25.127,too hopeful,16.419,53.787,74.311
+all countries,strong,ten random folds,13,-33.839,-39.023,-28.213,-42.474,-23.907,too hopeful,16.254,51.14,71.695
+all countries,strong,200 km blocks,13,-13.33,-20.914,-5.0194,-25.918,1.3961,unclear,18.278,21.196,44.51
+all countries,strong,distance matching,13,-5.2727,-7.8149,-2.6604,-9.5877,-0.75178,right within 10%,4.9771,6.9039,26.063
+all countries,strong,matched folds,13,-4.7481,-7.6448,-1.7605,-9.6585,0.42922,right within 10%,5.561,6.8605,30.157
+all countries,strong,target weighting,13,-8.0048,-11.83,-4.0132,-14.463,-1.0583,too hopeful,7.7987,10.829,42.906
+all countries,strong,"target weighting, nine ways of hiding",13,-1.2224,-4.1463,1.7907,-6.1804,3.9976,right within 10%,5.639,4.373,23.391
+all countries,strong,weighting by sampling intensity,13,-19.831,-24.712,-14.633,-28.014,-10.718,too hopeful,12.341,24.779,45.374
+all countries,strong,model with uneven variance,13,-13.773,-19.692,-7.417,-23.668,-2.5953,too hopeful,14.092,18.313,41.352
+all countries,strong,profile over distance,13,-8.1766,-10.698,-5.5841,-12.455,-3.6889,too hopeful,5.1329,9.1717,26.653
+all countries,strong,"ratio, variogram of the map",13,-13.168,-17.044,-9.1115,-19.704,-6.1001,too hopeful,8.8925,15.247,34.395
+all countries,strong,ratio,13,-3.6968,-6.1996,-1.1273,-7.9462,0.7488,right within 10%,4.773,4.8012,24.061
+all countries,strong,"ratio, aimed",13,-2.1314,-5.053,0.88018,-7.0851,3.0864,right within 10%,5.6209,4.7114,27.034
+all countries,strong,combined,13,-5.0526,-7.9761,-2.0363,-10.008,0.17535,right within 10%,5.7485,6.2115,26.323
+all countries,half,leave one out,13,-45.346,-50.426,-39.746,-53.761,-35.4,too hopeful,19.344,82.899,121.97
+all countries,half,ten random folds,13,-44.488,-49.605,-38.852,-52.966,-34.482,too hopeful,19.163,80.083,119.1
+all countries,half,200 km blocks,13,-32.562,-39.51,-24.816,-44.028,-18.748,too hopeful,21.646,48.42,96.174
+all countries,half,distance matching,13,-17.933,-23.442,-12.028,-27.147,-7.5542,too hopeful,13.545,22.844,58.826
+all countries,half,matched folds,13,-25.446,-30.411,-20.126,-33.751,-16.099,too hopeful,13.301,34.503,74.398
+all countries,half,target weighting,13,-37.232,-41.433,-32.729,-44.259,-29.319,too hopeful,13.362,59.516,98.425
+all countries,half,"target weighting, nine ways of hiding",13,-17.685,-22.101,-13.018,-25.108,-9.5258,too hopeful,10.454,22.497,58.467
+all countries,half,weighting by sampling intensity,13,-41.781,-46.17,-37.035,-49.098,-33.412,too hopeful,15.335,71.906,109.08
+all countries,half,model with uneven variance,13,-33.588,-37.918,-28.954,-40.836,-25.451,too hopeful,12.848,51.281,91.801
+all countries,half,profile over distance,13,-3.8306,-10.519,3.3575,-15.007,8.815,unclear,14.023,14.128,49.593
+all countries,half,"ratio, variogram of the map",13,-24.714,-30.587,-18.345,-34.496,-13.472,too hopeful,15.974,32.78,72.704
+all countries,half,ratio,13,-5.1501,-12.856,3.2372,-17.971,9.6742,unclear,16.552,13.611,54.912
+all countries,half,"ratio, aimed",13,-7.4136,-16.384,2.5194,-22.251,10.255,unclear,20.142,19.006,55.649
+all countries,half,combined,13,-8.6532,-17.705,1.3936,-23.612,9.2343,unclear,20.516,19.083,59.541
+without the United States,random,leave one out,12,-9.9975,-13.931,-5.8841,-16.691,-2.7657,too hopeful,8.3448,12.873,22.964
+without the United States,random,ten random folds,12,-8.5526,-12.539,-4.3843,-15.337,-1.2245,too hopeful,8.2985,11.645,21.986
+without the United States,random,200 km blocks,12,5.8938,-0.061619,12.204,-4.1932,17.043,unclear,10.901,8.8442,20.469
+without the United States,random,distance matching,12,-3.4804,-6.8922,0.05648,-9.3045,2.7178,right within 10%,6.6261,6.2295,16.815
+without the United States,random,matched folds,12,-4.7826,-8.3487,-1.0777,-10.865,1.7152,right within 10%,7.0108,7.4818,18.822
+without the United States,random,target weighting,12,-3.022,-5.405,-0.57904,-7.1061,1.2416,right within 10%,4.3444,4.431,18.094
+without the United States,random,"target weighting, nine ways of hiding",12,1.4922,-1.9417,5.0464,-4.373,7.7171,right within 10%,6.2565,4.8916,17.583
+without the United States,random,weighting by sampling intensity,12,2.4245,-0.26284,5.1843,-2.1785,7.2441,right within 10%,4.6529,5.3297,18.512
+without the United States,random,model with uneven variance,12,8.9969,3.3727,14.927,-0.54567,19.455,unclear,9.89,11.194,24.477
+without the United States,random,profile over distance,12,-9.1651,-13.43,-4.69,-16.414,-1.2873,too hopeful,8.9213,12.579,22.056
+without the United States,random,"ratio, variogram of the map",12,-5.0667,-8.2032,-1.823,-10.425,0.61262,right within 10%,6.1341,7.3194,17.492
+without the United States,random,ratio,12,-3.0145,-5.9469,0.0093268,-8.0297,2.2742,right within 10%,5.6018,5.6786,15.688
+without the United States,random,"ratio, aimed",12,-1.9712,-5.5917,1.7881,-8.1478,4.6207,right within 10%,6.9507,5.8965,17.359
+without the United States,random,combined,12,-4.9213,-8.0246,-1.7133,-10.224,0.69471,right within 10%,6.0913,7.1349,17.454
+without the United States,moderate,leave one out,12,-13.407,-16.961,-9.7021,-19.46,-6.8999,too hopeful,7.7481,15.491,26.227
+without the United States,moderate,ten random folds,12,-11.777,-15.434,-7.9615,-18.006,-5.0748,too hopeful,7.8272,13.652,24.759
+without the United States,moderate,200 km blocks,12,3.8458,-2.8253,10.975,-7.4193,16.482,unclear,12.503,9.8338,22.012
+without the United States,moderate,distance matching,12,-4.5337,-7.6449,-1.3178,-9.85,1.096,right within 10%,6.0425,6.7363,17.403
+without the United States,moderate,matched folds,12,-5.5868,-9.0952,-1.9429,-11.572,0.80337,unclear,6.9396,7.6299,19.346
+without the United States,moderate,target weighting,12,-3.2399,-5.3517,-1.0809,-6.863,0.52414,right within 10%,3.6788,4.4473,18.688
+without the United States,moderate,"target weighting, nine ways of hiding",12,1.0785,-1.9225,4.1713,-4.055,6.4867,right within 10%,5.2841,4.2683,18.117
+without the United States,moderate,weighting by sampling intensity,12,0.044367,-2.7906,2.962,-4.8077,5.1437,right within 10%,5.0861,3.7955,18.47
+without the United States,moderate,model with uneven variance,12,5.6965,0.51102,11.15,-3.1101,15.304,unclear,9.4027,7.9892,22.26
+without the United States,moderate,profile over distance,12,-8.5006,-12.473,-4.3484,-15.261,-1.2013,too hopeful,8.1809,11.61,22.196
+without the United States,moderate,"ratio, variogram of the map",12,-5.9875,-8.7007,-3.1936,-10.63,-1.1035,right within 10%,5.2277,7.4623,18.131
+without the United States,moderate,ratio,12,-3.2666,-5.8115,-0.65294,-7.6254,1.2979,right within 10%,4.7501,4.9416,15.905
+without the United States,moderate,"ratio, aimed",12,-1.9153,-5.3628,1.6577,-7.8007,4.3458,right within 10%,6.539,5.7014,17.777
+without the United States,moderate,combined,12,-5.209,-7.9686,-2.3667,-9.9306,-0.2399,right within 10%,5.3212,6.603,17.592
+without the United States,strong,leave one out,12,-34.593,-40.194,-28.466,-43.975,-23.639,too hopeful,17.016,52.865,72.45
+without the United States,strong,ten random folds,12,-33.439,-39.085,-27.269,-42.899,-22.411,too hopeful,16.845,50.243,69.786
+without the United States,strong,200 km blocks,12,-12.211,-20.344,-3.2475,-25.797,3.8624,unclear,18.499,20.163,41.211
+without the United States,strong,distance matching,12,-5.1386,-7.9218,-2.2712,-9.9002,-0.12527,right within 10%,5.2122,6.874,24.694
+without the United States,strong,matched folds,12,-4.3183,-7.4335,-1.0982,-9.6416,1.3187,right within 10%,5.6625,6.6154,28.797
+without the United States,strong,target weighting,12,-8.2941,-12.446,-3.9454,-15.355,-0.64398,too hopeful,8.1418,11.316,41.254
+without the United States,strong,"target weighting, nine ways of hiding",12,-1.2402,-4.4475,2.0747,-6.721,4.5626,right within 10%,5.9239,4.652,23.131
+without the United States,strong,weighting by sampling intensity,12,-20.398,-25.593,-14.84,-29.168,-10.543,too hopeful,12.648,25.649,46.298
+without the United States,strong,model with uneven variance,12,-15.005,-20.952,-8.6107,-25.026,-3.6451,too hopeful,13.697,19.709,40.278
+without the United States,strong,profile over distance,12,-7.8415,-10.55,-5.0509,-12.475,-2.9624,too hopeful,5.2411,8.8296,25.017
+without the United States,strong,"ratio, variogram of the map",12,-12.847,-17.062,-8.4175,-20.007,-5.0456,too hopeful,9.2126,14.84,32.353
+without the United States,strong,ratio,12,-3.7811,-6.5318,-0.94949,-8.4885,1.1683,right within 10%,5.0321,4.959,23.763
+without the United States,strong,"ratio, aimed",12,-1.4783,-4.4825,1.6204,-6.6159,3.942,right within 10%,5.4207,4.3006,25.378
+without the United States,strong,combined,12,-5.0408,-8.2619,-1.7066,-10.542,0.79901,right within 10%,6.0654,6.2758,25.908
+without the United States,half,leave one out,12,-44.354,-49.693,-38.449,-53.262,-33.749,too hopeful,19.066,79.608,102.52
+without the United States,half,ten random folds,12,-43.475,-48.844,-37.543,-52.435,-32.826,too hopeful,18.852,76.821,99.574
+without the United States,half,200 km blocks,12,-30.777,-37.841,-22.91,-42.535,-16.613,too hopeful,20.4,44.584,74.109
+without the United States,half,distance matching,12,-16.382,-21.797,-10.593,-25.523,-6.119,too hopeful,12.367,20.658,43.195
+without the United States,half,matched folds,12,-24.144,-29.122,-18.816,-32.545,-14.696,too hopeful,12.417,32.258,56.734
+without the United States,half,target weighting,12,-36.332,-40.662,-31.686,-43.634,-28.084,too hopeful,12.932,57.214,80.149
+without the United States,half,"target weighting, nine ways of hiding",12,-16.507,-20.888,-11.884,-23.938,-8.3508,too hopeful,9.6472,20.882,41.709
+without the United States,half,weighting by sampling intensity,12,-40.904,-45.483,-35.94,-48.598,-32.059,too hopeful,15.039,69.333,89.798
+without the United States,half,model with uneven variance,12,-32.797,-37.347,-27.916,-40.471,-24.133,too hopeful,12.733,49.542,74.454
+without the United States,half,profile over distance,12,-2.0643,-8.687,5.0388,-13.233,10.543,right within 10%,12.896,12.92,37.375
+without the United States,half,"ratio, variogram of the map",12,-23.107,-28.924,-16.815,-32.887,-11.903,too hopeful,14.689,29.95,54.321
+without the United States,half,ratio,12,-3.2381,-11.082,5.2978,-16.399,11.995,unclear,15.674,12.118,43.225
+without the United States,half,"ratio, aimed",12,-5.4196,-14.689,4.8572,-20.872,13.051,unclear,19.404,17.416,42.261
+without the United States,half,combined,12,-6.5097,-15.86,3.8792,-22.084,12.178,unclear,19.681,17.265,50.153

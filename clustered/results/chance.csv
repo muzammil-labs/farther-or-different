@@ -1,0 +1,13 @@
+prediction,says,holds,unclear,fails
+F1,"ratio right within 10%, random samples, all countries",1.000,0.000,0.000
+F1,"ratio right within 10%, moderate samples, all countries",1.000,0.000,0.000
+F1,"ratio right within 10%, strong samples, all countries",1.000,0.000,0.000
+F1,"ratio right within 10%, random samples, without the United States",1.000,0.000,0.000
+F1,"ratio right within 10%, moderate samples, without the United States",1.000,0.000,0.000
+F1,"ratio right within 10%, strong samples, without the United States",0.987,0.010,0.003
+F2,"ratio within a factor of 1.2 when half of the network is left empty, all countries",0.890,0.110,0.000
+F2,"ratio within a factor of 1.2 when half of the network is left empty, without the United States",0.977,0.023,0.000
+F3,the ratio's largest average gap over the four samples is the smallest of all published ways,0.973,0.000,0.027
+F4,"with the variogram of the map the ratio is too hopeful, strong",1.000,0.000,0.000
+F4,"with the variogram of the map the ratio is too hopeful, half",1.000,0.000,0.000
+all,all eleven hold,0.877,,0.030

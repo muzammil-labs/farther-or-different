@@ -1,0 +1,16 @@
+way,random,moderate,strong,half,largest_factor
+ratio,-4.114,-3.866,-4.798,-6.106,1.065
+"profile, rising curve, one to four hidden",-7.943,-6.726,-1.036,-5.589,1.086
+"profile, rising curve, leave one out only",-2.28,0.01636,6.498,-9.804,1.109
+"profile, rising curve, nine ways of hiding",-10.77,-10.25,-8.936,-2.536,1.121
+profile over distance,-10.77,-10.25,-8.936,-2.536,1.121
+"profile, power of distance, nine ways of hiding",-11.16,-9.746,-6.55,-16.32,1.195
+"profile, power of distance, one to four hidden",-6.573,-5.897,-4.744,-18.24,1.223
+"profile, ten groups, nine ways of hiding",-6.448,-7.461,-8.735,-19.04,1.235
+"profile, power of distance, leave one out only",-4.928,-4.655,-7.602,-21.2,1.269
+matched folds,-5.665,-6.003,-6.223,-23.92,1.314
+"matched folds, finer search",-3.872,-3.584,-3.889,-23.98,1.315
+"profile, ten groups, one to four hidden",-5.805,-6.34,-8.546,-29.31,1.415
+model with uneven variance,10.49,7.008,-13.77,-31.82,1.467
+"profile, ten groups, leave one out only",-6.142,-6.892,-12.19,-35.57,1.552
+"model with uneven variance, tails allowed for",-0.3385,-3.442,-23.2,-37.24,1.593

@@ -1,0 +1,12 @@
+prediction,says,the 14 years behind the predictions: outcome,the 14 years behind the predictions: found,the 28 other open years: outcome,the 28 other open years: found,all 42: outcome,all 42: found
+F1,"ratio right within 10%, random samples, all countries",holds,-4% (90% interval -7 to -1%),holds,-3% (90% interval -6 to -1%),holds,-4% (90% interval -6 to -1%)
+F1,"ratio right within 10%, moderate samples, all countries",holds,-4% (90% interval -6 to -1%),holds,-3% (90% interval -6 to -1%),holds,-4% (90% interval -6 to -2%)
+F1,"ratio right within 10%, strong samples, all countries",holds,-5% (90% interval -8 to -2%),holds,-4% (90% interval -6 to -1%),holds,-4% (90% interval -6 to -2%)
+F1,"ratio right within 10%, random samples, without the United States",holds,-4% (90% interval -7 to -0%),holds,-3% (90% interval -6 to +0%),holds,-3% (90% interval -6 to -0%)
+F1,"ratio right within 10%, moderate samples, without the United States",holds,-3% (90% interval -6 to -1%),holds,-3% (90% interval -6 to -1%),holds,-3% (90% interval -6 to -1%)
+F1,"ratio right within 10%, strong samples, without the United States",holds,-5% (90% interval -8 to -2%),holds,-4% (90% interval -7 to -1%),holds,-4% (90% interval -7 to -1%)
+F2,"ratio within a factor of 1.2 when half of the network is left empty, all countries",holds,-6% (90% interval -14 to +2%),holds,-5% (90% interval -13 to +3%),holds,-5% (90% interval -12 to +3%)
+F2,"ratio within a factor of 1.2 when half of the network is left empty, without the United States",holds,-4% (90% interval -12 to +5%),holds,-3% (90% interval -11 to +5%),holds,-3% (90% interval -11 to +5%)
+F3,the ratio's largest average gap over the four samples is the smallest of all published ways,holds,"a factor of 1.07, next profile over distance 1.12",holds,"a factor of 1.05, next profile over distance 1.11",holds,"a factor of 1.05, next profile over distance 1.12"
+F4,"with the variogram of the map the ratio is too hopeful, strong",holds,-14% (90% interval -19 to -9%),holds,-13% (90% interval -17 to -9%),holds,-13% (90% interval -17 to -9%)
+F4,"with the variogram of the map the ratio is too hopeful, half",holds,-24% (90% interval -31 to -17%),holds,-25% (90% interval -31 to -18%),holds,-24% (90% interval -30 to -18%)

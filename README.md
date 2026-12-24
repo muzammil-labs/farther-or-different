@@ -10,6 +10,10 @@
 
 **Tested on temperature** ([RESULTS-C.md](design/run_c/RESULTS-C.md)): again with rules and promises made public first, at 12,969 new stations. One of three predictions held, and two stayed unclear. The ratio foretold a gap of 22% at the most remote places, and 31% was found. So for temperature it is supported, but not settled.
 
+**A harder test: small and clustered samples** ([rules](clustered/PREREGISTRATION-F.md)). Maps are made from 100 stations of a network, spread or clustered, and checked at all others. On 14 rain years that were already open (2,112 maps, 14 countries) leave one out promised 10 to 44% too little. The ratio was 4 to 6% too low, and of ten published ways only an error profile over distance came close. Predictions written after these years held in the 28 other open years. The rules for the next round are public before any of it is tried: 14 years that nobody in this study has read, and maps from the 100 oldest stations of each network.
+
+**Maps made from environmental data** ([RESULTS-E.md](environment/RESULTS-E.md)): a random forest on terrain, climate, satellite and weather-model data, alone and with kriged residuals, shows the same picture at 21,193 new stations. Where stations opened later, random folds were right (3% too hopeful), 200 km squares 22 to 24% and folds of similar predictors 45 to 48% too gloomy. At the most remote places random folds were 30% too hopeful.
+
 Maps are made from stations and used at places without stations. To say how wrong a map is there, people hide stations and predict them from the rest. Five such tests are in use, and they can disagree. Here each test first writes down the error it promises at places where stations opened later. Then the true error is opened.
 
 ![What five tests promise against the real error, for three uses of the map](figures/paper_1_three_uses.png)
@@ -34,11 +38,14 @@ To see why a test is right or wrong, every new station is also compared with old
 | [RUN-A.md](RUN-A.md), [RUN-B.md](RUN-B.md) | What was found, step by step |
 | `src/main.py`, `secondary.py`, `figures.py` | Stages 6 to 8, with `opened.py` |
 | `results/` | Counts, balance, placebo, the saved promises and all results |
-| `checks/` | Three recounts, written apart from the main code |
+| `checks/` | Recounts, written apart from the main code, and a look at stations with gaps |
 | [EXPLORE.md](EXPLORE.md), `explore/` | Everything done after the opening, with its code |
 | [`tool/map_error.py`](tool/map_error.py) | One file: how wrong is your station map where you will use it? |
 | [`design/run_c/`](design/run_c/RESULTS-C.md), `temperature/` | A pre-registered test of the ratio on yearly temperature, with [one amendment](design/run_c/AMENDMENT-C1.md): supported, not settled. 22% foretold, 31% found |
 | [`design/run_d/`](design/run_d/RESULTS-D.md) | A pre-registered test on rain that nobody in this study had read. In 2024 and 2025 the ratio held: 39% foretold, 42% found. 2026 follows in February 2027 |
+| [`benchmark/`](benchmark/README.md) | The 278 waves as two small files, and a script that scores any way of judging a map |
+| [`clustered/`](clustered/PREREGISTRATION-F.md) | The harder test with small and clustered samples: code, results on the 42 open years, and the rules for 14 unread ones and for maps from the oldest stations |
+| [`environment/`](environment/RESULTS-E.md) | Two maps made from height, climate-model and satellite data, with [rules and expectations](environment/PLAN-E.md) written down before the first look: 16 of 20 came true, 4 unclear |
 | `design/` | Design check on made-up rain, with its results |
 | `data_meta/` | NOAA's station lists of 11 December 2026, and its notes on the files |
 | `tests/` | Checks for leaks, matching, weights and verdicts |
@@ -51,15 +58,19 @@ python tool/map_error.py tool/example/stations.csv tool/example/places.csv --log
 
 The first file has columns lon, lat, value. The second has lon, lat: the places where you will use the map. It prints what each way of hiding stations promises, corrects it for these places, and writes the error to expect at each of them. The example is Mexico in 1978: rain at 2,251 stations open by 1974, and 212 places where stations opened in the next three years. Hiding 1 to 20 stations promises errors from 0.20 to 0.32. After the correction all eight promises are 0.20 to 0.21, and the error found was 0.22. The method is exploratory. It needs at least 37 stations and works best with 200 or more.
 
-## Run the design check
+## Check it yourself, in a quarter of an hour
+
+No person has checked this code yet, only separate Claude instances. If you do, please write to mohdmuzammil.dev@gmail.com, whatever you find.
 
 ```
 pip install -r requirements.txt
 gunzip -k data_meta/*.gz
-python -m pytest -q
-python -m pytest -q temperature/tests
-python design/simulate.py --runs 200
+python -m pytest -q                      # leaks, matching, weights and verdicts
+python benchmark/score.py                # a minute: 278 maps, four tests and the real errors, from the data. Leave one out −4.0%, 200 km squares 31.5%
+python clustered/compare.py clustered/results/maps_1906_2023.csv      # the averages of the harder test, from its 2,112 maps
 ```
+
+More tests are in `temperature/tests`. The design check on made-up rain is `python design/simulate.py --runs 200` and takes longer. The whole study starts from NOAA's files with `src/totals.py` and goes on with `prepare.py`, `placebo.py`, `promise.py`, `main.py --open`, `secondary.py` and `figures.py`, in this order. [RUN-A.md](RUN-A.md) and [RUN-B.md](RUN-B.md) record what came out.
 
 The station lists are those of 11 December 2026. NOAA updates them every day, so the ones used here are part of the repository.
 
