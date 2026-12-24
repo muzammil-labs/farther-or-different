@@ -180,7 +180,7 @@ def without_twins(W):
     for c, q in D.groupby("country"):
         a, b = q[~q.matched], q[q.matched]
         if min(len(a), len(b)) >= least() and min(a.cell.nunique(), b.cell.nunique()) >= CELLS:
-            rows.append((c, *ratio(*((s.error.values, np.full(len(s), s.error.mean()), s.cell.values) for s in (a, b))), len(a), len(b)))
+            rows.append((c, *ratio(*((s.error.values / len(s), np.full(len(s), s.error.mean() / len(s)), s.cell.values) for s in (a, b))), len(a), len(b)))      # corrected on 24 December 2026: means, not sums
     G = pd.DataFrame(rows, columns=["country", "gap", "var", "without", "with"]); near = pd.cut(D.km, [0, 5, 10, 20, 50, 1e9], labels=["under 5", "5-10", "10-20", "20-50", "over 50 km"]).rename("distance")
     return G, D.groupby([near, "matched"], observed=True).agg(stations=("error", "size"), km=("km", "median"), error=("error", "mean")).reset_index()
 

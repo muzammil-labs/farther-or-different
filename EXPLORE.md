@@ -1,7 +1,5 @@
 # After the opening
 
-This file refers to sections, tables and figures of a paper in preparation, which is not in the repository yet.
-
 What was done after the true errors were opened on 23 December 2026 at 17:32 IST. All of it is exploratory: it was not planned, and it uses the data that the main result uses. The registered results are in RUN-B.md and do not change.
 
 ## 1. First look: one rule (evening of 23 December)
@@ -189,20 +187,20 @@ A reader of the seventh draft named work that comes close to the ratio, and aske
 - **The model's own error** is the mean kriging standard deviation at the places of use, times the scale of the REML variogram. No station is hidden for it. For root mean square errors at the new stations of the main study it was 1, 3 and 2% too high for the three uses of section 3. For mean absolute errors it was 11 to 13% too high, because rain errors have longer tails than a normal distribution. For temperature it was 5 to 14% too low for root mean square errors.
 - **Pronzato and Rendas (2024)** weight the squared leave-one-out errors so that they give the best linear estimate of the squared error at the places of use, if the model is right. On maps from 100 stations this did as well as the ratio.
 
-**Six promises compared.** A promise needs a level (how large errors are at all), a shape (how they grow away from the stations) and a target (where the map is used). `explore/promises_compared.py` puts six promises side by side in all 13 settings: three uses for the rain of the main study and for temperature, two for the rain of 2024 and 2025, and five samples of 100 stations. A strict reader of the ninth draft asked for the two tests that aim at the places of use.
+**Six promises compared.** A promise needs a level (how large errors are at all), a shape (how they grow away from the stations) and a target (where the map is used). `explore/promises_compared.py` puts six promises side by side in all 18 settings: three uses for the rain of the main study and for temperature, two for the rain of 2024 and 2025, and five samples of 100 stations each for rain and for temperature. The last five were added after the [fourth trial](clustered/RESULTS-G.md). A strict reader of the ninth draft asked for the two tests that aim at the places of use.
 
-![Six promises for a kriged map in 13 settings](figures/paper_10_promises_compared.png)
+![Six promises for a kriged map in 18 settings](figures/paper_10_promises_compared.png)
 
-| Promise | How it stands to the three parts | Lowest and highest average gap | Typical factor | The same without the half-empty network |
+| Promise | How it stands to the three parts | Lowest and highest average gap | Typical factor | The same without the half-empty networks |
 | --- | --- | --- | --- | --- |
-| Leave one out as it is | No target | −44 to −3% | 1.33 | 1.28 |
-| Distance matching | Aimed at the target by hiding | −19 to 6% | 1.08 | 1.06 |
-| Target weighting | Aimed at the target by weights | −34 to 2% | 1.13 | 1.05 |
-| The model's own error, REML | Level from the model | −6 to 19% | 1.09 | 1.09 |
-| Leave one out, corrected with the variogram of the map | Wrong shape | −22 to 6% | 1.11 | 1.08 |
-| Leave one out, divided by its ratio | All three | −6 to 7% | 1.04 | 1.04 |
+| Leave one out as it is | No target | −56 to −3% | 1.38 | 1.26 |
+| Distance matching | Aimed at the target by hiding | −30 to 6% | 1.12 | 1.07 |
+| Target weighting | Aimed at the target by weights | −51 to 2% | 1.22 | 1.06 |
+| The model's own error, REML | Level from the model | −16 to 19% | 1.09 | 1.08 |
+| Leave one out, corrected with the variogram of the map | Wrong shape | −32 to 6% | 1.14 | 1.08 |
+| Leave one out, divided by its ratio | All three | −13 to 7% | 1.06 | 1.05 |
 
-These are average gaps for mean absolute errors. The typical factor is the root mean square of their logarithms. Judged on root mean square errors, the four promises that do not aim were typically off by 1.32, 1.06, 1.10 and 1.04 (`results/promises_compared_summary.csv`). So aiming a test does nearly as well as correcting it, except where hardly any hidden station is as remote as the places of use.
+These are average gaps for mean absolute errors. The typical factor is the root mean square of their logarithms. Judged on root mean square errors, the four promises that do not aim were typically off by 1.39, 1.09, 1.10 (13 settings only) and 1.05 (`results/promises_compared_summary.csv`). So aiming a test does nearly as well as correcting it, except where hardly any hidden station is as remote as the places of use.
 
 The settings share stations and maps, and the ratio was found on the first of them. They do not count the three waves of section 7. With all stations taken together instead of averages over countries, the corrected test was 7 to 12% too low for temperature.
 
@@ -226,3 +224,20 @@ These are forecasts, not results. Too few stations have opened there later to ch
 ## 11. A fault in a drawing
 
 The strict reader of the ninth draft saw that `figures/figure_3_three_groups.png` marks one station both as hidden and as one of the eight that predict the twin. Only the drawing was wrong. `src/figures.py` rebuilt the list of old stations from the parts of a wave that are saved, and there that list lacks 279 of 6,304. So one hidden station was not drawn, and the nearest open one was marked in its place. `explore/three_groups.py` draws it from the station files: `figures/paper_3_three_groups.png`. The study itself used the full list. `checks/hidden_twins.py` looked at all 50,858 hidden twins, and none was predicted with a station that should be hidden.
+
+## 12. The last reader before the preprint (24 December, evening)
+
+`explore/one_variogram.py`, `explore/closest_rivals.py`, `explore/without_look_alikes.py`, `checks/by_yourself.py`
+
+A tenth strict reader, again a separate Claude instance, built the maps again from the benchmark and got the paper's numbers. Its main points, and what was done:
+
+| Point | Answer |
+| --- | --- |
+| The correction needs a second variogram, chosen for this purpose | It needs a variogram that fits errors near and far, but not two of them. With this variogram for the map as well, the real errors change by −0.9 to 0.0% for the three uses of rain and by −3.1 to −0.2% for maps from 100 stations, and the corrected promise is as good (`results/one_variogram_*.csv`) |
+| The best rivals are missing from the comparison of promises | Target weighting with buffers, the form that Brenning and Suesse (2026) propose, and the error profile are now worked out in all 18 settings (`results/closest_rivals_*.csv`) |
+| Aiming first and correcting then is not shown to help | It helps only where the ratio is far from 1. With buffers, target weighting is typically off by 1.10, and by 1.05 without the two half-empty networks. Corrected it is off by 1.04 in both cases. Its ratio lay between 0.92 and 1.06 in the 16 settings where it was at most 9% off, and was 0.84 and 0.78 in the two where it was 16 and 28% too low |
+| “13 to 39% larger errors” of new stations without look-alikes mixes countries and distances | Compared within the same map and the same class of distance they are 16% larger (95% interval 7 to 25%), averaged over 12 countries (`results/exploratory_without_twins.csv`) |
+| `results/without_twins_by_country.csv` compared sums of errors, not means | Right. This was a fault in `src/secondary.py`. Code and table are corrected. No text had quoted the table |
+| Panel (a) of the figure on three uses said “registered” and showed the averages that count differences between years (−3.8, −0.6 and −1.1% instead of −3.4, 0.1 and −0.3%) | Corrected. The verdicts are the same |
+| Others cannot repeat the trials, because NOAA's files change every day | The yearly values behind the study and all four trials are in [`values/`](values/README.md) |
+| Commit times come from the author's computer | GitHub logs each push with its own clock, on the Activity page of the repository. A copy is in `checks/github_pushes.csv` |

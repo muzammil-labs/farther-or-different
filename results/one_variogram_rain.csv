@@ -1,0 +1,16 @@
+use,map,way,countries,stations,gap,low,high,low90,high90,spread,verdict,direction
+all,second variogram,error of this map against that of the registered one,13,35444,-0.44274,-3.6504,2.8717,-3.0744,2.2604,5.1648,same,-1
+all,registered,leave one out,13,35444,-3.8193,-9.6369,2.3727,-7.2578,-0.25335,5.1155,same,-1
+all,registered,"leave one out, divided",13,35444,-0.96673,-7.8993,6.4877,-5.0728,3.317,6.474,same,-1
+all,second variogram,leave one out,13,35444,-3.8966,-8.9488,1.436,-6.8776,-0.82014,3.9001,same,-1
+all,second variogram,"leave one out, divided",13,35444,-0.66037,-7.5226,6.711,-4.724,3.5765,6.2564,same,-1
+remote,second variogram,error of this map against that of the registered one,11,5019,-0.88655,-2.6284,0.88641,-2.3057,0.55326,1.4676,same,-1
+remote,registered,leave one out,11,5019,-29.168,-43.389,-11.374,-37.688,-19.482,20.001,different,-1
+remote,registered,"leave one out, divided",11,5019,-2.8255,-18.831,16.335,-12.329,7.7087,14.597,unclear,-1
+remote,second variogram,leave one out,11,5019,-28.344,-41.969,-11.521,-36.486,-19.159,18.421,different,-1
+remote,second variogram,"leave one out, divided",11,5019,-2.3276,-17.963,16.287,-11.601,7.9191,13.95,unclear,-1
+area,second variogram,error of this map against that of the registered one,13,35444,0.025313,-1.8022,1.8868,-1.4721,1.5455,2.5804,same,1
+area,registered,leave one out,13,35444,-12.515,-23.813,0.45809,-19.297,-5.1642,13.662,unclear,-1
+area,registered,"leave one out, divided",13,35444,-0.61801,-9.9938,9.7345,-6.2013,5.2976,8.5865,same,-1
+area,second variogram,leave one out,13,35444,-11.953,-23.092,0.8009,-18.635,-4.7214,13.338,unclear,-1
+area,second variogram,"leave one out, divided",13,35444,-0.90113,-10.575,9.8197,-6.6663,5.2202,9.1697,same,-1

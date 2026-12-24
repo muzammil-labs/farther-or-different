@@ -1,0 +1,26 @@
+design,map,way,countries,gap,low90,high90,low99,high99,verdict,spread,off_in_a_country,off_for_one_map
+random,second variogram,error of this map against that of the registered one,12,-0.90785,-2.1419,0.34172,-3.0323,1.2631,right within 10%,2.2378,1.6739,5.4016
+random,registered,leave one out,12,-10.575,-14.288,-6.7014,-16.898,-3.7705,too hopeful,7.6529,12.862,21.902
+random,registered,"leave one out, divided",12,-2.8562,-5.2098,-0.44421,-6.8905,1.3528,right within 10%,4.0867,5.0663,15.027
+random,second variogram,leave one out,12,-9.1665,-12.456,-5.7535,-14.78,-3.1835,too hopeful,6.4973,11.121,20.74
+random,second variogram,"leave one out, divided",12,-1.657,-4.0212,0.76551,-5.7098,2.57,right within 10%,3.966,4.5746,15.527
+moderate,second variogram,error of this map against that of the registered one,12,-0.66737,-1.7503,0.42747,-2.5327,1.2337,right within 10%,1.9455,1.4922,5.1437
+moderate,registered,leave one out,12,-13.409,-17.182,-9.4629,-19.831,-6.472,too hopeful,7.7336,14.668,26.184
+moderate,registered,"leave one out, divided",12,-2.8475,-4.3966,-1.2733,-5.5109,-0.10903,right within 10%,1.9157,3.5514,15.892
+moderate,second variogram,leave one out,12,-12.248,-15.801,-8.5452,-18.302,-5.7461,too hopeful,7.1734,13.167,24.491
+moderate,second variogram,"leave one out, divided",12,-1.7714,-3.5532,0.043361,-4.8324,1.3881,right within 10%,2.5885,3.2532,15.564
+strong,second variogram,error of this map against that of the registered one,12,-1.0935,-1.9245,-0.25547,-2.5263,0.36029,right within 10%,1.3752,1.4705,6.0216
+strong,registered,leave one out,12,-34.456,-40.364,-27.962,-44.335,-22.824,too hopeful,17.752,52.502,70.519
+strong,registered,"leave one out, divided",12,-2.039,-4.8419,0.84649,-6.8357,3.0046,right within 10%,4.7203,5.5177,23.105
+strong,second variogram,leave one out,12,-33.079,-38.908,-26.693,-42.836,-21.655,too hopeful,17.07,49.156,67.143
+strong,second variogram,"leave one out, divided",12,-0.26257,-2.9283,2.4764,-4.8276,4.5215,right within 10%,4.2073,4.3745,23.552
+half,second variogram,error of this map against that of the registered one,12,-0.16335,-1.3401,1.0274,-2.1896,1.9049,right within 10%,1.9589,1.9993,8.0619
+half,registered,leave one out,12,-43.609,-49.148,-37.466,-52.842,-32.568,too hopeful,18.754,74.623,110.2
+half,registered,"leave one out, divided",12,-4.8639,-11.658,2.4521,-16.305,8.1408,unclear,12.592,11.781,52.159
+half,second variogram,leave one out,12,-42.935,-48.203,-37.13,-51.736,-32.528,too hopeful,17.328,72.443,107.22
+half,second variogram,"leave one out, divided",12,-3.6121,-9.721,2.9102,-13.931,7.9442,unclear,10.808,10.208,51.988
+oldest,second variogram,error of this map against that of the registered one,18,-0.63848,-1.8882,0.62714,-2.7118,1.479,right within 10%,2.9365,2.0034,6.313
+oldest,registered,leave one out,18,-15.275,-22.516,-7.358,-26.991,-1.6787,too hopeful,21.536,20.4,51.008
+oldest,registered,"leave one out, divided",18,-4.1811,-9.1643,1.0754,-12.339,4.7354,unclear,12.663,10.225,26.01
+oldest,second variogram,leave one out,18,-13.925,-21.247,-5.9215,-25.775,-0.18259,too hopeful,21.412,19.219,48.695
+oldest,second variogram,"leave one out, divided",18,-3.0587,-8.1588,2.3246,-11.406,6.0749,right within 10%,12.804,9.1971,25.467

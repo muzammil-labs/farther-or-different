@@ -1,22 +1,31 @@
 {
-  "title": "Farther away, or different? Five map-validation methods checked at 35,478 rain stations that opened later: rules, code and results",
-  "upload_type": "software",
+  "title": "Which cross-validation gets a map's error right? Five methods checked where 35,478 rain gauges opened later",
+  "upload_type": "publication",
+  "publication_type": "preprint",
   "creators": [
     {
       "name": "Muzammil, Mohammed",
       "affiliation": "Lords Institute of Engineering and Technology, Hyderabad"
     }
   ],
-  "description": "<p>A pre-registered study of yearly rain, 1900 to 2023. Maps are made from stations and used at places without stations. To say how wrong a map is there, people hide stations and predict them from the rest. Here five such methods each promised an error for places where stations opened later. The rules, the code and the promises were public before the real errors there were opened, on 23 December 2026.</p><p>Averaged over 13 countries, leave one out, distance matching and target weighting were right within 10%. Leaving out groups of three promised 10% too much, and blocks of 200 km 30% too much. Everything done after the opening is marked as exploratory: three uses of a map, one ratio that foretells how far each method is off, other published corrections, and a small tool.</p><p>Data: GHCN-Daily of the US National Oceanic and Atmospheric Administration, not redistributed here. Code: MIT. Text, figures and result tables: CC BY 4.0. Not peer reviewed.</p><p>AI use: Claude (Anthropic) helped with the literature search, design, code and text, under the author's direction. The author is responsible for the content.</p>",
-  "license": "mit",
+  "description": "<p>Maps made from stations are used at places without stations. Their error there is usually estimated by cross-validation, but the ways of hiding stations disagree. This study lets history decide: a map made from the rain gauges of a past year is checked wherever a gauge opened soon after, at 35,478 places in 15 countries, from 1900 to 2023. Rules, methods and estimates were public before the rain of the new gauges was opened. Averaged over countries, leave-one-out, distance matching and target weighting estimated the error within 10%, and blocks of 200 km were 30% too high. At the most remote new places leave-one-out was 28% too low. One ratio of kriging standard errors, found after the opening, foretells such gaps. In four trials with public rules it held on rain and stayed partly open on temperature.</p><p>The record holds the preprint (paper/paper.pdf), the rules that were public before the data were opened, all code, results and yearly values, a benchmark and a small tool. Not peer reviewed.</p><p>Data: worked out from GHCN-Daily of the US National Oceanic and Atmospheric Administration. Code: MIT. Text, figures and tables: CC BY 4.0.</p><p><strong>Use of AI:</strong> Claude (Anthropic) searched the literature, proposed the designs, wrote the code, ran the analyses, made the figures and drafted the text of the paper and of the repository. Separate Claude instances checked the results. The author chose the question, decided what was made public and when the sealed files were opened, and is responsible for the content.</p>",
+  "license": "cc-by-4.0",
   "access_right": "open",
   "keywords": [
     "cross-validation",
-    "map validation",
+    "map accuracy",
     "spatial prediction",
+    "covariate shift",
     "kriging",
     "rain gauges",
     "GHCN-Daily",
     "pre-registration"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/muzammil-labs/farther-or-different",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
   ]
 }

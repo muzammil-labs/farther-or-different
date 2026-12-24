@@ -1,0 +1,9 @@
+use,way,gap,low90,high90
+all,"target weighting, buffered",4.2443,-0.82104,9.5683
+all,"target weighting, buffered, divided",4.2074,-0.86075,9.5346
+all,error profile,3.0332,-2.4913,8.8707
+all,"error profile, divided",8.3802,2.5688,14.521
+remote,"target weighting, buffered",-9.2081,-19.606,2.5348
+remote,"target weighting, buffered, divided",-1.1424,-12.468,11.649
+remote,error profile,-10.912,-21.627,1.268
+remote,"error profile, divided",-3.6875,-15.262,9.4678

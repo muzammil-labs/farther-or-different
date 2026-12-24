@@ -67,7 +67,7 @@ def expected_error(lon, lat, value, lon_to, lat_to, near=30, seed=0, most=3000):
     for fold in range(5):                                                            # each fifth of the stations is judged by the variogram that the others choose
         part = np.arange(len(S)) % 5 == fold; k, c = choose(~part); foretold[:, part] = c * U[k][:, part]
     at = stated(*krige(X, y, Z, tree.query(Z, k=NEAR)[1], best, unit)[1:], *v)
-    T = pd.DataFrame([(m, e[m].mean(), u[m].mean() / at.mean(), (e[m] / u[m]).mean() * at.mean()) for m in LEAVE], columns=["stations hidden together", "promised error", "uncertainty there / at the targets", "corrected for the targets"])
+    T = pd.DataFrame([(m, e[m].mean(), u[m].mean() / at.mean(), e[m].mean() / u[m].mean() * at.mean()) for m in LEAVE], columns=["stations hidden together", "promised error", "uncertainty there / at the targets", "corrected for the targets"])
     power = np.polyfit(np.log(foretold.mean(1)), np.log(E.mean(1)), 1)[0]; z = e[1] / u[1]; return T, power, z[cKDTree(X[S]).query(Z, k=min(near, len(S)))[1]].mean(1) * at
 
 

@@ -23,6 +23,15 @@ rain,area,root mean square,leave one out,-11.739,-19.235,-3.5465
 rain,area,root mean square,"leave one out, divided",0.77095,-6.264,8.3339
 rain,area,root mean square,"leave one out, divided, variogram of the map",-3.2655,-10.736,4.8297
 rain,area,root mean square,plain error of the model,2.4302,-5.1436,10.609
+rain,all,mean absolute error,"target weighting, buffered",4.6197,0.45579,8.9562
+rain,all,mean absolute error,"target weighting, buffered, divided",3.6459,-0.80372,8.295
+rain,all,mean absolute error,error profile,-3.711,-8.7866,1.647
+rain,remote,mean absolute error,"target weighting, buffered",-1.6768,-10.668,8.2189
+rain,remote,mean absolute error,"target weighting, buffered, divided",2.6786,-5.6699,11.766
+rain,remote,mean absolute error,error profile,-8.8822,-18.118,1.3955
+rain,area,mean absolute error,"target weighting, buffered",-2.5501,-7.9597,3.1775
+rain,area,mean absolute error,"target weighting, buffered, divided",0.93761,-4.2598,6.4172
+rain,area,mean absolute error,error profile,-7.0239,-12.834,-0.82711
 next,all,mean absolute error,leave one out,-2.6631,-7.0014,1.8776
 next,all,mean absolute error,"leave one out, divided",6.6717,1.9151,11.65
 next,all,mean absolute error,"leave one out, divided, variogram of the map",5.6841,0.96806,10.62
@@ -39,6 +48,12 @@ next,remote,root mean square,leave one out,-41.045,-49.774,-30.8
 next,remote,root mean square,"leave one out, divided",0.96478,-13.394,17.704
 next,remote,root mean square,"leave one out, divided, variogram of the map",-14.489,-26.908,0.040031
 next,remote,root mean square,plain error of the model,-8.9582,-21.17,5.1453
+next,all,mean absolute error,"target weighting, buffered",4.2443,-0.82104,9.5683
+next,all,mean absolute error,"target weighting, buffered, divided",4.2074,-0.86075,9.5346
+next,all,mean absolute error,error profile,3.0332,-2.4913,8.8707
+next,remote,mean absolute error,"target weighting, buffered",-9.2081,-19.606,2.5348
+next,remote,mean absolute error,"target weighting, buffered, divided",-1.1424,-12.468,11.649
+next,remote,mean absolute error,error profile,-10.912,-21.627,1.268
 temperature,all,mean absolute error,leave one out,-4.2485,-8.2414,-0.081763
 temperature,all,mean absolute error,"leave one out, divided",-4.4117,-7.4035,-1.3231
 temperature,all,mean absolute error,"leave one out, divided, variogram of the map",-3.9889,-6.6873,-1.2125
@@ -63,6 +78,15 @@ temperature,area,root mean square,leave one out,-10.482,-17.125,-3.3073
 temperature,area,root mean square,"leave one out, divided",-4.2575,-9.4137,1.1921
 temperature,area,root mean square,"leave one out, divided, variogram of the map",-4.8449,-10.245,0.87999
 temperature,area,root mean square,plain error of the model,-14.012,-21.143,-6.2348
+temperature,all,mean absolute error,"target weighting, buffered",1.4637,-2.065,5.1196
+temperature,all,mean absolute error,"target weighting, buffered, divided",-0.091782,-2.9836,2.8862
+temperature,all,mean absolute error,error profile,-7.292,-10.585,-3.8773
+temperature,remote,mean absolute error,"target weighting, buffered",6.1349,-11.515,27.305
+temperature,remote,mean absolute error,"target weighting, buffered, divided",5.7572,-9.1624,23.127
+temperature,remote,mean absolute error,error profile,-6.8643,-21.641,10.699
+temperature,area,mean absolute error,"target weighting, buffered",-5.9345,-11.053,-0.52133
+temperature,area,mean absolute error,"target weighting, buffered, divided",-5.4877,-11.256,0.65508
+temperature,area,mean absolute error,error profile,-12.671,-18.889,-5.9755
 samples,random,mean absolute error,leave one out,-10.575,-14.288,-6.7014
 samples,random,root mean square,leave one out,-11.68,-15.259,-7.9495
 samples,random,mean absolute error,"leave one out, divided",-2.8562,-5.2098,-0.44421
@@ -129,3 +153,78 @@ samples,half,mean absolute error,distance matching,-18.607,-23.702,-13.173
 samples,half,mean absolute error,target weighting,-33.565,-37.988,-28.827
 samples,oldest,mean absolute error,distance matching,-4.7161,-10.124,1.017
 samples,oldest,mean absolute error,target weighting,-5.6471,-10.432,-0.60679
+samples,random,mean absolute error,"target weighting, buffered",0.65514,-2.6753,4.0996
+samples,random,mean absolute error,error profile,-10.862,-15.278,-6.2162
+samples,random,mean absolute error,"target weighting, buffered, divided",-1.5956,-5.0967,2.0346
+samples,moderate,mean absolute error,"target weighting, buffered",0.93237,-1.5465,3.4737
+samples,moderate,mean absolute error,error profile,-9.2405,-13.044,-5.2709
+samples,moderate,mean absolute error,"target weighting, buffered, divided",-1.0832,-3.5589,1.456
+samples,strong,mean absolute error,"target weighting, buffered",-0.47251,-3.8769,3.0524
+samples,strong,mean absolute error,error profile,-7.6484,-10.275,-4.9446
+samples,strong,mean absolute error,"target weighting, buffered, divided",-0.4982,-3.7583,2.8723
+samples,half,mean absolute error,"target weighting, buffered",-15.869,-21,-10.404
+samples,half,mean absolute error,error profile,-2.0379,-8.5414,4.928
+samples,half,mean absolute error,"target weighting, buffered, divided",-0.32281,-7.177,7.0375
+samples,oldest,mean absolute error,"target weighting, buffered",0.010252,-5.2095,5.5174
+samples,oldest,mean absolute error,error profile,-9.3145,-16.089,-1.9932
+samples,oldest,mean absolute error,"target weighting, buffered, divided",-0.94818,-5.9225,4.2891
+warm,random,mean absolute error,leave one out,-4.7826,-7.7629,-1.7061
+warm,random,mean absolute error,distance matching,-0.81337,-2.9738,1.3952
+warm,random,mean absolute error,target weighting,-1.3814,-3.3503,0.62756
+warm,random,mean absolute error,"target weighting, buffered",2.4252,-1.5924,6.6067
+warm,random,mean absolute error,error profile,-11.222,-14.281,-8.0541
+warm,random,mean absolute error,"leave one out, divided",-1.1469,-2.6202,0.34875
+warm,random,mean absolute error,"target weighting, buffered, divided",-3.7467,-7.3258,-0.029302
+warm,random,mean absolute error,plain error of the model,-1.513,-5.9333,3.115
+warm,moderate,mean absolute error,leave one out,-7.6223,-10.661,-4.4802
+warm,moderate,mean absolute error,distance matching,-1.4865,-2.878,-0.075016
+warm,moderate,mean absolute error,target weighting,-0.17818,-2.7278,2.4382
+warm,moderate,mean absolute error,"target weighting, buffered",2.2448,-1.8264,6.4847
+warm,moderate,mean absolute error,error profile,-10.623,-14.205,-6.892
+warm,moderate,mean absolute error,"leave one out, divided",0.0079668,-1.2252,1.2565
+warm,moderate,mean absolute error,"target weighting, buffered, divided",-3.2657,-7.1302,0.75961
+warm,moderate,mean absolute error,plain error of the model,-0.10465,-4.0747,4.0297
+warm,strong,mean absolute error,leave one out,-24.758,-32.482,-16.151
+warm,strong,mean absolute error,distance matching,-1.0202,-2.4523,0.43299
+warm,strong,mean absolute error,target weighting,0.14427,-4.1929,4.6778
+warm,strong,mean absolute error,"target weighting, buffered",4.3175,-0.71624,9.6065
+warm,strong,mean absolute error,error profile,-6.4101,-9.5874,-3.1212
+warm,strong,mean absolute error,"leave one out, divided",2.4002,-0.45524,5.3376
+warm,strong,mean absolute error,"target weighting, buffered, divided",-1.4371,-5.5416,2.8458
+warm,strong,mean absolute error,plain error of the model,1.6927,-3.1045,6.7275
+warm,half,mean absolute error,leave one out,-55.886,-68.099,-38.998
+warm,half,mean absolute error,distance matching,-29.632,-42.448,-13.964
+warm,half,mean absolute error,target weighting,-50.732,-61.905,-36.283
+warm,half,mean absolute error,"target weighting, buffered",-27.855,-38.927,-14.777
+warm,half,mean absolute error,error profile,-11.63,-23.981,2.7271
+warm,half,mean absolute error,"leave one out, divided",-11.136,-26.849,7.9509
+warm,half,mean absolute error,"target weighting, buffered, divided",-7.7447,-22.823,10.28
+warm,half,mean absolute error,plain error of the model,-15.618,-30.803,2.9001
+warm,oldest,mean absolute error,leave one out,-20.503,-25.586,-15.072
+warm,oldest,mean absolute error,distance matching,-15.031,-20.355,-9.3522
+warm,oldest,mean absolute error,target weighting,-13.914,-19.254,-8.2213
+warm,oldest,mean absolute error,"target weighting, buffered",-8.1311,-12.989,-3.0018
+warm,oldest,mean absolute error,error profile,-19.626,-23.948,-15.06
+warm,oldest,mean absolute error,"leave one out, divided",-13.002,-18.788,-6.8028
+warm,oldest,mean absolute error,"target weighting, buffered, divided",-9.4054,-14.217,-4.3243
+warm,oldest,mean absolute error,plain error of the model,-12.486,-18.043,-6.5523
+warm,random,root mean square,leave one out,-5.5368,-8.6792,-2.2863
+warm,random,root mean square,"leave one out, divided",-2.2616,-4.2134,-0.27008
+warm,random,root mean square,plain error of the model,-9.0969,-12.972,-5.0495
+warm,moderate,root mean square,leave one out,-7.6999,-10.702,-4.5963
+warm,moderate,root mean square,"leave one out, divided",-0.56871,-2.3424,1.2372
+warm,moderate,root mean square,plain error of the model,-7.4346,-11.384,-3.3089
+warm,strong,root mean square,leave one out,-24.096,-32.25,-14.959
+warm,strong,root mean square,"leave one out, divided",2.6431,-1.3719,6.8217
+warm,strong,root mean square,plain error of the model,-5.119,-9.3099,-0.73444
+warm,half,root mean square,leave one out,-58.49,-70.299,-41.986
+warm,half,root mean square,"leave one out, divided",-5.9204,-22.218,13.792
+warm,half,root mean square,plain error of the model,-15.722,-31.012,2.9566
+warm,oldest,root mean square,leave one out,-23.254,-29.386,-16.589
+warm,oldest,root mean square,"leave one out, divided",-12.872,-18.802,-6.5093
+warm,oldest,root mean square,plain error of the model,-16.796,-22.424,-10.758
+warm,random,mean absolute error,"leave one out, divided, variogram of the map",-2.0554,-3.7504,-0.33057
+warm,moderate,mean absolute error,"leave one out, divided, variogram of the map",-1.9651,-3.4599,-0.44714
+warm,strong,mean absolute error,"leave one out, divided, variogram of the map",-4.8457,-8.9,-0.6109
+warm,half,mean absolute error,"leave one out, divided, variogram of the map",-31.504,-48.865,-8.2478
+warm,oldest,mean absolute error,"leave one out, divided, variogram of the map",-15.485,-20.841,-9.7674

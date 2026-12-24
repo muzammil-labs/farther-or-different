@@ -11,7 +11,7 @@ absolute error there. The score compares the promise with the error really found
 old       a table of the open stations: lat, lon, height, rain, with rain as ln(mm in the year + 10). old.attrs holds the wave
 new       a table of the places to judge: lat, lon, height. Their rain is not in it
 predict   the map: predict(old, new) gives the rain at the places. By default the kriging of the study. Give score() another map to judge that one
-A method returns one number, or one promise for each new place.
+A method returns one number, or one promise for each new place. If it cannot judge a map it returns nan, and that map is left out.
 With score(..., predictors=True) both tables also hold 25 columns that no rain gauge has touched: terrain, sea, climate, greenness and the weather of
 the year (see environment/predictors.py), for the 143 waves since 1956. forest() is a map made from them.
 
@@ -77,7 +77,10 @@ def score(method, predict=kriging, places="all", countries=None, predictors=Fals
     for old, new, truth in waves(countries, predictors):
         A, B = xyz(old.lat, old.lon), xyz(new.lat, new.lon); tree = cKDTree(A); keep = np.ones(len(B), bool) if places == "all" else tree.query(B)[0] > np.quantile(tree.query(A, k=2)[0][:, 1], 0.9)
         if keep.any():
-            to = new[keep].reset_index(drop=True); to.attrs = new.attrs; p = np.asarray(method(old, to, predict), float); real = np.abs(np.asarray(predict(old, to)) - truth[keep]); n = len(real); cell = np.array([f"{int(a // 3)}_{int(b // 3)}" for a, b in zip(to.lat, to.lon)]); even = np.full(n, 1 / n)
+            to = new[keep].reset_index(drop=True); to.attrs = new.attrs; p = np.asarray(method(old, to, predict), float)
+            if not np.isfinite(p).all():
+                continue
+            real = np.abs(np.asarray(predict(old, to)) - truth[keep]); n = len(real); cell = np.array([f"{int(a // 3)}_{int(b // 3)}" for a, b in zip(to.lat, to.lon)]); even = np.full(n, 1 / n)
             items.append((old.attrs["country"], three_uses.parts(p, even, cell, n) if p.ndim else (np.full(1, n * float(p)), np.array(["all"]), np.ones(1)), three_uses.parts(real, even, cell, n), n, cell))
     R = three_uses.by_country(items); a = three_uses.average(R, v="var2"); word = {"same": "right within 10%", "different by less than 10%": "right within 10%", "different": "too hopeful" if a["direction"] < 0 else "too gloomy"}.get(a["verdict"], a["verdict"])
     return pd.Series(dict(gap=round(a["gap"], 1), low=round(a["low"], 1), high=round(a["high"], 1), low90=round(a["low90"], 1), high90=round(a["high90"], 1), verdict=word, countries=a["countries"], stations=a["stations"]))

@@ -32,11 +32,11 @@ def idea():
 
 
 def three_uses():
-    U = pd.read_csv(f"{ROOT}/results/exploratory_uses.csv").set_index(["use", "setting"]); fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.75), sharey=True, gridspec_kw=dict(wspace=0.07)); order = ["leave one out", "leave three out", "200 km blocks", "distance matching", "target weighting"][::-1]
+    M = pd.read_csv(f"{ROOT}/results/main.csv").set_index("name"); U = pd.read_csv(f"{ROOT}/results/exploratory_uses.csv").set_index(["use", "setting"]); fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.75), sharey=True, gridspec_kw=dict(wspace=0.07)); order = ["leave one out", "leave three out", "200 km blocks", "distance matching", "target weighting"][::-1]
     for ax, (u, (_, _, title)), kind, letter in zip(axes, USES.items(), ("registered", "exploratory", "exploratory"), "abc"):
         percent_axis(ax, (-40, -20, 0, 50), -48, 66); ground(ax)
         for y, t in enumerate(order):
-            q = U.loc[(u, NAMES.get(t, t))]; c, m = look(q); interval(ax, *ln([q.gap, q.low, q.high]), y, c, m, size=42)
+            q = M.loc[t] if kind == "registered" else U.loc[(u, NAMES.get(t, t))]; c, m = look(q) if kind != "registered" else {"right within 10%": (BLUE, "o"), "unclear": (GREY, "D")}.get(q.verdict, (ORANGE, "s")); interval(ax, *ln([q.gap, q.low, q.high]), y, c, m, size=42)
         ax.set_yticks(range(5), [LABEL[t] for t in order]); ax.set_ylim(-0.6, 4.6); ax.set_title(f"{title}\n({kind})", fontsize=9); ax.tick_params(axis="x", labelsize=8); ax.text(-0.02, 1.20, letter, transform=ax.transAxes, fontsize=11, fontweight="bold", ha="right")
     axes[1].set_xlabel("Promised error against the real error"); return fig
 

@@ -1,0 +1,13 @@
+use,way,countries,stations,gap,low,high,low90,high90,spread,verdict,direction
+all,"target weighting, buffered",13,35444,4.6197,-2.4148,12.161,0.45579,8.9562,5.7498,same,1
+all,"target weighting, buffered, divided",13,35444,3.6459,-3.8626,11.741,-0.80372,8.295,6.6144,same,1
+all,error profile,13,35444,-3.711,-12.245,5.6532,-8.7866,1.647,8.6961,same,-1
+all,"error profile, divided",13,35444,-0.71131,-9.1608,8.5241,-5.7326,4.5774,8.1973,same,-1
+remote,"target weighting, buffered",11,5019,-1.6768,-16.856,16.273,-10.668,8.2189,13.057,unclear,-1
+remote,"target weighting, buffered, divided",11,5019,2.6786,-11.472,19.091,-5.6699,11.766,10.83,unclear,1
+remote,error profile,11,5019,-8.8822,-24.414,9.8413,-18.118,1.3955,15.136,unclear,-1
+remote,"error profile, divided",11,5019,-1.1893,-17.021,17.664,-10.58,9.1879,13.563,unclear,-1
+area,"target weighting, buffered",13,35444,-2.5501,-11.637,7.4708,-7.9597,3.1775,7.8128,same,-1
+area,"target weighting, buffered, divided",13,35444,0.93761,-7.8054,10.51,-4.2598,6.4172,6.8028,same,1
+area,error profile,13,35444,-7.0239,-16.757,3.8474,-12.834,-0.82711,9.5173,unclear,-1
+area,"error profile, divided",13,35444,-0.65296,-10.323,10.06,-6.4152,5.4641,8.3818,same,-1

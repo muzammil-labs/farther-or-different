@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Farther away, or different? Five map-validation methods checked at 35,478 rain stations that opened later: rules, code and results"
+title: "Which cross-validation gets a map's error right? Five methods checked where 35,478 rain gauges opened later"
 type: software
 authors:
   - family-names: Muzammil
@@ -14,10 +14,11 @@ license:
   - CC-BY-4.0
 keywords:
   - cross-validation
-  - map validation
+  - map accuracy
   - spatial prediction
+  - covariate shift
   - kriging
   - rain gauges
   - GHCN-Daily
   - pre-registration
-abstract: "A pre-registered study of yearly rain, 1900 to 2023. Five methods that say how wrong a map is each promised an error for places where stations opened later. The rules, the code and the promises were public before the real errors there were opened. Leave one out, distance matching and target weighting were right within 10%. Leaving out groups of three promised 10% too much, and blocks of 200 km 30% too much. The repository also holds later, exploratory analyses and a small tool."
+abstract: "Maps made from stations are used at places without stations. Their error there is usually estimated by cross-validation, but the ways of hiding stations disagree. This study lets history decide: a map made from the rain gauges of a past year is checked wherever a gauge opened soon after, at 35,478 places in 15 countries, from 1900 to 2023. Rules, methods and estimates were public before the rain of the new gauges was opened. Averaged over countries, leave-one-out, distance matching and target weighting estimated the error within 10%, and blocks of 200 km were 30% too high. At the most remote new places leave-one-out was 28% too low. One ratio of kriging standard errors, found after the opening, foretells such gaps. In four trials with public rules it held on rain and stayed partly open on temperature."

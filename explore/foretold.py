@@ -35,7 +35,7 @@ def draw(R):
     fig, axes = plt.subplots(2, 2, figsize=(6.4, 6.2), sharex=True, sharey=True, gridspec_kw=dict(wspace=0.07, hspace=0.17)); fig.subplots_adjust(left=0.125, right=0.985, top=0.955, bottom=0.09); ticks = (-50, -25, 0, 25, 60); lo, hi = ln(-52), ln(92)
     def points(ax, q, c, k, hollow=False, label=None):
         ax.errorbar(ln(q.foretold), ln(q.found), yerr=[ln(q.found) - ln(q.low90), ln(q.high90) - ln(q.found)], fmt="none", ecolor=c, elinewidth=0.8, alpha=0.4, zorder=2); ax.scatter(ln(q.foretold), ln(q.found), s=24, marker=k, facecolor="white" if hollow else c, edgecolor=c if hollow else "white", lw=1.1 if hollow else 0.5, zorder=3, label=label)
-    for ax, title in zip(axes.flat, ("Rain, 16 tests and three uses", "Two trials with public rules", "Maps from 100 stations, nine tests", "Maps from environmental data")):
+    for ax, title in zip(axes.flat, ("Rain, 16 ways of hiding, three uses", "Two trials with public rules", "Maps from 100 stations, nine methods", "Maps from environmental data")):
         ax.fill_between([lo, hi], [lo - np.log(1.1), hi - np.log(1.1)], [lo + np.log(1.1), hi + np.log(1.1)], color=m.BAND, lw=0, zorder=0); ax.plot([lo, hi], [lo, hi], color="#6B6B6B", lw=0.9, zorder=1); ax.set_xlim(lo, hi); ax.set_ylim(lo, hi); ax.set_aspect("equal"); ax.set_title(title, fontsize=9, loc="left")
         for f in (ax.set_xticks, ax.set_yticks):
             f([float(ln(t)) for t in ticks], ["0" if t == 0 else f"{t:+d}%".replace("-", "\u2212") for t in ticks])
