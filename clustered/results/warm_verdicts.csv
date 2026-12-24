@@ -1,0 +1,14 @@
+prediction,says,outcome,found
+G1,"leave one out, corrected: right within 10%, random samples",holds,-1% (90% interval -3 to +0%)
+G1,"leave one out, corrected: right within 10%, moderate samples",holds,+0% (90% interval -1 to +1%)
+G1,"leave one out, corrected: right within 10%, strong samples",holds,+2% (90% interval -0 to +5%)
+G1,"leave one out, corrected: within a factor of 1.2, half of the network empty",unclear,-11% (90% interval -27 to +8%)
+G1,"leave one out, corrected: within a factor of 1.2, the 100 oldest stations",unclear,-13% (90% interval -19 to -7%)
+G2,"target weighting from nine ways of hiding, corrected: right within 10%, random samples",holds,-4% (90% interval -7 to -0%)
+G2,"target weighting from nine ways of hiding, corrected: right within 10%, moderate samples",holds,-3% (90% interval -7 to +1%)
+G2,"target weighting from nine ways of hiding, corrected: right within 10%, strong samples",holds,-1% (90% interval -6 to +3%)
+G2,"target weighting from nine ways of hiding, corrected: within a factor of 1.2, half of the network empty",unclear,-8% (90% interval -23 to +10%)
+G2,"target weighting from nine ways of hiding, corrected: within a factor of 1.2, the 100 oldest stations",holds,-9% (90% interval -14 to -4%)
+G3,"corrected by its ratio, each of eight tests is nearer to the truth for one map",holds,8 of 8; the error profile too
+setting,"leave one out is too hopeful, strong samples",as expected,-25% (90% interval -32 to -16%)
+setting,"leave one out is too hopeful, half of the network empty",as expected,-56% (90% interval -68 to -39%)

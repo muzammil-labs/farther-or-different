@@ -175,7 +175,7 @@ The ratio of sections 3 to 6 was made for leave one out. It works for any test t
 | Maps from environmental data with kriged residuals | 17 | 7 | 15 |
 
 - On the maps from 100 stations every one of the nine tests came nearer to the truth once corrected: within 8% on average, against up to 44% as they are, and closer for one map. That the corrected tests agree with each other is no proof of anything. The variogram behind the ratio is chosen so that errors are proportional to it.
-- It helps to aim a test at the places of use first. Target weighting from nine ways of hiding, corrected, was within 2% for all five samples ([RESULTS-F.md](clustered/RESULTS-F.md)). That was seen in the results, so it needs a trial of its own ([rules](clustered/PREREGISTRATION-G.md)).
+- It helps to aim a test at the places of use first. Target weighting from nine ways of hiding, corrected, was within 2% for all five samples ([RESULTS-F.md](clustered/RESULTS-F.md)). That was seen in the results, so it needed a trial of its own ([rules](clustered/PREREGISTRATION-G.md)). On temperature it was off by −4, −3, −1, −8 and −9%, and corrected leave one out by −1, 0, 2, −11 and −13% ([results](clustered/RESULTS-G.md)).
 - In single countries the correction is less sure (`results/exploratory_uses_by_country.csv`). For the three uses of section 3 it brought leave one out nearer to the truth in 8 of 13, 9 of 11 and 6 of 13 countries. The mean absolute gap of the countries went from 10 to 8%, from 39 to 16% and from 14 to 9%. In Brazil it made things worse in all three.
 - All of this was thought of after the outcomes were known. The rules had named leave one out only.
 
