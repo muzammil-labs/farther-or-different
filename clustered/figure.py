@@ -25,7 +25,7 @@ def draw(*paths):
         for w, _ in rows:
             r = q.loc[(w, d)]; c, k = LOOK[r.verdict]; m.interval(ax, *m.ln([r.gap, r.low90, r.high90]), y[w], c, k, size=32)
             if (w, d) in getattr(F, "index", ()):
-                ax.plot([m.ln(F[w, d])] * 2, [y[w] - 0.36, y[w] + 0.36], color="#111111", lw=1.5, zorder=6, solid_capstyle="butt")
+                ax.plot([m.ln(F[w, d])] * 2, [y[w] - 0.43, y[w] + 0.43], color="#111111", lw=1.5, zorder=1.5, solid_capstyle="butt")  # behind the mark and its interval, so that it hides neither
         ax.set_yticks([y[w] for w, _ in rows], [n for _, n in rows]); ax.set_ylim(-0.6, len(rows) + 0.15); ax.axhline(line, color="#BDBDBD", lw=0.8); ax.set_title(DESIGNS[d], fontsize=9, loc="center"); ax.tick_params(axis="x", labelsize=8)
     [t.set_fontweight("bold") for t, (w, _) in zip(axes[0].get_yticklabels(), rows) if w in last]; fig.text(0.63, 0.015, "Promised error against the real error over the gauged area", ha="center", fontsize=9); return fig
 

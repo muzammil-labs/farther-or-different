@@ -119,7 +119,7 @@ The rain of new stations went straight into sealed files as the archive was read
 
 ![Promised error against real error for three uses of the map](../figures/paper_1_three_uses.png)
 
-**Figure 2.** Promised error against real error for three uses of the map, averaged over countries, with 99% intervals. (a) The registered analysis. (b) Exploratory: new stations farther from the nearest gauge than 90% of the old ones are from theirs. The planned version of this panel is in Table 6. (c) Exploratory: new stations weighted to stand for the whole gauged area (Section 4.1). The intervals in (b) and (c) count differences between years. Blue circles are right within 10%, orange squares are too low or too high, and grey diamonds are unclear. The grey band is ±10%.
+**Figure 2.** Promised error against real error for three uses of the map, averaged over countries, with 99% intervals. (a) The registered analysis. (b) Exploratory: new stations farther from the nearest gauge than 90% of the old ones are from theirs. The planned version of this panel is in Table 6. (c) Exploratory: new stations weighted to stand for the whole gauged area (Section 4.1). The intervals in (b) and (c) count differences between years. Blue circles are right within 10%, orange squares are too low or too high, and grey diamonds are unclear. The grey band is ±10%. The horizontal scale is logarithmic.
 
 In plain numbers, and with all countries taken together, the map was off by about 14% of the yearly rain at the new stations. Leave-one-out had promised 13%, and 200 km blocks 19%. Averaged over countries, leave-one-out, distance matching and target weighting were right within 10% (Table 3, Figure 2a). Leaving out three was 9.5% too high, and 200 km blocks were 29.6% too high, more than the 12% that made-up rain had led us to expect. Counting differences between years changed no verdict.
 
@@ -213,7 +213,7 @@ None of the four is an independent test on fresh ground. The volunteer network o
 
 ![Small and clustered samples](../figures/paper_8_clustered.png)
 
-**Figure 5.** Maps made from 100 rain stations: promised error against real error. Black ticks show what the ratio of each method foretells. Below the line are leave-one-out corrected by its ratio, which the rules named in a slightly different form (Appendix F), and two rivals that they did not name (Section 6): target weighting with buffers, corrected, and the model's own error. The first four samples are averaged over 12 countries and 14 years not read before, the oldest stations over 18 countries and 56 years. Bars are 90% intervals over countries. Blue circles are right within 10%, orange squares are too low or too high (99% interval), and grey diamonds are unclear. The grey band is ±10%.
+**Figure 5.** Maps made from 100 rain stations: promised error against real error. Black ticks show what the ratio of each method foretells. Below the line are leave-one-out corrected by its ratio, which the rules named in a slightly different form (Appendix F), and two rivals that they did not name (Section 6): target weighting with buffers, corrected, and the model's own error. The first four samples are averaged over 12 countries and 14 years not read before, the oldest stations over 18 countries and 56 years. Bars are 90% intervals over countries. Blue circles are right within 10%, orange squares are too low or too high (99% interval), and grey diamonds are unclear. The grey band is ±10%. The horizontal scale is logarithmic.
 
 Leave-one-out was too low even for random samples, because stations crowd in some parts of the area: the median place of use lay 1.3 times as far from the nearest of the 100 as the median hidden station. For clustered samples it was 13 and 34% too low, and with half of the network empty 44%. Corrected by its ratio it was 2 to 5% too low (Figure 5). For one map the scatter is wide: leave-one-out was typically off by a factor of 1.2 to 2.1, and after the correction by 1.2 to 1.5.
 
@@ -455,7 +455,7 @@ None of the 26 changes that touch the five methods altered one of their verdicts
 
 ![Promised error against real error by country](../figures/paper_2_by_country.png)
 
-**Figure 8.** Promised error against real error by country, with 95% intervals that count differences between years. Blue circles are within 10% in that country, orange squares are not. Numbers in brackets are new stations. The diamond is the average with its 99% interval, and arrows mark intervals that leave the panel.
+**Figure 8.** Promised error against real error by country, with 95% intervals that count differences between years. Blue circles are within 10% in that country, orange squares are not. Numbers in brackets are new stations. The diamond is the average with its 99% interval, and arrows mark intervals that leave the panel. The horizontal scale is logarithmic.
 
 ## Appendix D. More on Section 4
 
@@ -854,7 +854,7 @@ At new stations the forest was as good as plain kriging (0%, 99% interval −5 t
 
 ![What five methods promise for maps made from environmental data](../figures/paper_7_environment.png)
 
-**Figure 12.** Exploratory, with rules written down before the first look. Promised error against real error for two maps made from environmental data, averaged over ten countries, or eight at the most remote places. Colours, intervals and grey band as in Figure 2. The black ticks need a stated uncertainty, which the forest alone does not have.
+**Figure 12.** Exploratory, with rules written down before the first look. Promised error against real error for two maps made from environmental data, averaged over ten countries, or eight at the most remote places. Colours, intervals, grey band and logarithmic scale as in Figure 2. The black ticks need a stated uncertainty, which the forest alone does not have.
 
 **Where stations opened later, random folds were right** (Table 25). They were 3% too low for both maps, and within 10% in each of the ten countries. Folds of 200 km squares were 22% and 24% too high. Folds of similar predictors, which make a map predict into unknown conditions, were 45% and 48% too high. The reason is again the surroundings: a station hidden at random is about as unlike the remaining ones in its predictors as a new station is, and hidden with all similar stations it is twice as unlike.
 

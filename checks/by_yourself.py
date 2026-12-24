@@ -43,6 +43,7 @@ def corrected(old, new, predict):
 
 
 if __name__ == "__main__":
+    np.seterr(invalid="ignore")                                                            # a map where no old station is like the new ones gives no number and is left out
     t = time.time(); good = True; print("278 maps, 35,478 places where a rain station opened later. Gap between promised and real error, in percent.\nBelow zero: the test promised too little error.\n"); print(f"{'':38s}{'all new places':>22s}{'the most remote ones':>26s}\n{'':38s}{'here':>11s}{'paper':>11s}{'here':>15s}{'paper':>11s}")
     for way, paper in PAPER.items():
         here = [score(corrected if way.endswith("ratio") else five(way), places=p).gap for p in ("all", "remote")]; good &= all(abs(a - b) <= CLOSE for a, b in zip(here, paper)); print(f"{way:38s}{here[0]:11.1f}{paper[0]:11d}{here[1]:15.1f}{paper[1]:11d}", flush=True)
