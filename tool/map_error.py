@@ -9,9 +9,11 @@ It makes a map by kriging, hides 1 to 20 stations at a time and looks at two thi
 says it is at the hidden stations and at the targets. If the map is as uncertain at the targets as at the hidden stations, a test's
 promise can be used as it is. If not, the promise is off by that factor, and it is corrected. The variogram behind the stated uncertainty
 is the one that foretells the errors of the hidden stations best. No value from the targets is needed.
+As a second opinion it prints the error that the model states by itself, from a variogram fitted to the values by restricted maximum likelihood
+(REML), without hiding any station. It takes errors to be normal, so for mean absolute errors it can be too high: 11 to 13% in the study of rain.
 The method was found on yearly rain at 35,478 stations. In 2024 and 2025, two years read later, the same method in the code of the study promised
-3% too little at the most remote new stations, where leave one out promised 42% too little (design/run_d/RESULTS-D.md). It has not been tested on
-other quantities.
+3% too little at the most remote new stations, where leave one out promised 42% too little (design/run_d/RESULTS-D.md). On yearly temperature the
+evidence is weaker (temperature/, design/run_c/RESULTS-C.md). It has not been tested on other quantities.
 On made-up maps the expected error is right on average with 200 stations or more. With 40 it is about 5% too low, where leave one out is
 19% too low. The check that it prints is rough with fewer than about 200 stations."""
 import argparse
@@ -69,10 +71,23 @@ def expected_error(lon, lat, value, lon_to, lat_to, near=30, seed=0, most=3000):
     power = np.polyfit(np.log(foretold.mean(1)), np.log(E.mean(1)), 1)[0]; z = e[1] / u[1]; return T, power, z[cKDTree(X[S]).query(Z, k=min(near, len(S)))[1]].mean(1) * at
 
 
+def own_error(lon, lat, value, lon_to, lat_to, seed=0, most=1000):
+    """What the model states by itself, with no station hidden: the mean absolute and the root mean square error at the targets, from the exponential
+    variogram that REML fits to the values of at most `most` stations. The map is the same as above."""
+    X, Z, y = places(lon, lat), places(lon_to, lat_to), np.asarray(value, float); tree = cKDTree(X); gap = tree.query(X, k=2)[0][:, 1]; unit = np.median(gap); S = np.random.default_rng(seed).permutation(len(y)); near = tree.query(X[S[:200]], k=NEAR + 1)[1]; near = np.array([a[a != s][:NEAR] for a, s in zip(near, S)])
+    best = min(MAPS, key=lambda v: np.mean((krige(X, y, X[S[:200]], near, v, unit, False)[0] - y[S[:200]]) ** 2)); s = S[:most]; D = np.linalg.norm(X[s][:, None] - X[s][None], axis=2) / unit; n = len(s); fits = []
+    for j, r in enumerate(RANGES):
+        E = np.exp(-D / r)
+        for g in NUGGETS:
+            L = np.linalg.cholesky((1 - g) * E + g * np.eye(n)); a, b = np.linalg.solve(L, np.c_[np.ones(n), y[s]]).T; v = (b @ b - (a @ b) ** 2 / (a @ a)) / (n - 1); fits.append(((n - 1) * np.log(v) + 2 * np.log(np.diag(L)).sum() + np.log(a @ a), j, g, v))
+    _, j, g, v = min(fits); u = np.sqrt(v) * stated(*krige(X, y, Z, tree.query(Z, k=NEAR)[1], best, unit)[1:], j, g); return np.sqrt(2 / np.pi) * u.mean(), np.sqrt((u ** 2).mean())
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); p.add_argument("stations"); p.add_argument("targets"); p.add_argument("--log", type=float); p.add_argument("--out", default="expected_error.csv"); o = p.parse_args()
     A, B = pd.read_csv(o.stations).dropna(subset=["lon", "lat", "value"]), pd.read_csv(o.targets); y = A.value if o.log is None else np.log(A.value + o.log); T, power, local = expected_error(A.lon, A.lat, y, B.lon, B.lat); unit = "" if o.log is None else ", in log units (0.1 is about 10%)"
-    print(T.round(3).to_string(index=False)); print(f"\nMean absolute error to expect at the targets: {local.mean():.3g} on average, {np.quantile(local, 0.1):.3g} at the easiest tenth and {np.quantile(local, 0.9):.3g} at the hardest{unit}")
+    model = own_error(A.lon, A.lat, y, B.lon, B.lat); print(T.round(3).to_string(index=False)); print(f"\nMean absolute error to expect at the targets: {local.mean():.3g} on average, {np.quantile(local, 0.1):.3g} at the easiest tenth and {np.quantile(local, 0.9):.3g} at the hardest{unit}")
+    print(f"Second opinion, the error that the model states by itself: {model[0]:.3g} on average (root mean square {model[1]:.3g})")
     far = ". This is far from 1: do not trust the correction" if len(A) >= 200 else ". This is far from 1, but with fewer than 200 stations that is often chance"
     print(f"Check on stations that did not choose the variogram: hiding more of them raises the error with the power {power:.2f} of the stated uncertainty" + (" (1 is ideal)" if 0.7 <= power <= 1.4 else far)); B.assign(expected_error=local).to_csv(o.out, index=False); print(f"One value for each target is in {o.out}")
 

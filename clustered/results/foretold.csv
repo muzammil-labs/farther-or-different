@@ -1,0 +1,46 @@
+design,way,countries,found,low90,high90,verdict,foretold,left,left_low90,left_high90,left_verdict,correlation_over_countries
+random,leave one out,12,-10.575,-14.288,-6.7014,too hopeful,-7.4696,-2.8562,-5.2098,-0.44421,right within 10%,0.76525
+random,ten random folds,12,-9.1952,-12.963,-5.2648,too hopeful,-6.0388,-2.9682,-5.4707,-0.39948,right within 10%,0.74398
+random,200 km blocks,12,2.0491,-2.0041,6.27,right within 10%,6.1426,-3.3574,-7.5972,1.0769,right within 10%,0.49754
+random,distance matching,12,-3.7099,-6.8452,-0.46905,right within 10%,-1.327,-2.4927,-5.559,0.67313,right within 10%,0.21863
+random,matched folds,12,-5.3884,-8.7507,-1.9022,right within 10%,-2.4532,-2.9766,-5.729,-0.14388,right within 10%,0.58467
+random,target weighting,12,-3.0228,-5.2942,-0.69682,right within 10%,-1.2283,-1.8712,-4.101,0.41042,right within 10%,0.22289
+random,"target weighting, nine ways of hiding",12,0.65515,-2.6753,4.0996,right within 10%,2.3356,-1.5956,-5.0967,2.0346,right within 10%,-0.07976
+random,weighting by sampling intensity,12,2.2648,-0.4069,5.0082,right within 10%,3.8443,-1.7192,-4.0428,0.66058,right within 10%,0.47569
+random,profile over distance,12,-10.862,-15.278,-6.2163,too hopeful,-3.817,-7.3119,-11.746,-2.6551,unclear,0.25237
+moderate,leave one out,12,-13.409,-17.182,-9.4629,too hopeful,-10.463,-2.8475,-4.3966,-1.2733,right within 10%,0.91266
+moderate,ten random folds,12,-11.905,-15.639,-8.0045,too hopeful,-9.1184,-2.6493,-4.3865,-0.88048,right within 10%,0.89514
+moderate,200 km blocks,12,0.56264,-4.4299,5.8159,right within 10%,3.3981,-2.3318,-5.2698,0.69734,right within 10%,0.80236
+moderate,distance matching,12,-3.9591,-6.3991,-1.4554,right within 10%,-1.9518,-2.1665,-4.413,0.13281,right within 10%,0.47851
+moderate,matched folds,12,-5.5352,-8.8718,-2.0765,right within 10%,-3.0813,-2.3329,-4.8365,0.23651,right within 10%,0.72921
+moderate,target weighting,12,-3.9115,-5.9447,-1.8343,right within 10%,-1.3007,-2.6263,-4.2963,-0.92708,right within 10%,0.64474
+moderate,"target weighting, nine ways of hiding",12,0.93237,-1.5465,3.4737,right within 10%,1.7071,-1.0832,-3.5589,1.456,right within 10%,0.064303
+moderate,weighting by sampling intensity,12,0.65801,-1.9642,3.3503,right within 10%,1.111,-0.63626,-2.3068,1.0628,right within 10%,0.76058
+moderate,profile over distance,12,-9.2405,-13.044,-5.2709,too hopeful,-3.9824,-5.3857,-8.9601,-1.671,right within 10%,0.69675
+strong,leave one out,12,-34.456,-40.364,-27.962,too hopeful,-32.759,-2.039,-4.8419,0.84649,right within 10%,0.94999
+strong,ten random folds,12,-33.346,-39.235,-26.886,too hopeful,-31.749,-1.8376,-4.5769,0.98029,right within 10%,0.94997
+strong,200 km blocks,12,-14.653,-21.295,-7.4503,too hopeful,-12.361,-2.8677,-6.0017,0.37075,right within 10%,0.94285
+strong,distance matching,12,-4.8828,-7.274,-2.4299,right within 10%,-2.6159,-2.3809,-4.7154,0.010721,right within 10%,0.54209
+strong,matched folds,12,-5.8915,-8.0936,-3.6365,right within 10%,-2.5967,-3.104,-5.4144,-0.73707,right within 10%,0.19217
+strong,target weighting,12,-8.2606,-12.632,-3.671,too hopeful,-5.4768,-2.7246,-6.77,1.4963,right within 10%,0.49332
+strong,"target weighting, nine ways of hiding",12,-0.47252,-3.8769,3.0524,right within 10%,-0.049323,-0.49821,-3.7583,2.8723,right within 10%,0.35193
+strong,weighting by sampling intensity,12,-19.695,-24.629,-14.438,too hopeful,-19.527,-0.20165,-4.0083,3.7559,right within 10%,0.79984
+strong,profile over distance,12,-7.6484,-10.275,-4.9446,too hopeful,-3.6866,-4.1809,-6.7292,-1.563,right within 10%,0.72815
+half,leave one out,12,-43.609,-49.148,-37.466,too hopeful,-39.363,-4.8639,-11.658,2.4521,unclear,0.73016
+half,ten random folds,12,-42.751,-48.329,-36.572,too hopeful,-38.541,-4.7961,-11.657,2.5975,unclear,0.7197
+half,200 km blocks,12,-32.36,-39.298,-24.63,too hopeful,-28.001,-4.8653,-11.547,2.3214,unclear,0.76405
+half,distance matching,12,-18.607,-23.702,-13.173,too hopeful,-13.473,-5.359,-12.176,1.9874,unclear,-0.02336
+half,matched folds,12,-22.512,-27.663,-16.994,too hopeful,-17.959,-4.6988,-11.533,2.6639,unclear,0.31313
+half,target weighting,12,-33.565,-37.988,-28.827,too hopeful,-32.523,-0.85712,-8.155,7.0207,right within 10%,0.24062
+half,"target weighting, nine ways of hiding",12,-15.869,-21,-10.404,too hopeful,-14.762,-0.32281,-7.177,7.0375,right within 10%,0.15454
+half,weighting by sampling intensity,12,-39.582,-44.033,-34.777,too hopeful,-36.007,-3.2906,-10.143,4.0843,unclear,0.54382
+half,profile over distance,12,-2.0379,-8.5414,4.928,right within 10%,-9.3755,8.3201,0.49756,16.751,unclear,-0.10615
+oldest,leave one out,18,-15.275,-22.516,-7.358,too hopeful,-11.659,-4.1811,-9.1643,1.0754,unclear,0.82044
+oldest,ten random folds,18,-13.967,-21.322,-5.9248,too hopeful,-10.374,-4.098,-9.1042,1.1839,unclear,0.81814
+oldest,200 km blocks,18,0.19141,-9.4016,10.8,unclear,1.9735,-1.732,-8.1619,5.1481,right within 10%,0.73989
+oldest,distance matching,18,-4.7161,-10.124,1.017,unclear,-2.6465,-2.1541,-7.3421,3.3243,right within 10%,0.37305
+oldest,matched folds,18,-7.4838,-13.167,-1.4286,unclear,-3.9325,-3.8146,-8.9037,1.5587,right within 10%,0.54915
+oldest,target weighting,18,-5.6471,-10.432,-0.60679,unclear,-4.0819,-1.809,-6.0864,2.6633,right within 10%,0.51061
+oldest,"target weighting, nine ways of hiding",18,0.010262,-5.2095,5.5175,right within 10%,0.95572,-0.94815,-5.9224,4.2891,right within 10%,0.28113
+oldest,weighting by sampling intensity,18,-2.4397,-7.7818,3.2119,right within 10%,-0.39393,-2.2522,-6.7482,2.4605,right within 10%,0.59484
+oldest,profile over distance,18,-9.3145,-16.089,-1.9932,unclear,-4.4696,-5.078,-11.771,2.1228,unclear,0.46683

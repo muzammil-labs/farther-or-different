@@ -1,0 +1,169 @@
+check,place,way,foretold,found,low90,high90
+"rain, three uses",all,leave 1 out,-2.6121,-3.8193,-7.2578,-0.25335
+"rain, three uses",all,leave 2 out,4.2807,4.1557,0.63986,7.7944
+"rain, three uses",all,leave 3 out,8.8716,9.4104,5.5247,13.439
+"rain, three uses",all,leave 4 out,12.611,13.747,9.5184,18.139
+"rain, three uses",all,leave 6 out,18.61,19.816,15.098,24.727
+"rain, three uses",all,leave 8 out,23.644,24.67,19.828,29.707
+"rain, three uses",all,leave 12 out,31.732,32.531,27.513,37.746
+"rain, three uses",all,leave 20 out,43.165,44.405,38.701,50.344
+"rain, three uses",all,leave 40 out,62.567,62.511,54.766,70.644
+"rain, three uses",all,25 km blocks,1.2802,1.6776,-1.9566,5.4466
+"rain, three uses",all,50 km blocks,5.7659,7.3749,2.6678,12.298
+"rain, three uses",all,100 km blocks,13.797,15.196,8.6914,22.089
+"rain, three uses",all,200 km blocks,27.517,29.728,19.989,40.257
+"rain, three uses",all,400 km blocks,49.836,47.4,31.697,64.975
+"rain, three uses",all,distance matching,0.22068,-0.58993,-4.4719,3.4498
+"rain, three uses",all,target weighting,-0.82108,-1.0699,-4.5858,2.5756
+"rain, three uses",remote,leave 1 out,-27.37,-29.168,-37.688,-19.482
+"rain, three uses",remote,leave 2 out,-22.625,-24.213,-32.877,-14.432
+"rain, three uses",remote,leave 3 out,-19.273,-20.951,-29.723,-11.085
+"rain, three uses",remote,leave 4 out,-16.574,-18.25,-27.245,-8.1438
+"rain, three uses",remote,leave 6 out,-12.195,-14.016,-23.226,-3.7019
+"rain, three uses",remote,leave 8 out,-8.5265,-10.67,-19.903,-0.37182
+"rain, three uses",remote,leave 12 out,-2.6408,-5.3498,-14.617,4.9234
+"rain, three uses",remote,leave 20 out,6.0918,2.2768,-7.0565,12.547
+"rain, three uses",remote,leave 40 out,21.294,14.881,4.8088,25.922
+"rain, three uses",remote,25 km blocks,-24.645,-25.904,-34.336,-16.388
+"rain, three uses",remote,50 km blocks,-21.019,-21.719,-30.454,-11.886
+"rain, three uses",remote,100 km blocks,-14.117,-15.67,-24.604,-5.6763
+"rain, three uses",remote,200 km blocks,-2.246,-3.9586,-13.8,7.0069
+"rain, three uses",remote,400 km blocks,17.805,10.698,-0.53064,23.193
+"rain, three uses",remote,distance matching,-6.5799,-6.8607,-16.486,3.8735
+"rain, three uses",remote,target weighting,-4.9355,-5.4903,-10.82,0.15779
+"rain, three uses",area,leave 1 out,-12.066,-12.515,-19.297,-5.1642
+"rain, three uses",area,leave 2 out,-6.0318,-5.6233,-12.493,1.7854
+"rain, three uses",area,leave 3 out,-1.8857,-1.014,-8.1425,6.6677
+"rain, three uses",area,leave 4 out,1.4826,2.6327,-4.6929,10.521
+"rain, three uses",area,leave 6 out,6.8309,8.1301,0.61321,16.209
+"rain, three uses",area,leave 8 out,11.023,12.274,4.6288,20.479
+"rain, three uses",area,leave 12 out,17.738,19.084,11.409,27.288
+"rain, three uses",area,leave 20 out,28.012,29.591,21.436,38.294
+"rain, three uses",area,leave 40 out,45.942,46.082,36.997,55.769
+"rain, three uses",area,25 km blocks,-8.855,-8.184,-14.781,-1.0761
+"rain, three uses",area,50 km blocks,-4.4134,-3.0979,-9.8321,4.1392
+"rain, three uses",area,100 km blocks,3.5422,4.5282,-1.9791,11.468
+"rain, three uses",area,200 km blocks,17.023,19.128,12.539,26.103
+"rain, three uses",area,400 km blocks,41.514,39.483,30.548,49.029
+"rain, three uses",area,distance matching,-4.5267,-4.6125,-10.502,1.6648
+"rain, three uses",area,target weighting,-3.7884,-5.0527,-8.7546,-1.2007
+temperature,all,leave 1 out,-0.15771,-4.2485,-8.2414,-0.081763
+temperature,all,leave 2 out,4.2165,0.23184,-4.0122,4.6635
+temperature,all,leave 3 out,7.2832,3.5065,-1.3499,8.6018
+temperature,all,leave 4 out,9.8647,5.6592,0.36704,11.23
+temperature,all,leave 6 out,14.524,9.1713,2.4191,16.369
+temperature,all,leave 8 out,18.573,12.231,3.8511,21.287
+temperature,all,leave 12 out,25.595,17.329,6.918,28.753
+temperature,all,leave 20 out,36.412,24.963,11.377,40.206
+temperature,all,leave 40 out,60.666,50.581,21.732,86.267
+temperature,all,25 km blocks,0.8948,-2.6565,-6.6617,1.5206
+temperature,all,50 km blocks,2.56,-1.2779,-5.3269,2.9442
+temperature,all,100 km blocks,6.1307,1.4856,-2.5455,5.6835
+temperature,all,200 km blocks,12.5,7.0646,2.7548,11.555
+temperature,all,400 km blocks,24.477,14.628,8.4183,21.193
+temperature,all,distance matching,1.2433,-2.457,-6.1955,1.4305
+temperature,all,target weighting,-0.31934,-1.7274,-5.6913,2.4031
+temperature,remote,leave 1 out,-19.408,-17.228,-34.99,5.3875
+temperature,remote,leave 2 out,-16.351,-13.798,-31.759,8.8916
+temperature,remote,leave 3 out,-14.069,-11.536,-29.375,10.81
+temperature,remote,leave 4 out,-12.23,-9.9509,-27.882,12.439
+temperature,remote,leave 6 out,-9.1812,-7.434,-25.186,14.53
+temperature,remote,leave 8 out,-6.6748,-5.4364,-23.322,16.622
+temperature,remote,leave 12 out,-2.4613,-1.9819,-20.364,20.644
+temperature,remote,leave 20 out,4.0698,4.2547,-15.308,28.335
+temperature,remote,leave 40 out,15.542,18.989,-5.8018,50.303
+temperature,remote,25 km blocks,-18.722,-15.618,-33.847,7.6341
+temperature,remote,50 km blocks,-17.483,-14.74,-33.06,8.5927
+temperature,remote,100 km blocks,-14.93,-12.415,-31.084,11.313
+temperature,remote,200 km blocks,-10.022,-7.3526,-27.598,18.554
+temperature,remote,400 km blocks,-1.2454,-0.11706,-23.318,30.104
+temperature,remote,distance matching,-4.4528,-5.207,-20.88,13.57
+temperature,remote,target weighting,-3.9567,0.3313,-12.613,15.193
+temperature,area,leave 1 out,-4.9247,-10.848,-16.417,-4.9085
+temperature,area,leave 2 out,-1.2542,-6.9764,-12.121,-1.5309
+temperature,area,leave 3 out,1.3989,-4.0345,-9.0791,1.29
+temperature,area,leave 4 out,3.2637,-2.1556,-7.0113,2.9537
+temperature,area,leave 6 out,6.3349,0.66786,-4.0325,5.5985
+temperature,area,leave 8 out,9.5026,2.9283,-2.2106,8.3373
+temperature,area,leave 12 out,15.986,7.6632,1.2281,14.507
+temperature,area,leave 20 out,27.85,15.675,6.2763,25.904
+temperature,area,leave 40 out,59.063,43.531,16.816,76.356
+temperature,area,25 km blocks,-3.8602,-9.3598,-14.96,-3.3908
+temperature,area,50 km blocks,-2.2479,-8.0789,-13.792,-1.9871
+temperature,area,100 km blocks,1.1609,-5.4555,-11.236,0.70177
+temperature,area,200 km blocks,7.0303,-0.46721,-6.5118,5.9682
+temperature,area,400 km blocks,19,7.0114,-0.54932,15.147
+temperature,area,distance matching,-1.9352,-7.8246,-12.725,-2.6492
+temperature,area,target weighting,-1.6716,-6.2984,-10.368,-2.0443
+rain of 2024 and 2025,remote,leave 1 out,-38.73,-41.51,-48.38,-33.73
+rain of 2024 and 2025,remote,leave 3 out,-27.72,-29.69,-38.39,-19.76
+rain of 2024 and 2025,remote,200 km blocks,9.447,2.046,-10.21,15.98
+rain of 2024 and 2025,remote,distance matching,-7.386,-8.97,-19.83,3.36
+rain of 2024 and 2025,remote,target weighting,-7.246,-5.092,-16.32,7.64
+rain of 2024 and 2025,all,leave 1 out,-8.751,-2.663,-7.001,1.878
+rain of 2024 and 2025,all,leave 3 out,7.589,16.86,10.86,23.18
+rain of 2024 and 2025,all,200 km blocks,62.43,68.33,56.98,80.5
+rain of 2024 and 2025,all,distance matching,-1.909,5.982,1.099,11.1
+rain of 2024 and 2025,all,target weighting,-2.206,2.038,-3.126,7.476
+100 stations,random,leave one out,-7.4696,-10.575,-14.288,-6.7014
+100 stations,random,ten random folds,-6.0388,-9.1952,-12.963,-5.2648
+100 stations,random,200 km blocks,6.1426,2.0491,-2.0041,6.27
+100 stations,random,distance matching,-1.327,-3.7099,-6.8452,-0.46905
+100 stations,random,matched folds,-2.4532,-5.3884,-8.7507,-1.9022
+100 stations,random,target weighting,-1.2283,-3.0228,-5.2942,-0.69682
+100 stations,random,"target weighting, nine ways of hiding",2.3356,0.65515,-2.6753,4.0996
+100 stations,random,weighting by sampling intensity,3.8443,2.2648,-0.4069,5.0082
+100 stations,random,profile over distance,-3.817,-10.862,-15.278,-6.2163
+100 stations,moderate,leave one out,-10.463,-13.409,-17.182,-9.4629
+100 stations,moderate,ten random folds,-9.1184,-11.905,-15.639,-8.0045
+100 stations,moderate,200 km blocks,3.3981,0.56264,-4.4299,5.8159
+100 stations,moderate,distance matching,-1.9518,-3.9591,-6.3991,-1.4554
+100 stations,moderate,matched folds,-3.0813,-5.5352,-8.8718,-2.0765
+100 stations,moderate,target weighting,-1.3007,-3.9115,-5.9447,-1.8343
+100 stations,moderate,"target weighting, nine ways of hiding",1.7071,0.93237,-1.5465,3.4737
+100 stations,moderate,weighting by sampling intensity,1.111,0.65801,-1.9642,3.3503
+100 stations,moderate,profile over distance,-3.9824,-9.2405,-13.044,-5.2709
+100 stations,strong,leave one out,-32.759,-34.456,-40.364,-27.962
+100 stations,strong,ten random folds,-31.749,-33.346,-39.235,-26.886
+100 stations,strong,200 km blocks,-12.361,-14.653,-21.295,-7.4503
+100 stations,strong,distance matching,-2.6159,-4.8828,-7.274,-2.4299
+100 stations,strong,matched folds,-2.5967,-5.8915,-8.0936,-3.6365
+100 stations,strong,target weighting,-5.4768,-8.2606,-12.632,-3.671
+100 stations,strong,"target weighting, nine ways of hiding",-0.049323,-0.47252,-3.8769,3.0524
+100 stations,strong,weighting by sampling intensity,-19.527,-19.695,-24.629,-14.438
+100 stations,strong,profile over distance,-3.6866,-7.6484,-10.275,-4.9446
+100 stations,half,leave one out,-39.363,-43.609,-49.148,-37.466
+100 stations,half,ten random folds,-38.541,-42.751,-48.329,-36.572
+100 stations,half,200 km blocks,-28.001,-32.36,-39.298,-24.63
+100 stations,half,distance matching,-13.473,-18.607,-23.702,-13.173
+100 stations,half,matched folds,-17.959,-22.512,-27.663,-16.994
+100 stations,half,target weighting,-32.523,-33.565,-37.988,-28.827
+100 stations,half,"target weighting, nine ways of hiding",-14.762,-15.869,-21,-10.404
+100 stations,half,weighting by sampling intensity,-36.007,-39.582,-44.033,-34.777
+100 stations,half,profile over distance,-9.3755,-2.0379,-8.5414,4.928
+100 stations,oldest,leave one out,-11.659,-15.275,-22.516,-7.358
+100 stations,oldest,ten random folds,-10.374,-13.967,-21.322,-5.9248
+100 stations,oldest,200 km blocks,1.9735,0.19141,-9.4016,10.8
+100 stations,oldest,distance matching,-2.6465,-4.7161,-10.124,1.017
+100 stations,oldest,matched folds,-3.9325,-7.4838,-13.167,-1.4286
+100 stations,oldest,target weighting,-4.0819,-5.6471,-10.432,-0.60679
+100 stations,oldest,"target weighting, nine ways of hiding",0.95572,0.010262,-5.2095,5.5175
+100 stations,oldest,weighting by sampling intensity,-0.39393,-2.4397,-7.7818,3.2119
+100 stations,oldest,profile over distance,-4.4696,-9.3145,-16.089,-1.9932
+environmental map,all,random,-0.11671,-3.3506,-5.7478,-0.89235
+environmental map,all,weighting,-0.18095,-2.3683,-4.9558,0.28966
+environmental map,all,matching,0.12657,-2.7323,-5.6856,0.31346
+environmental map,all,blocks,26.705,24.449,19.209,29.919
+environmental map,all,environment,37.637,47.77,35.474,61.181
+environmental map,all,free,-1.1023,0.76635,-1.6977,3.2921
+environmental map,remote,random,-21.209,-30.48,-38.456,-21.472
+environmental map,remote,weighting,-3.0758,-3.9038,-7.7905,0.1467
+environmental map,remote,matching,-2.8661,-16.326,-24.221,-7.6078
+environmental map,remote,blocks,3.0412,-12.302,-20.084,-3.7625
+environmental map,remote,environment,16.569,6.9173,-3.5175,18.48
+environmental map,remote,free,-22.021,-27.524,-35.764,-18.228
+environmental map,area,random,-10.267,-12.905,-20.439,-4.6572
+environmental map,area,weighting,-3.6762,-5.4653,-8.4072,-2.4289
+environmental map,area,blocks,12.581,8.5698,0.55708,17.221
+environmental map,area,environment,27.514,31.533,23.732,39.827
+environmental map,area,free,-11.078,-9.2558,-17.066,-0.70964

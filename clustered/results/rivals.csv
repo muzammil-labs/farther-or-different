@@ -1,0 +1,96 @@
+design,way,judged_on,failed,countries,gap,low90,high90,low99,high99,verdict,spread,off_in_a_country,off_for_one_map
+random,leave one out,mean absolute error,0,12,-10.575,-14.288,-6.7014,-16.898,-3.7705,too hopeful,7.6529,12.862,21.902
+random,leave one out,root mean square,0,12,-11.68,-15.259,-7.9495,-17.778,-5.1296,too hopeful,7.2367,14.268,25.003
+random,divided,mean absolute error,0,12,-2.8562,-5.2098,-0.44421,-6.8905,1.3528,right within 10%,4.0867,5.0663,15.027
+random,divided,root mean square,0,12,-3.8556,-7.1882,-0.40337,-9.5459,2.1926,right within 10%,6.0058,6.6196,19.572
+random,corrected,mean absolute error,0,12,-3.6582,-6.1344,-1.1168,-7.9002,0.77916,right within 10%,4.373,5.5234,15.523
+random,corrected,root mean square,0,12,-4.9291,-8.507,-1.2113,-11.032,1.5919,right within 10%,6.5687,7.5051,20.085
+random,Pronzato and Rendas,root mean square,0,12,-5.4459,-8.8569,-1.9072,-11.267,0.75714,right within 10%,6.2601,7.6116,19.956
+random,"divided, REML",mean absolute error,0,12,-3.179,-5.9761,-0.29872,-7.9652,1.8561,right within 10%,5.083,6.0989,15.368
+random,"divided, REML",root mean square,0,12,-4.2622,-7.8938,-0.4875,-10.455,2.3593,right within 10%,6.7486,7.5579,19.616
+random,"corrected, REML",mean absolute error,0,12,-3.8684,-6.9258,-0.71062,-9.0944,1.6579,right within 10%,5.6658,6.81,16.155
+random,"corrected, REML",root mean square,0,12,-5.4225,-9.535,-1.123,-12.421,2.1358,unclear,7.8968,9.0438,20.558
+random,"Pronzato and Rendas, REML",root mean square,0,12,-6.0007,-9.9637,-1.8633,-12.749,1.269,unclear,7.6205,9.3063,20.424
+random,"divided, variogram of the map",mean absolute error,0,12,-4.8164,-7.5005,-2.0545,-9.4105,0.010541,right within 10%,4.9002,7.0898,16.319
+random,"divided, variogram of the map",root mean square,0,12,-5.9715,-9.2022,-2.6259,-11.488,-0.11071,too hopeful,5.9664,8.2202,20.054
+random,"corrected, variogram of the map",mean absolute error,0,12,-5.6481,-8.548,-2.6563,-10.607,-0.41436,right within 10%,5.3679,7.8858,17.323
+random,"corrected, variogram of the map",root mean square,0,12,-7.613,-11.158,-3.9265,-13.658,-1.1451,too hopeful,6.694,10.133,21.715
+random,"Pronzato and Rendas, variogram of the map",root mean square,0,12,-8.5115,-12.033,-4.8485,-14.517,-2.0845,too hopeful,6.7398,11.009,22.217
+random,"plain error of the model, REML",mean absolute error,0,12,4.6087,0.60655,8.77,-2.2157,11.909,right within 10%,6.8034,6.6968,18.006
+random,"plain error of the model, REML",root mean square,0,12,-5.2326,-9.5382,-0.72219,-12.555,2.7026,unclear,8.2836,9.2622,20.837
+moderate,leave one out,mean absolute error,0,12,-13.409,-17.182,-9.4629,-19.831,-6.472,too hopeful,7.7336,14.668,26.184
+moderate,leave one out,root mean square,0,12,-13.754,-17.617,-9.7094,-20.325,-6.6404,too hopeful,7.5913,17.595,30.627
+moderate,divided,mean absolute error,0,12,-2.8475,-4.3966,-1.2733,-5.5109,-0.10903,right within 10%,1.9157,3.5514,15.892
+moderate,divided,root mean square,0,12,-2.9151,-4.9302,-0.85727,-6.3736,0.67116,right within 10%,2.5157,6.617,22.338
+moderate,corrected,mean absolute error,0,12,-3.5204,-5.2106,-1.8,-6.4248,-0.52587,right within 10%,2.251,3.9662,16.099
+moderate,corrected,root mean square,0,12,-3.7352,-6.1322,-1.2771,-7.8428,0.55536,right within 10%,3.3737,7.3199,22.322
+moderate,Pronzato and Rendas,root mean square,0,12,-4.0878,-6.2754,-1.8492,-7.8394,-0.18351,right within 10%,2.9321,7.4563,22.121
+moderate,"divided, REML",mean absolute error,0,12,-3.0686,-5.3651,-0.71626,-7.0058,1.0354,right within 10%,3.7651,4.4986,16.331
+moderate,"divided, REML",root mean square,0,12,-3.1853,-5.8121,-0.48519,-7.683,1.5316,right within 10%,4.0615,7.2708,22.346
+moderate,"corrected, REML",mean absolute error,0,12,-3.6249,-6.2126,-0.96578,-8.0561,1.0199,right within 10%,4.4125,5.2241,16.775
+moderate,"corrected, REML",root mean square,0,12,-4.1817,-7.5472,-0.69373,-9.9272,1.9303,right within 10%,5.7089,8.5717,22.561
+moderate,"Pronzato and Rendas, REML",root mean square,0,12,-4.6867,-7.7758,-1.4941,-9.9657,0.90185,right within 10%,5.1499,8.6915,22.397
+moderate,"divided, variogram of the map",mean absolute error,0,12,-5.0712,-7.3952,-2.6888,-9.0544,-0.91352,right within 10%,3.7246,5.8031,18.033
+moderate,"divided, variogram of the map",root mean square,0,12,-5.4435,-7.9557,-2.8628,-9.7459,-0.93608,right within 10%,3.7562,8.6547,23.726
+moderate,"corrected, variogram of the map",mean absolute error,0,12,-5.7646,-8.3054,-3.1535,-10.115,-1.2034,right within 10%,4.1928,6.4745,18.894
+moderate,"corrected, variogram of the map",root mean square,0,12,-6.9204,-9.8922,-3.8507,-12,-1.5479,too hopeful,4.7689,9.6825,24.846
+moderate,"Pronzato and Rendas, variogram of the map",root mean square,0,12,-7.7783,-10.77,-4.6864,-12.89,-2.3661,too hopeful,4.9025,10.486,25.278
+moderate,"plain error of the model, REML",mean absolute error,0,12,5.5797,1.7304,9.5747,-0.98844,12.584,right within 10%,6.1928,8.741,21.269
+moderate,"plain error of the model, REML",root mean square,0,12,-3.6552,-7.1656,-0.012036,-9.6452,2.7319,right within 10%,5.9391,8.6213,22.505
+strong,leave one out,mean absolute error,0,12,-34.456,-40.364,-27.962,-44.335,-22.824,too hopeful,17.752,52.502,70.519
+strong,leave one out,root mean square,0,12,-33.248,-38.579,-27.453,-42.198,-22.912,too hopeful,15.461,49.69,68.563
+strong,divided,mean absolute error,0,12,-2.039,-4.8419,0.84649,-6.8357,3.0046,right within 10%,4.7203,5.5177,23.105
+strong,divided,root mean square,0,12,-1.3105,-4.3001,1.7724,-6.4234,4.0817,right within 10%,4.8862,5.6537,27.38
+strong,corrected,mean absolute error,0,12,-2.313,-5.0697,0.52379,-7.0312,2.6447,right within 10%,4.6278,5.56,23.295
+strong,corrected,root mean square,0,12,-1.227,-4.191,1.8286,-6.2966,4.1169,right within 10%,4.7098,5.3898,27.912
+strong,Pronzato and Rendas,root mean square,0,12,-2.1968,-5.3588,1.0708,-7.6005,3.5229,right within 10%,5.3856,5.9749,27.03
+strong,"divided, REML",mean absolute error,0,12,-1.3368,-4.048,1.451,-5.9785,3.534,right within 10%,4.5645,4.5146,22.786
+strong,"divided, REML",root mean square,0,12,-1.339,-3.9265,1.3183,-5.771,3.3015,right within 10%,4.2147,4.2974,25.819
+strong,"corrected, REML",mean absolute error,0,12,-1.2196,-4.088,1.7346,-6.1276,3.9449,right within 10%,4.8295,4.7718,23.687
+strong,"corrected, REML",root mean square,0,12,-0.88983,-3.6181,1.9157,-5.5607,4.0121,right within 10%,4.3641,4.5982,26.813
+strong,"Pronzato and Rendas, REML",root mean square,0,12,-1.6477,-4.3223,1.1017,-6.2272,3.1555,right within 10%,4.3695,4.5891,26.345
+strong,"divided, variogram of the map",mean absolute error,0,12,-11.466,-15.701,-7.017,-18.663,-3.6319,too hopeful,8.8742,13.324,30.61
+strong,"divided, variogram of the map",root mean square,0,12,-10.824,-14.395,-7.1034,-16.909,-4.2922,too hopeful,7.1155,12.41,31.564
+strong,"corrected, variogram of the map",mean absolute error,0,12,-12.195,-16.763,-7.3766,-19.945,-3.6958,too hopeful,9.7194,14.297,32.755
+strong,"corrected, variogram of the map",root mean square,0,12,-12.282,-16.613,-7.725,-19.638,-4.2527,too hopeful,9.006,14.315,35.694
+strong,"Pronzato and Rendas, variogram of the map",root mean square,0,12,-13.07,-17.227,-8.7049,-20.133,-5.3832,too hopeful,8.6801,15.33,35.811
+strong,"plain error of the model, REML",mean absolute error,0,12,8.9277,5.1995,12.788,2.5608,15.69,too gloomy,5.723,9.1016,27.605
+strong,"plain error of the model, REML",root mean square,0,12,0.24652,-2.4557,3.0236,-4.3806,5.0975,right within 10%,4.3069,4.5929,26.442
+half,leave one out,mean absolute error,0,12,-43.609,-49.148,-37.466,-52.842,-32.568,too hopeful,18.754,74.623,110.2
+half,leave one out,root mean square,0,12,-44.286,-50.022,-37.892,-53.83,-32.769,too hopeful,19.321,74.01,120.31
+half,divided,mean absolute error,0,12,-4.8639,-11.658,2.4521,-16.305,8.1408,unclear,12.592,11.781,52.159
+half,divided,root mean square,0,12,0.75538,-7.4985,9.7458,-13.089,16.805,right within 10%,14.347,12.67,60.422
+half,corrected,mean absolute error,0,12,-5.1648,-11.913,2.1003,-16.53,7.7481,unclear,12.552,11.92,51.905
+half,corrected,root mean square,0,12,0.2074,-8.025,9.1766,-13.6,16.221,right within 10%,14.426,12.741,59.904
+half,Pronzato and Rendas,root mean square,0,12,-0.79392,-8.9736,8.1208,-14.511,15.125,right within 10%,14.495,12.928,59.913
+half,"divided, REML",mean absolute error,0,12,-6.0944,-13.426,1.8583,-18.41,8.0806,unclear,14.489,14.619,48.675
+half,"divided, REML",root mean square,0,12,-1.2837,-10.153,8.4612,-16.116,16.171,unclear,16.67,16.915,55.4
+half,"corrected, REML",mean absolute error,0,12,-6.1006,-13.411,1.8273,-18.382,8.029,unclear,14.442,14.475,48.667
+half,"corrected, REML",root mean square,0,12,-1.4361,-10.33,8.3403,-16.307,16.078,unclear,16.755,16.977,55.378
+half,"Pronzato and Rendas, REML",root mean square,0,12,-2.4669,-11.307,7.2544,-17.246,14.951,unclear,16.862,16.96,55.326
+half,"divided, variogram of the map",mean absolute error,0,12,-22.491,-29.135,-15.224,-33.619,-9.497,too hopeful,16.288,30.583,64.578
+half,"divided, variogram of the map",root mean square,0,12,-21.673,-29.198,-13.348,-34.227,-6.7235,too hopeful,18.09,30.593,72.071
+half,"corrected, variogram of the map",mean absolute error,0,12,-22.64,-29.348,-15.295,-33.871,-9.5015,too hopeful,16.505,30.9,65.002
+half,"corrected, variogram of the map",root mean square,0,12,-21.996,-29.759,-13.374,-34.93,-6.4909,too hopeful,18.844,31.3,73.045
+half,"Pronzato and Rendas, variogram of the map",root mean square,0,12,-22.835,-30.481,-14.348,-35.575,-7.5749,too hopeful,18.747,32.456,74.169
+half,"plain error of the model, REML",mean absolute error,0,12,1.1661,-6.3995,9.3433,-11.559,15.722,right within 10%,13.411,14.754,47.903
+half,"plain error of the model, REML",root mean square,0,12,-0.89441,-9.7108,8.7828,-15.643,16.432,unclear,16.487,16.694,54.435
+oldest,leave one out,mean absolute error,0,18,-15.275,-22.516,-7.358,-26.991,-1.6787,too hopeful,21.536,20.4,51.008
+oldest,leave one out,root mean square,0,18,-15.388,-22.796,-7.2691,-27.366,-1.4339,too hopeful,21.994,21.766,53.087
+oldest,divided,mean absolute error,0,18,-4.1811,-9.1643,1.0754,-12.339,4.7354,unclear,12.663,10.225,26.01
+oldest,divided,root mean square,0,18,-3.0485,-8.9619,3.2491,-12.699,7.6688,right within 10%,14.863,11.398,30.097
+oldest,corrected,mean absolute error,0,18,-4.7676,-9.8751,0.62933,-13.124,4.3925,unclear,13.107,11.099,26.995
+oldest,corrected,root mean square,0,18,-3.9729,-10.032,2.4945,-13.854,7.0419,unclear,15.468,12.565,31.547
+oldest,Pronzato and Rendas,root mean square,0,18,-4.2757,-10.156,1.9894,-13.871,6.388,unclear,15.029,12.605,30.026
+oldest,"divided, REML",mean absolute error,0,18,-2.9826,-7.8046,2.0917,-10.883,5.6177,right within 10%,12.054,10.124,24.21
+oldest,"divided, REML",root mean square,0,18,-1.8798,-8.0578,4.7134,-11.955,9.3486,right within 10%,15.398,12.019,28.825
+oldest,"corrected, REML",mean absolute error,0,18,-3.1499,-8.2203,2.2006,-11.449,5.9271,right within 10%,12.764,11.167,25.385
+oldest,"corrected, REML",root mean square,0,18,-2.0596,-8.7097,5.075,-12.886,10.113,right within 10%,16.758,14.423,30.668
+oldest,"Pronzato and Rendas, REML",root mean square,0,18,-2.8472,-9.2642,4.0237,-13.301,8.8674,unclear,16.267,14.207,29.385
+oldest,"divided, variogram of the map",mean absolute error,0,18,-6.7769,-12.187,-1.0333,-15.615,2.9871,unclear,14.251,12.49,32.101
+oldest,"divided, variogram of the map",root mean square,0,18,-6.3513,-12.651,0.40314,-16.61,5.1699,unclear,16.558,14.856,35.709
+oldest,"corrected, variogram of the map",mean absolute error,0,18,-7.3271,-13.005,-1.2789,-16.592,2.9668,unclear,15.109,13.76,33.767
+oldest,"corrected, variogram of the map",root mean square,0,18,-7.5479,-14.436,-0.10553,-18.736,5.1808,unclear,18.515,17.602,39.234
+oldest,"Pronzato and Rendas, variogram of the map",root mean square,0,18,-8.5171,-15.264,-1.2325,-19.48,3.9383,unclear,18.315,18.244,39.687
+oldest,"plain error of the model, REML",mean absolute error,0,18,5.0057,-0.95644,11.327,-4.7383,15.746,unclear,13.898,10.965,24.727
+oldest,"plain error of the model, REML",root mean square,0,18,-1.7771,-8.7889,5.7736,-13.179,11.122,right within 10%,17.7,15.706,30.802

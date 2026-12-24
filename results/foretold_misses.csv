@@ -1,0 +1,23 @@
+check,place,pairs,typical_miss,largest_miss,mean_miss,correlation
+"rain, three uses",together,48,1.979,7.107,-0.4342,0.9959
+temperature,together,48,6.023,15.53,-3.674,0.9712
+rain of 2024 and 2025,together,10,5.582,9.271,2.181,0.9843
+100 stations,together,45,3.255,7.338,-2.517,0.9892
+environmental map,together,17,6.89,15.34,-3.246,0.9553
+"100 stations, without the error profile",together,40,2.768,5.134,-2.488,0.9962
+"rain, three uses",all,16,1.224,2.436,0.4173,0.9981
+"rain, three uses",remote,16,2.965,7.107,-2.301,0.9966
+"rain, three uses",area,16,1.208,2.105,0.5808,0.9981
+temperature,all,16,6.253,11.45,-5.624,0.9951
+temperature,remote,16,2.378,4.288,2.021,0.9908
+temperature,area,16,8.003,15.53,-7.42,0.9962
+rain of 2024 and 2025,remote,5,3.835,7.401,-2.316,0.9889
+rain of 2024 and 2025,all,5,6.901,9.271,6.679,0.9969
+100 stations,random,9,3.477,7.045,-3.086,0.9469
+100 stations,moderate,9,2.785,5.258,-2.458,0.9739
+100 stations,strong,9,2.365,3.962,-2.054,0.9965
+100 stations,half,9,4.356,7.338,-2.321,0.9787
+100 stations,oldest,9,2.926,4.845,-2.668,0.9852
+environmental map,all,6,4.737,10.13,0.2441,0.9849
+environmental map,remote,6,10.22,15.34,-9.01,0.9386
+environmental map,area,5,3.024,4.02,-0.5192,0.9848

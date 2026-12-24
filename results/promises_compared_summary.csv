@@ -1,0 +1,21 @@
+way,judged_on,settings,lowest,highest,typical_factor,settings_used
+leave one out,mean absolute error,13,-43.61,-2.663,1.328,all 13 settings
+"leave one out, divided",mean absolute error,13,-5.962,6.672,1.04,all 13 settings
+"leave one out, divided, variogram of the map",mean absolute error,13,-22.49,5.684,1.106,all 13 settings
+plain error of the model,mean absolute error,13,-5.58,19.08,1.085,all 13 settings
+leave one out,root mean square,13,-44.29,-0.3454,1.323,all 13 settings
+"leave one out, divided",root mean square,13,-4.258,11.42,1.04,all 13 settings
+"leave one out, divided, variogram of the map",root mean square,13,-21.67,7.739,1.102,all 13 settings
+plain error of the model,root mean square,13,-14.01,3.771,1.064,all 13 settings
+distance matching,mean absolute error,13,-18.61,5.982,1.082,all 13 settings
+target weighting,mean absolute error,13,-33.56,2.038,1.13,all 13 settings
+leave one out,mean absolute error,12,-41.51,-2.663,1.277,without the half-empty network
+"leave one out, divided",mean absolute error,12,-5.962,6.672,1.038,without the half-empty network
+"leave one out, divided, variogram of the map",mean absolute error,12,-13.57,5.684,1.078,without the half-empty network
+plain error of the model,mean absolute error,12,-5.58,19.08,1.089,without the half-empty network
+leave one out,root mean square,12,-41.05,-0.3454,1.267,without the half-empty network
+"leave one out, divided",root mean square,12,-4.258,11.42,1.042,without the half-empty network
+"leave one out, divided, variogram of the map",root mean square,12,-14.49,7.739,1.076,without the half-empty network
+plain error of the model,root mean square,12,-14.01,3.771,1.067,without the half-empty network
+distance matching,mean absolute error,12,-8.97,5.982,1.058,without the half-empty network
+target weighting,mean absolute error,12,-8.261,2.038,1.049,without the half-empty network

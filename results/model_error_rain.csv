@@ -1,0 +1,43 @@
+use,judged_on,way,together,together_low90,together_high90,countries,stations,gap,low,high,low90,high90,spread,verdict,direction,off_in_a_country,maps,off_for_one_map
+all,mean absolute error,leave one out,-5.0272,-7.383,-2.6114,13,35444,-3.8193,-9.6369,2.3727,-7.2578,-0.25335,5.1155,same,-1,9.925,101,17.454
+all,mean absolute error,"leave one out, divided",-1.2351,-3.7726,1.3692,13,35444,-0.96673,-7.8993,6.4877,-5.0728,3.317,6.474,same,-1,8.0438,101,16.075
+all,mean absolute error,"leave one out, divided, REML",-1.4113,-4.0657,1.3165,13,35444,-1.5216,-8.2455,5.6949,-5.5026,2.627,6.1274,same,-1,8.5612,101,16.589
+all,mean absolute error,"leave one out, divided, variogram of the map",-2.3298,-4.9552,0.36824,13,35444,-1.818,-8.8853,5.7976,-6.0057,2.5563,6.6731,same,-1,9.3209,101,17.513
+all,mean absolute error,"leave one out, corrected",-1.8861,-4.5545,0.85682,13,35444,-1.1595,-8.4438,6.7044,-5.4774,3.3557,6.8656,same,-1,8.4905,101,16.259
+all,mean absolute error,"leave one out, corrected, REML",-1.8712,-4.6798,1.0202,13,35444,-1.3418,-8.2833,6.1251,-5.4535,2.9487,6.2276,same,-1,8.5746,101,16.78
+all,mean absolute error,plain error of the model,16.727,11.801,21.87,13,35444,11.66,1.9739,22.265,5.9016,17.731,7.6933,different,1,11.774,101,27.736
+remote,mean absolute error,leave one out,-31.275,-37.2,-24.792,11,5019,-29.168,-43.389,-11.374,-37.688,-19.482,20.001,different,-1,38.741,38,67.147
+remote,mean absolute error,"leave one out, divided",0.19834,-7.1165,8.0892,11,5019,-2.8255,-18.831,16.335,-12.329,7.7087,14.597,unclear,-1,16.279,38,39.127
+remote,mean absolute error,"leave one out, divided, REML",-0.23233,-7.8207,7.9807,11,5019,-2.2223,-18.184,16.853,-11.697,8.2688,14.222,unclear,-1,16.251,38,41.594
+remote,mean absolute error,"leave one out, divided, variogram of the map",-8.2064,-15.783,0.051875,11,5019,-9.2453,-25.804,11.009,-19.121,1.8362,17.18,unclear,-1,20.707,38,44.439
+remote,mean absolute error,"leave one out, corrected",-0.39031,-7.611,7.3947,11,5019,-3.3199,-19.501,16.114,-12.935,7.3566,15.135,unclear,-1,16.581,38,39.525
+remote,mean absolute error,"leave one out, corrected, REML",-0.60677,-8.1858,7.5979,11,5019,-2.4043,-18.799,17.301,-12.148,8.4196,14.988,unclear,-1,17.051,38,41.951
+remote,mean absolute error,plain error of the model,17.122,8.2638,26.705,11,5019,10.859,-9.9486,36.474,-1.5671,24.853,18.16,unclear,1,21.185,38,45.097
+area,mean absolute error,leave one out,-21.931,-24.875,-18.871,13,35444,-12.515,-23.813,0.45809,-19.297,-5.1642,13.662,unclear,-1,13.952,101,41.485
+area,mean absolute error,"leave one out, divided",-2.8219,-5.9856,0.44828,13,35444,-0.61801,-9.9938,9.7345,-6.2013,5.2976,8.5865,same,-1,9.0988,101,24.468
+area,mean absolute error,"leave one out, divided, REML",-2.2056,-5.6066,1.318,13,35444,-0.37644,-9.9407,10.203,-6.074,5.6667,8.7221,same,-1,7.99,101,26.204
+area,mean absolute error,"leave one out, divided, variogram of the map",-8.0506,-11.318,-4.663,13,35444,-4.1858,-14.252,7.0617,-10.194,2.2249,10.123,unclear,-1,10.16,101,28.933
+area,mean absolute error,"leave one out, corrected",-3.4874,-6.7821,-0.076176,13,35444,-0.86967,-10.502,9.7996,-6.6094,5.2228,8.8712,same,-1,9.3145,101,24.901
+area,mean absolute error,"leave one out, corrected, REML",-2.6317,-6.2168,1.0905,13,35444,-0.26564,-10.03,10.558,-6.0847,5.914,8.8046,same,-1,8.3392,101,26.756
+area,mean absolute error,plain error of the model,15.108,9.9096,20.552,13,35444,12.844,-0.18036,27.567,5.051,21.215,11.059,unclear,1,12.95,101,31.967
+all,root mean square,leave one out,-5.3576,-8.3586,-2.2582,13,35444,-3.0728,-10.421,4.8783,-7.4307,1.4903,6.7028,same,-1,10.629,101,22.134
+all,root mean square,"leave one out, divided",-0.0669,-3.4211,3.4037,13,35444,0.30519,-8.3685,9.7999,-4.8509,5.7407,8.1859,same,1,8.3657,101,21.241
+all,root mean square,"leave one out, divided, REML",-0.50178,-3.9611,3.0822,13,35444,-0.42236,-9.1226,9.1108,-5.5952,5.0339,8.1933,same,-1,9.2696,101,21.735
+all,root mean square,"leave one out, divided, variogram of the map",-2.1881,-5.5893,1.3356,13,35444,-1.0269,-9.8592,8.6708,-6.2805,4.5212,8.5727,same,-1,10.045,101,22.32
+all,root mean square,"leave one out, corrected",-1.0737,-4.8097,2.8089,13,35444,-0.57216,-9.4442,9.1692,-5.8494,5.0009,8.5445,same,-1,8.6412,101,21.435
+all,root mean square,"leave one out, corrected, REML",-1.4629,-5.2777,2.5055,13,35444,-0.42348,-8.9442,8.8945,-5.4876,4.912,7.8562,same,-1,8.522,101,22.058
+all,root mean square,plain error of the model,2.0502,-2.5923,6.9139,13,35444,1.2764,-7.142,10.458,-3.7242,6.5367,6.707,same,1,7.6004,101,21.869
+remote,root mean square,leave one out,-29.01,-35.71,-21.611,11,5019,-26.995,-42.642,-7.0798,-36.402,-16.197,21.394,different,-1,38.531,38,60.814
+remote,root mean square,"leave one out, divided",5.0369,-3.5337,14.369,11,5019,2.4433,-14.827,23.215,-7.8216,13.851,14.427,unclear,1,17.493,38,42.371
+remote,root mean square,"leave one out, divided, REML",3.4557,-5.144,12.835,11,5019,2.3015,-13.881,21.526,-7.2928,12.889,12.902,unclear,1,15.077,38,43.861
+remote,root mean square,"leave one out, divided, variogram of the map",-6.6512,-15.142,2.6887,11,5019,-6.5314,-24.642,15.932,-17.363,5.7201,18.323,unclear,-1,18.624,38,43.591
+remote,root mean square,"leave one out, corrected",3.8873,-4.7201,13.272,11,5019,0.99213,-16.554,22.228,-9.4499,12.638,15.349,unclear,1,17.688,38,42.779
+remote,root mean square,"leave one out, corrected, REML",2.624,-6.0942,12.151,11,5019,1.5751,-15.176,21.635,-8.3725,12.603,13.974,unclear,1,16.23,38,44.267
+remote,root mean square,plain error of the model,5.1394,-3.4388,14.48,11,5019,3.1944,-14.188,24.098,-7.1368,14.675,14.773,unclear,1,17.048,38,41.464
+area,root mean square,leave one out,-19.89,-23.586,-16.014,13,35444,-11.739,-24.193,2.7624,-19.235,-3.5465,15.117,unclear,-1,16.718,101,44.131
+area,root mean square,"leave one out, divided",-0.063057,-4.4317,4.5053,13,35444,0.77095,-10.983,14.077,-6.264,8.3339,11.592,same,1,11.112,101,31.388
+area,root mean square,"leave one out, divided, REML",0.24708,-4.4238,5.1462,13,35444,0.90471,-11.511,15.062,-6.5369,8.9388,12.407,same,1,10.975,101,33.799
+area,root mean square,"leave one out, divided, variogram of the map",-6.1521,-10.705,-1.3673,13,35444,-3.2655,-15.712,11.019,-10.736,4.8297,13.314,unclear,-1,12.574,101,35.095
+area,root mean square,"leave one out, corrected",-1.3002,-5.896,3.52,13,35444,-0.34032,-12.369,13.339,-7.5461,7.427,12.087,same,-1,11.705,101,31.973
+area,root mean square,"leave one out, corrected, REML",-0.70564,-5.6423,4.4893,13,35444,0.77276,-11.723,15.037,-6.7185,8.8656,12.401,same,1,10.5,101,34.716
+area,root mean square,plain error of the model,2.3949,-3.059,8.1556,13,35444,2.4302,-10.205,16.843,-5.1436,10.609,11.916,unclear,1,10.801,101,32.876

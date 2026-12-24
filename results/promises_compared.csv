@@ -1,0 +1,131 @@
+setting,use,judged_on,way,gap,low90,high90
+rain,all,mean absolute error,leave one out,-3.8193,-7.2578,-0.25335
+rain,all,mean absolute error,"leave one out, divided",-0.96673,-5.0728,3.317
+rain,all,mean absolute error,"leave one out, divided, variogram of the map",-1.818,-6.0057,2.5563
+rain,all,mean absolute error,plain error of the model,11.66,5.9016,17.731
+rain,remote,mean absolute error,leave one out,-29.168,-37.688,-19.482
+rain,remote,mean absolute error,"leave one out, divided",-2.8255,-12.329,7.7087
+rain,remote,mean absolute error,"leave one out, divided, variogram of the map",-9.2453,-19.121,1.8362
+rain,remote,mean absolute error,plain error of the model,10.859,-1.5671,24.853
+rain,area,mean absolute error,leave one out,-12.515,-19.297,-5.1642
+rain,area,mean absolute error,"leave one out, divided",-0.61801,-6.2013,5.2976
+rain,area,mean absolute error,"leave one out, divided, variogram of the map",-4.1858,-10.194,2.2249
+rain,area,mean absolute error,plain error of the model,12.844,5.051,21.215
+rain,all,root mean square,leave one out,-3.0728,-7.4307,1.4903
+rain,all,root mean square,"leave one out, divided",0.30519,-4.8509,5.7407
+rain,all,root mean square,"leave one out, divided, variogram of the map",-1.0269,-6.2805,4.5212
+rain,all,root mean square,plain error of the model,1.2764,-3.7242,6.5367
+rain,remote,root mean square,leave one out,-26.995,-36.402,-16.197
+rain,remote,root mean square,"leave one out, divided",2.4433,-7.8216,13.851
+rain,remote,root mean square,"leave one out, divided, variogram of the map",-6.5314,-17.363,5.7201
+rain,remote,root mean square,plain error of the model,3.1944,-7.1368,14.675
+rain,area,root mean square,leave one out,-11.739,-19.235,-3.5465
+rain,area,root mean square,"leave one out, divided",0.77095,-6.264,8.3339
+rain,area,root mean square,"leave one out, divided, variogram of the map",-3.2655,-10.736,4.8297
+rain,area,root mean square,plain error of the model,2.4302,-5.1436,10.609
+next,all,mean absolute error,leave one out,-2.6631,-7.0014,1.8776
+next,all,mean absolute error,"leave one out, divided",6.6717,1.9151,11.65
+next,all,mean absolute error,"leave one out, divided, variogram of the map",5.6841,0.96806,10.62
+next,all,mean absolute error,plain error of the model,19.081,9.5036,29.497
+next,remote,mean absolute error,leave one out,-41.512,-48.381,-33.73
+next,remote,mean absolute error,"leave one out, divided",-4.5396,-15.536,7.8891
+next,remote,mean absolute error,"leave one out, divided, variogram of the map",-13.574,-23.538,-2.3129
+next,remote,mean absolute error,plain error of the model,3.4888,-9.0485,17.754
+next,all,root mean square,leave one out,-0.34545,-10.017,10.366
+next,all,root mean square,"leave one out, divided",11.422,0.72479,23.255
+next,all,root mean square,"leave one out, divided, variogram of the map",7.7395,-2.7913,19.411
+next,all,root mean square,plain error of the model,3.7712,-5.2782,13.685
+next,remote,root mean square,leave one out,-41.045,-49.774,-30.8
+next,remote,root mean square,"leave one out, divided",0.96478,-13.394,17.704
+next,remote,root mean square,"leave one out, divided, variogram of the map",-14.489,-26.908,0.040031
+next,remote,root mean square,plain error of the model,-8.9582,-21.17,5.1453
+temperature,all,mean absolute error,leave one out,-4.2485,-8.2414,-0.081763
+temperature,all,mean absolute error,"leave one out, divided",-4.4117,-7.4035,-1.3231
+temperature,all,mean absolute error,"leave one out, divided, variogram of the map",-3.9889,-6.6873,-1.2125
+temperature,all,mean absolute error,plain error of the model,-1.1218,-7.2113,5.3674
+temperature,remote,mean absolute error,leave one out,-17.228,-34.99,5.3875
+temperature,remote,mean absolute error,"leave one out, divided",-0.58765,-14.59,15.71
+temperature,remote,mean absolute error,"leave one out, divided, variogram of the map",-2.363,-16.923,14.748
+temperature,remote,mean absolute error,plain error of the model,1.2862,-15.627,21.59
+temperature,area,mean absolute error,leave one out,-10.848,-16.417,-4.9085
+temperature,area,mean absolute error,"leave one out, divided",-5.9623,-10.696,-0.97743
+temperature,area,mean absolute error,"leave one out, divided, variogram of the map",-6.4477,-11.097,-1.5547
+temperature,area,mean absolute error,plain error of the model,-5.5802,-13.414,2.9626
+temperature,all,root mean square,leave one out,-3.5328,-8.4183,1.6134
+temperature,all,root mean square,"leave one out, divided",-3.8882,-7.6081,-0.018587
+temperature,all,root mean square,"leave one out, divided, variogram of the map",-3.0434,-6.5639,0.60983
+temperature,all,root mean square,plain error of the model,-8.8877,-14.435,-2.9806
+temperature,remote,root mean square,leave one out,-17.432,-37.979,9.924
+temperature,remote,root mean square,"leave one out, divided",2.7267,-15.697,25.177
+temperature,remote,root mean square,"leave one out, divided, variogram of the map",-0.97373,-19.986,22.557
+temperature,remote,root mean square,plain error of the model,-4.98,-24.606,19.755
+temperature,area,root mean square,leave one out,-10.482,-17.125,-3.3073
+temperature,area,root mean square,"leave one out, divided",-4.2575,-9.4137,1.1921
+temperature,area,root mean square,"leave one out, divided, variogram of the map",-4.8449,-10.245,0.87999
+temperature,area,root mean square,plain error of the model,-14.012,-21.143,-6.2348
+samples,random,mean absolute error,leave one out,-10.575,-14.288,-6.7014
+samples,random,root mean square,leave one out,-11.68,-15.259,-7.9495
+samples,random,mean absolute error,"leave one out, divided",-2.8562,-5.2098,-0.44421
+samples,random,root mean square,"leave one out, divided",-3.8556,-7.1882,-0.40337
+samples,random,mean absolute error,"leave one out, divided, variogram of the map",-4.8164,-7.5005,-2.0545
+samples,random,root mean square,"leave one out, divided, variogram of the map",-5.9715,-9.2022,-2.6259
+samples,random,mean absolute error,plain error of the model,4.6087,0.60655,8.77
+samples,random,root mean square,plain error of the model,-5.2326,-9.5382,-0.72219
+samples,moderate,mean absolute error,leave one out,-13.409,-17.182,-9.4629
+samples,moderate,root mean square,leave one out,-13.754,-17.617,-9.7094
+samples,moderate,mean absolute error,"leave one out, divided",-2.8475,-4.3966,-1.2733
+samples,moderate,root mean square,"leave one out, divided",-2.9151,-4.9302,-0.85727
+samples,moderate,mean absolute error,"leave one out, divided, variogram of the map",-5.0712,-7.3952,-2.6888
+samples,moderate,root mean square,"leave one out, divided, variogram of the map",-5.4435,-7.9557,-2.8628
+samples,moderate,mean absolute error,plain error of the model,5.5797,1.7304,9.5747
+samples,moderate,root mean square,plain error of the model,-3.6552,-7.1656,-0.012036
+samples,strong,mean absolute error,leave one out,-34.456,-40.364,-27.962
+samples,strong,root mean square,leave one out,-33.248,-38.579,-27.453
+samples,strong,mean absolute error,"leave one out, divided",-2.039,-4.8419,0.84649
+samples,strong,root mean square,"leave one out, divided",-1.3105,-4.3001,1.7724
+samples,strong,mean absolute error,"leave one out, divided, variogram of the map",-11.466,-15.701,-7.017
+samples,strong,root mean square,"leave one out, divided, variogram of the map",-10.824,-14.395,-7.1034
+samples,strong,mean absolute error,plain error of the model,8.9277,5.1995,12.788
+samples,strong,root mean square,plain error of the model,0.24652,-2.4557,3.0236
+samples,half,mean absolute error,leave one out,-43.609,-49.148,-37.466
+samples,half,root mean square,leave one out,-44.286,-50.022,-37.892
+samples,half,mean absolute error,"leave one out, divided",-4.8639,-11.658,2.4521
+samples,half,root mean square,"leave one out, divided",0.75538,-7.4985,9.7458
+samples,half,mean absolute error,"leave one out, divided, variogram of the map",-22.491,-29.135,-15.224
+samples,half,root mean square,"leave one out, divided, variogram of the map",-21.673,-29.198,-13.348
+samples,half,mean absolute error,plain error of the model,1.1661,-6.3995,9.3433
+samples,half,root mean square,plain error of the model,-0.89441,-9.7108,8.7828
+samples,oldest,mean absolute error,leave one out,-15.275,-22.516,-7.358
+samples,oldest,root mean square,leave one out,-15.388,-22.796,-7.2691
+samples,oldest,mean absolute error,"leave one out, divided",-4.1811,-9.1643,1.0754
+samples,oldest,root mean square,"leave one out, divided",-3.0485,-8.9619,3.2491
+samples,oldest,mean absolute error,"leave one out, divided, variogram of the map",-6.7769,-12.187,-1.0333
+samples,oldest,root mean square,"leave one out, divided, variogram of the map",-6.3513,-12.651,0.40314
+samples,oldest,mean absolute error,plain error of the model,5.0057,-0.95644,11.327
+samples,oldest,root mean square,plain error of the model,-1.7771,-8.7889,5.7736
+rain,all,mean absolute error,distance matching,-0.58993,-4.4719,3.4498
+rain,all,mean absolute error,target weighting,-1.0699,-4.5858,2.5756
+rain,remote,mean absolute error,distance matching,-6.8607,-16.486,3.8735
+rain,remote,mean absolute error,target weighting,-5.4903,-10.82,0.15779
+rain,area,mean absolute error,distance matching,-4.6125,-10.502,1.6648
+rain,area,mean absolute error,target weighting,-5.0527,-8.7546,-1.2007
+temperature,all,mean absolute error,distance matching,-2.457,-6.1955,1.4305
+temperature,all,mean absolute error,target weighting,-1.7274,-5.6913,2.4031
+temperature,remote,mean absolute error,distance matching,-5.207,-20.88,13.57
+temperature,remote,mean absolute error,target weighting,0.3313,-12.613,15.193
+temperature,area,mean absolute error,distance matching,-7.8246,-12.725,-2.6492
+temperature,area,mean absolute error,target weighting,-6.2984,-10.368,-2.0443
+next,remote,mean absolute error,distance matching,-8.97,-19.83,3.36
+next,remote,mean absolute error,target weighting,-5.092,-16.32,7.64
+next,all,mean absolute error,distance matching,5.982,1.099,11.1
+next,all,mean absolute error,target weighting,2.038,-3.126,7.476
+samples,random,mean absolute error,distance matching,-3.7099,-6.8452,-0.46905
+samples,random,mean absolute error,target weighting,-3.0228,-5.2942,-0.69682
+samples,moderate,mean absolute error,distance matching,-3.9591,-6.3991,-1.4554
+samples,moderate,mean absolute error,target weighting,-3.9115,-5.9447,-1.8343
+samples,strong,mean absolute error,distance matching,-4.8828,-7.274,-2.4299
+samples,strong,mean absolute error,target weighting,-8.2606,-12.632,-3.671
+samples,half,mean absolute error,distance matching,-18.607,-23.702,-13.173
+samples,half,mean absolute error,target weighting,-33.565,-37.988,-28.827
+samples,oldest,mean absolute error,distance matching,-4.7161,-10.124,1.017
+samples,oldest,mean absolute error,target weighting,-5.6471,-10.432,-0.60679

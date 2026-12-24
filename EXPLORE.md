@@ -19,9 +19,9 @@ A separate Claude instance read the repository, not our discussions. It rebuilt 
 | Point | Answer |
 | --- | --- |
 | New stations open among old ones (16 km from the nearest, 34 km for random points of the gauged area), so "right" there says little about whole maps | Every method is now judged for three uses of the map. This became Section 4 of the paper |
-| "Blocks overstate by 30%" describes the number 200: with 25 km blocks the gap is +2% | Blocks of 25 to 400 km are in Table 4 of the paper. The headline names the size |
+| "Blocks overstate by 30%" describes the number 200: with 25 km blocks the gap is +2% | Blocks of 25 to 400 km are in Appendix D of the paper. The headline names the size |
 | All tests share one real error, so the 28 settings on one line are one test of the level, not 28 | Said in the paper. Ten groups of new places, each with its own truth, now test the rule |
-| Averages hide single maps | Figure 6 and Section 4.3 of the paper |
+| Averages hide single maps | Appendix D of the paper |
 | "Only farther away" covers the 55% of new stations that have look-alikes | A promise from nearby old stations is right for the others too: −3.2% (98.3% interval −10.1 to 4.3%) |
 | The registered variance leaves out differences between years | Correct. Intervals that count them are given beside the registered ones. No verdict changes |
 | Figure 1 called two tests right, the table three | One wording: three tests were right within 10% |
@@ -95,7 +95,7 @@ The same auditor then checked the new version with its own code and random sampl
 | --- | --- |
 | The first chance band for single maps (10, 14 and 17%) drew whole cells again, so it counted regional differences that a good promise can foresee | Replaced by the scatter of the errors around the combined promise: 9, 13 and 18% |
 | Intervals from drawing 10 or 6 networks again are too narrow | Replaced by leaving out one network at a time. Two of the three gains no longer exclude zero |
-| The plain mean of the 30 nearest errors was run but not shown | Now in Table 5. It repairs little more than a third, which is the case for the ratio |
+| The plain mean of the 30 nearest errors was run but not shown | Now in Appendix D. It repairs little more than a third, which is the case for the ratio |
 | The power of 1 is an average. Single countries range from 0.3 to 1.9 | Said in Appendix D. In Brazil it is clearly below 1 (0.5, standard error 0.2) |
 | The tool judged its variogram on the errors that chose it | Now on other stations |
 
@@ -106,11 +106,11 @@ A third instance read only the paper, twice. Its strongest points, and what was 
 | Point | Answer |
 | --- | --- |
 | New stations open as far from the nearest gauge as old ones, so the registered result could be foreseen | Said in Section 3.1. What the check adds is that new places are not harder in another way, by more than about 7% |
-| The truth of the whole gauged area is weighted, not observed | Said in the abstract, Section 4.1 and the limits |
+| The truth of the whole gauged area is weighted, not observed | Said in Section 4.1 and the limits |
 | "No fitting" rests on a choice made afterwards | The choice on old stations replaced it |
-| Signed averages let errors cancel | Misses in a typical country are now in Table 5, with chance beside them |
-| Single maps have no noise floor, and the corrections do not help there | Figure 6. Where stations opened later, only errors from nearby help. Farther out all corrections do |
-| On single maps the ratio does not beat the published nearest-station error | True, and now said in Section 4.3 |
+| Signed averages let errors cancel | Mean absolute gaps of the countries are now in Appendix D, with chance beside them |
+| Single maps have no noise floor, and the corrections do not help there | Shown in Appendix D. Where stations opened later, only errors from nearby help. Farther out all corrections do |
+| On single maps the ratio does not beat the published nearest-station error | True, and now said in Appendix D |
 | Rain maps from location alone are not what the dispute is about | Said in the limits |
 | Missing neighbours | Brus 2011, McBratney 1981, Hofstra 2009 and McGrath 2024 are cited. The correction of Rabinowicz and Rosset was run |
 
@@ -122,14 +122,14 @@ Another instance read the third draft with the two tests of section 6 in it, and
 
 | Point | Answer |
 | --- | --- |
-| "Holds" sounds like "equal". In four of the six predictions the interval leaves out the named value, and the two tests have different bands | Said in Section 5 and Table 6. With the bands exchanged, each test would have two predictions that hold |
+| "Holds" sounds like "equal". In four of the six predictions the interval leaves out the named value, and the two tests have different bands | Said in Section 5 and Appendix F. With the bands exchanged, each test would have two predictions that hold |
 | Over all new places the ratio made the promise for the unread rain worse | True: from 3% too low to 7% too high. Now in the table and the text |
 | The faster growth is read off all places, but only the last of ten groups lifts it | Checked and true. Without that tenth the power is 1.06 for rain and 0.95 for temperature |
 | Many places of the tests had been in the main study | Counted: 924 of 2,390 stations for rain, 67% for temperature. The count also showed that the 3,359 "stations" of the rain test were values |
 | New thermometers were harder to map only against remote look-alikes | Both comparisons are now given together |
 | Temperature was tested for the whole gauged area, but the outcome was not told | Now told, with the expectation that turned out wrong ([RESULTS-C.md](design/run_c/RESULTS-C.md)) |
 | Only leave one out was tested | The gaps of all five methods are now listed for both tests |
-| Distances nearly decide the comparison of the methods beforehand | Said in Section 3.1. What the opening could show is that new places are like old ones, and the abstract now starts with that |
+| Distances nearly decide the comparison of the methods beforehand | Said in Section 3.1. What the opening could show is that new places are like old ones |
 
 What it still holds against the paper: the maps use little more than location. No map made from environmental predictors was tested.
 
@@ -139,3 +139,90 @@ Data that had no part in finding it, with the rules made public first.
 
 - **Rain of 2024 and 2025** ([RESULTS-D.md](design/run_d/RESULTS-D.md)): done on 24 December 2026. All three predictions held, on 3,359 values from 2,390 new stations. At the most remote places the ratio foretold a gap of 39%, and 42% was found. Errors grew faster than it says, mostly at the least certain tenth of the places.
 - **Yearly mean temperature** ([RESULTS-C.md](design/run_c/RESULTS-C.md)): done on 24 December 2026, at 12,969 new stations. The ratio is supported, but not settled. It foretold a gap of 22% at the most remote places, and 31% was found. New thermometers had 8% larger errors than equally remote old ones, but no more than old ones whose neighbours were hidden.
+
+## 7. A rule that decides more than any other (24 December, afternoon)
+
+`explore/growing.py` → `results/growing_networks.csv`, `results/growing_networks_averages.csv`
+
+A strict reader of the sixth draft pointed out that the text did not name one registered rule: a wave counts only with no more new stations than old ones. It left out three waves with 4,473 new stations, all of volunteer networks that grew fast: the United States with cut-off years 2004 (474 old stations, 1,929 new) and 2007 (2,087 and 2,430), and Canada with 2013 (67 and 114). There the median new station opened 36 to 104 km from the nearest old one, while the old ones lay 9 to 36 km apart.
+
+We ran the same code on them. Gaps in percent, and in brackets what the ratio foretells (section 8):
+
+| Test | United States 2004 | United States 2007 | Canada 2013 |
+| --- | --- | --- | --- |
+| Leave one out | −40 (−47) | −42 (−35) | −55 (−31) |
+| Leave three out | −29 (−37) | −29 (−24) | −34 (−7) |
+| 200 km blocks | −3 (−13) | −10 (0) | −31 (−8) |
+| Distance matching | −3 (−8) | −22 (−11) | −23 (−3) |
+| Target weighting | −10 (−4) | −18 (−6) | −45 (1) |
+
+With these waves the average of leave one out becomes −5% (99% interval −13 to 4%), and its verdict unclear. The other four verdicts and those of the look-alikes stay. Corrected by the ratio, leave one out would have been 14% too high, 10% too low and 35% too low in the three waves. So the registered result for leave one out holds for networks that grow among their own stations. The rule was fixed for another reason, before any rain was opened, and the registered result does not change.
+
+## 8. The ratio of any test
+
+`clustered/foretell.py`, `clustered/agree.py`, `clustered/one_map.py`, `explore/foretold.py` → `clustered/results/foretold.csv`, `agree.csv`, `agree_range.csv`, `one_map.csv`, `results/foretold_pairs.csv`, `figures/paper_9_foretold.png`
+
+The ratio of sections 3 to 6 was made for leave one out. It works for any test that averages errors, weighted or not: put the uncertainty that the map states through the test in place of the errors, and divide the outcome by the mean stated uncertainty at the places of use. It foretells how far the test is off, and dividing the promise by it corrects the test.
+
+![What the ratio foretells against the gap found, in four checks](figures/paper_9_foretold.png)
+
+| Check | Pairs of a test and a use | Typical difference (root mean square) | Largest |
+| --- | --- | --- | --- |
+| Rain, 16 ways of hiding stations and three uses | 48 | 2 points | 7 |
+| Rain of 2024 and 2025, five tests and two uses | 10 | 6 | 9 |
+| Temperature, 16 ways and three uses | 48 | 6 | 16 |
+| Maps from 100 stations, nine tests and five samples | 45 | 3 | 7 |
+| Maps from environmental data with kriged residuals | 17 | 7 | 15 |
+
+- On the maps from 100 stations every one of the nine tests came nearer to the truth once corrected: within 8% on average, against up to 44% as they are, and closer for one map. That the corrected tests agree with each other is no proof of anything. The variogram behind the ratio is chosen so that errors are proportional to it.
+- It helps to aim a test at the places of use first. Target weighting from nine ways of hiding, corrected, was within 2% for all five samples ([RESULTS-F.md](clustered/RESULTS-F.md)). That was seen in the results, so it needs a trial of its own ([rules](clustered/PREREGISTRATION-G.md)).
+- In single countries the correction is less sure (`results/exploratory_uses_by_country.csv`). For the three uses of section 3 it brought leave one out nearer to the truth in 8 of 13, 9 of 11 and 6 of 13 countries. The mean absolute gap of the countries went from 10 to 8%, from 39 to 16% and from 14 to 9%. In Brazil it made things worse in all three.
+- All of this was thought of after the outcomes were known. The rules had named leave one out only.
+
+## 9. Closest rivals: does it take a second variogram, or hidden stations at all?
+
+`clustered/rivals.py`, `explore/model_error.py`, `explore/promises_compared.py` → `clustered/results/rivals.csv`, `results/model_error_*.csv`, `results/promises_compared.csv`, `figures/paper_10_promises_compared.png`
+
+A reader of the seventh draft named work that comes close to the ratio, and asked for a comparison. We made it on the same maps and at the same new stations, with everything fixed before the first run.
+
+- **The second variogram is not special.** A variogram fitted to the values of the stations by restricted maximum likelihood (REML), the textbook way, gives nearly the same ratio. Real errors at new stations grew with the power 1.0 of its uncertainty (95% interval 0.7 to 1.3). Only the variogram that makes the best map is wrong for this use, as its nugget share is at least 0.1.
+- **The model's own error** is the mean kriging standard deviation at the places of use, times the scale of the REML variogram. No station is hidden for it. For root mean square errors at the new stations of the main study it was 1, 3 and 2% too high for the three uses of section 3. For mean absolute errors it was 11 to 13% too high, because rain errors have longer tails than a normal distribution. For temperature it was 5 to 14% too low for root mean square errors.
+- **Pronzato and Rendas (2024)** weight the squared leave-one-out errors so that they give the best linear estimate of the squared error at the places of use, if the model is right. On maps from 100 stations this did as well as the ratio.
+
+**Six promises compared.** A promise needs a level (how large errors are at all), a shape (how they grow away from the stations) and a target (where the map is used). `explore/promises_compared.py` puts six promises side by side in all 13 settings: three uses for the rain of the main study and for temperature, two for the rain of 2024 and 2025, and five samples of 100 stations. A strict reader of the ninth draft asked for the two tests that aim at the places of use.
+
+![Six promises for a kriged map in 13 settings](figures/paper_10_promises_compared.png)
+
+| Promise | How it stands to the three parts | Lowest and highest average gap | Typical factor | The same without the half-empty network |
+| --- | --- | --- | --- | --- |
+| Leave one out as it is | No target | −44 to −3% | 1.33 | 1.28 |
+| Distance matching | Aimed at the target by hiding | −19 to 6% | 1.08 | 1.06 |
+| Target weighting | Aimed at the target by weights | −34 to 2% | 1.13 | 1.05 |
+| The model's own error, REML | Level from the model | −6 to 19% | 1.09 | 1.09 |
+| Leave one out, corrected with the variogram of the map | Wrong shape | −22 to 6% | 1.11 | 1.08 |
+| Leave one out, divided by its ratio | All three | −6 to 7% | 1.04 | 1.04 |
+
+These are average gaps for mean absolute errors. The typical factor is the root mean square of their logarithms. Judged on root mean square errors, the four promises that do not aim were typically off by 1.32, 1.06, 1.10 and 1.04 (`results/promises_compared_summary.csv`). So aiming a test does nearly as well as correcting it, except where hardly any hidden station is as remote as the places of use.
+
+The settings share stations and maps, and the ratio was found on the first of them. They do not count the three waves of section 7. With all stations taken together instead of averages over countries, the corrected test was 7 to 12% too low for temperature.
+
+**Earlier work.** Pronzato and Rendas (2024, doi 10.1137/23M1615917) come closest. They derive how far leave one out is off, for squared errors, if the model is right: by the difference between the mean kriging variances at the hidden stations and at the places of use. They also mention two estimates, without giving numbers, that are the squared form of the correction here for leave one out, and the model's own error. Delrieu et al. (2014, doi 10.1016/j.advwatres.2014.06.005) set the level of the kriging error of rain maps by cross-validation. Salazar et al. (2022, doi 10.1016/j.petrol.2021.109885) choose test wells whose kriging variances are spread like those of the planned use, and judge other splits by that.
+
+The pre-registration says that nobody had checked these tests at places measured later. That was too strong. Aelion et al. (2009, doi 10.1021/es803322w) checked a kriged map of metals in soil, and leave one out, with 15 samples taken a year later between the points of their grid. Tziachris et al. (2023, doi 10.3390/w15122278) tried models of groundwater, chosen by random or by block folds, on wells of another year and of another region. Lark (2000, doi 10.1046/j.1365-2389.2000.00280.x), Schmidt et al. (2014, doi 10.1016/j.geoderma.2014.05.013) and Knibbs et al. (2016, doi 10.1021/acs.est.6b03428) checked maps of soil and air with separate samples. We know of no study that asks which of several ways of hiding stations promises the error found where stations opened later. What is added here is that check, at many places, and one ratio for any way of hiding stations, weighting them and averaging errors.
+
+## 10. An example from places alone: Saudi Arabia and Oman
+
+`explore/arabia.py` → `results/arabia.csv`, `arabia_networks.csv`, `arabia_most_frequent.csv`, `figures/paper_11_arabia.png`
+
+The ratio needs places only. So it can be worked out where nothing can be checked: for the 26 public gauges of Saudi Arabia and the 27 of Oman that have reported rain in 2023 or later. No rain value is read. The variogram cannot be chosen without rain, so all those of the 278 waves are tried.
+
+![By what factor the promise of leave one out would have to be multiplied](figures/paper_11_arabia.png)
+
+- For Saudi Arabia as a whole leave one out would be about right, with a factor of 0.97 to 1.03. At the tenth of the country farthest from any gauge the error would be 1.9 times the promise, and 1.0 to 2.1 times under the other variograms.
+- For Oman, whose gauges lie closer together than its places lie to them, the factor is 1.16 (1.01 to 1.24).
+
+These are forecasts, not results. Too few stations have opened there later to check them.
+
+## 11. A fault in a drawing
+
+The strict reader of the ninth draft saw that `figures/figure_3_three_groups.png` marks one station both as hidden and as one of the eight that predict the twin. Only the drawing was wrong. `src/figures.py` rebuilt the list of old stations from the parts of a wave that are saved, and there that list lacks 279 of 6,304. So one hidden station was not drawn, and the nearest open one was marked in its place. `explore/three_groups.py` draws it from the station files: `figures/paper_3_three_groups.png`. The study itself used the full list. `checks/hidden_twins.py` looked at all 50,858 hidden twins, and none was predicted with a station that should be hidden.

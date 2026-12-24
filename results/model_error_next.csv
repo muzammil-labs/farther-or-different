@@ -1,0 +1,29 @@
+use,judged_on,way,together,together_low90,together_high90,maps,off_for_one_map
+all,mean absolute error,leave one out,-2.6631,-7.0014,1.8776,2,2.4736
+all,mean absolute error,"leave one out, divided",6.6717,1.9151,11.65,2,8.4828
+all,mean absolute error,"leave one out, divided, REML",5.9647,1.2388,10.911,2,7.5697
+all,mean absolute error,"leave one out, divided, variogram of the map",5.6841,0.96806,10.62,2,7.9369
+all,mean absolute error,"leave one out, corrected",5.1958,0.21047,10.429,2,6.9268
+all,mean absolute error,"leave one out, corrected, REML",4.2856,-0.62723,9.4413,2,5.7911
+all,mean absolute error,plain error of the model,19.081,9.5036,29.497,2,21.657
+remote,mean absolute error,leave one out,-41.512,-48.381,-33.73,2,63.597
+remote,mean absolute error,"leave one out, divided",-4.5396,-15.536,7.8891,2,2.4154
+remote,mean absolute error,"leave one out, divided, REML",-7.6327,-18.275,4.395,2,6.9527
+remote,mean absolute error,"leave one out, divided, variogram of the map",-13.574,-23.538,-2.3129,2,11.905
+remote,mean absolute error,"leave one out, corrected",-5.8191,-16.712,6.4987,2,3.9302
+remote,mean absolute error,"leave one out, corrected, REML",-9.0304,-19.555,2.8707,2,8.6751
+remote,mean absolute error,plain error of the model,3.4888,-9.0485,17.754,2,6.3835
+all,root mean square,leave one out,-0.34545,-10.017,10.366,2,4.3263
+all,root mean square,"leave one out, divided",11.422,0.72479,23.255,2,13.666
+all,root mean square,"leave one out, divided, REML",10.2,-0.34461,21.861,2,12.313
+all,root mean square,"leave one out, divided, variogram of the map",7.7395,-2.7913,19.411,2,11.329
+all,root mean square,"leave one out, corrected",6.2257,-3.7644,17.253,2,7.8059
+all,root mean square,"leave one out, corrected, REML",4.4072,-5.5526,15.417,2,5.7112
+all,root mean square,plain error of the model,3.7712,-5.2782,13.685,2,7.7575
+remote,root mean square,leave one out,-41.045,-49.774,-30.8,2,60.052
+remote,root mean square,"leave one out, divided",0.96478,-13.394,17.704,2,3.731
+remote,root mean square,"leave one out, divided, REML",-3.2992,-16.999,12.661,2,3.0941
+remote,root mean square,"leave one out, divided, variogram of the map",-14.489,-26.908,0.040031,2,12.622
+remote,root mean square,"leave one out, corrected",-3.5548,-17.27,12.434,2,2.6019
+remote,root mean square,"leave one out, corrected, REML",-8.1387,-21.229,7.1271,2,7.731
+remote,root mean square,plain error of the model,-8.9582,-21.17,5.1453,2,8.2165

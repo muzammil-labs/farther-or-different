@@ -4,6 +4,7 @@ import sys
 import numpy as np
 from scipy.spatial import cKDTree
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tool"))
+import map_error
 from map_error import MAPS, NEAR, expected_error, krige, places
 
 
@@ -46,3 +47,11 @@ def test_stated_uncertainty_is_the_textbook_formula():
     rng = np.random.default_rng(1); X = np.c_[rng.uniform(0, 100, (40, 2)), np.zeros(40)]; Z = np.array([[50.0, 50.0, 0.0]]); nbr = np.argsort(np.linalg.norm(X - Z, axis=1))[None, :NEAR]; r, g = RANGES[1], 0.1; _, a, q = krige(X, rng.standard_normal(40), Z, nbr, (r, g), 10.0)
     D = np.linalg.norm(X[nbr[0]][:, None] - X[nbr[0]][None], axis=2) / 10; C = (1 - g) * np.exp(-D / r) + g * np.eye(NEAR); c = (1 - g) * np.exp(-np.linalg.norm(X[nbr[0]] - Z, axis=1) / 10 / r); s = np.linalg.solve(np.block([[C, np.ones((NEAR, 1))], [np.ones((1, NEAR)), np.zeros((1, 1))]]), np.r_[c, 1])
     assert np.isclose(stated(a, q, 1, g)[0] ** 2, 1 - s[:-1] @ c - s[-1])
+
+
+def test_the_second_opinion_is_right_when_the_model_is():
+    """In made-up normal fields the error that the model states by itself is right on average, for mean absolute and for root mean square errors."""
+    a, b = [], []
+    for k in range(12):
+        lon, lat, y, lon_to, lat_to, truth, X = world(np.random.default_rng([29, k]), 300, 300); m, r = map_error.own_error(lon, lat, y, lon_to, lat_to); X, Z = places(lon, lat), places(lon_to, lat_to); near = cKDTree(X).query(Z, k=NEAR)[1]; e = krige(X, y, Z, near, (150.0, 0.1), 1.0, False)[0] - truth; a.append(np.log(m / np.abs(e).mean())); b.append(np.log(r / np.sqrt((e ** 2).mean())))
+    assert abs(np.mean(a)) < 0.08 and abs(np.mean(b)) < 0.08, (np.mean(a), np.mean(b))

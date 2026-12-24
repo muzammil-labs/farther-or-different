@@ -1,0 +1,109 @@
+area,stations,variogram,map_range_km,map_nugget,variograms,lowest,low5,median,high95,highest
+Saudi Arabia,26,chosen by hiding stations,50,0.1,276,0.9989,1.002,1.012,1.02,1.023
+Saudi Arabia,26,chosen by hiding stations,50,0.3,276,0.9974,1.002,1.006,1.016,1.017
+Saudi Arabia,26,chosen by hiding stations,50,0.6,276,0.9945,0.996,0.9982,1.011,1.012
+Saudi Arabia,26,chosen by hiding stations,150,0.1,276,0.9823,0.9897,0.9987,1.027,1.03
+Saudi Arabia,26,chosen by hiding stations,150,0.3,276,0.9859,0.9907,0.9973,1.026,1.029
+Saudi Arabia,26,chosen by hiding stations,150,0.6,276,0.9876,0.9892,0.9924,1.02,1.021
+Saudi Arabia,26,chosen by hiding stations,450,0.1,276,0.9729,0.9729,0.976,1.031,1.035
+Saudi Arabia,26,chosen by hiding stations,450,0.3,276,0.9721,0.9721,0.9727,1.029,1.031
+Saudi Arabia,26,chosen by hiding stations,450,0.6,276,0.9675,0.9675,0.97,1.019,1.02
+Saudi Arabia,26,REML,50,0.1,276,1.001,1.009,1.015,1.021,1.023
+Saudi Arabia,26,REML,50,0.3,276,0.9983,1.003,1.01,1.016,1.017
+Saudi Arabia,26,REML,50,0.6,276,0.994,0.996,1.001,1.011,1.012
+Saudi Arabia,26,REML,150,0.1,276,0.9817,0.9897,1.005,1.027,1.03
+Saudi Arabia,26,REML,150,0.3,276,0.9849,0.9907,1.003,1.026,1.029
+Saudi Arabia,26,REML,150,0.6,276,0.9876,0.9892,0.9979,1.02,1.021
+Saudi Arabia,26,REML,450,0.1,276,0.9729,0.9729,0.9869,1.031,1.035
+Saudi Arabia,26,REML,450,0.3,276,0.9721,0.9721,0.9844,1.029,1.031
+Saudi Arabia,26,REML,450,0.6,276,0.9675,0.9676,0.9785,1.019,1.02
+"Saudi Arabia, the tenth farthest from a gauge",26,chosen by hiding stations,50,0.1,276,0.5987,0.5987,0.6377,0.9845,0.998
+"Saudi Arabia, the tenth farthest from a gauge",26,chosen by hiding stations,50,0.3,276,0.607,0.607,0.6428,0.9836,0.995
+"Saudi Arabia, the tenth farthest from a gauge",26,chosen by hiding stations,50,0.6,276,0.6205,0.6205,0.6527,0.9855,0.9932
+"Saudi Arabia, the tenth farthest from a gauge",26,chosen by hiding stations,150,0.1,276,0.4962,0.4962,0.551,1.01,1.028
+"Saudi Arabia, the tenth farthest from a gauge",26,chosen by hiding stations,150,0.3,276,0.5161,0.5161,0.5691,0.998,1.012
+"Saudi Arabia, the tenth farthest from a gauge",26,chosen by hiding stations,150,0.6,276,0.5573,0.5573,0.5997,0.9893,0.9985
+"Saudi Arabia, the tenth farthest from a gauge",26,chosen by hiding stations,450,0.1,276,0.4852,0.4852,0.5427,1.014,1.029
+"Saudi Arabia, the tenth farthest from a gauge",26,chosen by hiding stations,450,0.3,276,0.4997,0.4997,0.5557,1.001,1.012
+"Saudi Arabia, the tenth farthest from a gauge",26,chosen by hiding stations,450,0.6,276,0.5365,0.5365,0.5863,0.9935,1.001
+"Saudi Arabia, the tenth farthest from a gauge",26,REML,50,0.1,276,0.5987,0.6011,0.6476,0.9071,0.9845
+"Saudi Arabia, the tenth farthest from a gauge",26,REML,50,0.3,276,0.607,0.6091,0.6554,0.9121,0.9836
+"Saudi Arabia, the tenth farthest from a gauge",26,REML,50,0.6,276,0.6205,0.6223,0.6687,0.9228,0.9855
+"Saudi Arabia, the tenth farthest from a gauge",26,REML,150,0.1,276,0.4962,0.5001,0.5582,0.8789,1.01
+"Saudi Arabia, the tenth farthest from a gauge",26,REML,150,0.3,276,0.5161,0.5194,0.57,0.8824,0.998
+"Saudi Arabia, the tenth farthest from a gauge",26,REML,150,0.6,276,0.5573,0.5597,0.6081,0.8986,0.9893
+"Saudi Arabia, the tenth farthest from a gauge",26,REML,450,0.1,276,0.4852,0.4903,0.5593,0.8731,1.014
+"Saudi Arabia, the tenth farthest from a gauge",26,REML,450,0.3,276,0.4997,0.5037,0.5653,0.8794,1.001
+"Saudi Arabia, the tenth farthest from a gauge",26,REML,450,0.6,276,0.5365,0.5394,0.5905,0.8978,0.9935
+Oman,27,chosen by hiding stations,50,0.1,276,0.8048,0.8048,0.85,0.9719,0.991
+Oman,27,chosen by hiding stations,50,0.3,276,0.815,0.815,0.8535,0.9709,0.9877
+Oman,27,chosen by hiding stations,50,0.6,276,0.8337,0.8337,0.8636,0.9725,0.9863
+Oman,27,chosen by hiding stations,150,0.1,276,0.8351,0.8351,0.8849,0.9664,0.9884
+Oman,27,chosen by hiding stations,150,0.3,276,0.8432,0.8432,0.8846,0.9676,0.9842
+Oman,27,chosen by hiding stations,150,0.6,276,0.8608,0.8608,0.8909,0.9715,0.9848
+Oman,27,chosen by hiding stations,450,0.1,276,0.8526,0.8526,0.8942,0.9601,0.9822
+Oman,27,chosen by hiding stations,450,0.3,276,0.8639,0.8639,0.8993,0.966,0.9838
+Oman,27,chosen by hiding stations,450,0.6,276,0.8848,0.8848,0.9092,0.9718,0.9838
+Oman,27,REML,50,0.1,276,0.8048,0.8113,0.85,0.927,0.9719
+Oman,27,REML,50,0.3,276,0.815,0.8204,0.8535,0.9266,0.9709
+Oman,27,REML,50,0.6,276,0.8337,0.8378,0.8636,0.9302,0.9725
+Oman,27,REML,150,0.1,276,0.8351,0.8429,0.8849,0.9441,0.9733
+Oman,27,REML,150,0.3,276,0.8432,0.8494,0.8846,0.946,0.9685
+Oman,27,REML,150,0.6,276,0.8608,0.865,0.8909,0.9437,0.9715
+Oman,27,REML,450,0.1,276,0.8526,0.8595,0.8935,0.9436,0.9704
+Oman,27,REML,450,0.3,276,0.8639,0.8692,0.8973,0.9464,0.9708
+Oman,27,REML,450,0.6,276,0.8848,0.8882,0.9081,0.9511,0.9718
+"Oman, the tenth farthest from a gauge",27,chosen by hiding stations,50,0.1,276,0.5181,0.5181,0.5939,0.9138,0.9783
+"Oman, the tenth farthest from a gauge",27,chosen by hiding stations,50,0.3,276,0.5437,0.5437,0.6092,0.9104,0.9662
+"Oman, the tenth farthest from a gauge",27,chosen by hiding stations,50,0.6,276,0.596,0.596,0.6471,0.9175,0.9597
+"Oman, the tenth farthest from a gauge",27,chosen by hiding stations,150,0.1,276,0.5174,0.5174,0.6184,0.9146,0.9829
+"Oman, the tenth farthest from a gauge",27,chosen by hiding stations,150,0.3,276,0.5393,0.5393,0.6232,0.9082,0.966
+"Oman, the tenth farthest from a gauge",27,chosen by hiding stations,150,0.6,276,0.5941,0.5941,0.655,0.9146,0.9585
+"Oman, the tenth farthest from a gauge",27,chosen by hiding stations,450,0.1,276,0.5466,0.5466,0.6442,0.8905,0.9599
+"Oman, the tenth farthest from a gauge",27,chosen by hiding stations,450,0.3,276,0.58,0.58,0.6574,0.8993,0.9495
+"Oman, the tenth farthest from a gauge",27,chosen by hiding stations,450,0.6,276,0.6428,0.6428,0.6972,0.9171,0.9543
+"Oman, the tenth farthest from a gauge",27,REML,50,0.1,276,0.5181,0.5283,0.5939,0.7664,0.9138
+"Oman, the tenth farthest from a gauge",27,REML,50,0.3,276,0.5437,0.5523,0.6092,0.7717,0.9104
+"Oman, the tenth farthest from a gauge",27,REML,50,0.6,276,0.596,0.6026,0.6471,0.7944,0.9175
+"Oman, the tenth farthest from a gauge",27,REML,150,0.1,276,0.5174,0.5315,0.6184,0.8125,0.9146
+"Oman, the tenth farthest from a gauge",27,REML,150,0.3,276,0.5393,0.5506,0.6232,0.7957,0.9082
+"Oman, the tenth farthest from a gauge",27,REML,150,0.6,276,0.5941,0.602,0.655,0.7936,0.9146
+"Oman, the tenth farthest from a gauge",27,REML,450,0.1,276,0.5466,0.5603,0.6434,0.8066,0.9003
+"Oman, the tenth farthest from a gauge",27,REML,450,0.3,276,0.58,0.5905,0.6574,0.8131,0.8993
+"Oman, the tenth farthest from a gauge",27,REML,450,0.6,276,0.6428,0.6499,0.6972,0.8196,0.9171
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,chosen by hiding stations,50,0.1,276,0.855,0.8626,0.8814,0.9685,1.001
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,chosen by hiding stations,50,0.3,276,0.8593,0.8672,0.886,0.9669,0.9922
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,chosen by hiding stations,50,0.6,276,0.8728,0.8811,0.9001,0.9701,0.9862
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,chosen by hiding stations,150,0.1,276,0.8691,0.874,0.8967,0.9625,0.9952
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,chosen by hiding stations,150,0.3,276,0.8727,0.8781,0.8956,0.9633,0.9886
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,chosen by hiding stations,150,0.6,276,0.8808,0.8874,0.9071,0.9709,0.9854
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,chosen by hiding stations,450,0.1,276,0.8648,0.8648,0.8948,0.9572,0.9823
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,chosen by hiding stations,450,0.3,276,0.8764,0.8764,0.9036,0.9659,0.9815
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,chosen by hiding stations,450,0.6,276,0.8892,0.8908,0.9107,0.9758,0.9864
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,REML,50,0.1,276,0.8496,0.8603,0.8814,0.9391,0.9809
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,REML,50,0.3,276,0.8548,0.8641,0.8818,0.9382,0.9729
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,REML,50,0.6,276,0.8696,0.8771,0.8913,0.9398,0.9701
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,REML,150,0.1,276,0.863,0.8737,0.8967,0.9464,0.9816
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,REML,150,0.3,276,0.8679,0.8766,0.8955,0.9435,0.9749
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,REML,150,0.6,276,0.8774,0.8843,0.8985,0.9448,0.9709
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,REML,450,0.1,276,0.8625,0.8681,0.8922,0.94,0.969
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,REML,450,0.3,276,0.8735,0.8777,0.8968,0.9451,0.9679
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait",59,REML,450,0.6,276,0.8863,0.8892,0.9024,0.9498,0.9758
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,chosen by hiding stations,50,0.1,276,0.6729,0.6729,0.7213,0.9435,0.9884
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,chosen by hiding stations,50,0.3,276,0.6912,0.6912,0.7324,0.9409,0.9794
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,chosen by hiding stations,50,0.6,276,0.7276,0.7278,0.7595,0.9464,0.9744
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,chosen by hiding stations,150,0.1,276,0.5899,0.5899,0.6585,0.9625,1.012
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,chosen by hiding stations,150,0.3,276,0.6154,0.6154,0.6717,0.9505,0.9911
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,chosen by hiding stations,150,0.6,276,0.6723,0.6723,0.7126,0.9488,0.9781
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,chosen by hiding stations,450,0.1,276,0.5796,0.5796,0.652,0.9604,1.004
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,chosen by hiding stations,450,0.3,276,0.6113,0.6113,0.6681,0.9532,0.987
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,chosen by hiding stations,450,0.6,276,0.6746,0.6746,0.7143,0.9555,0.9793
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,REML,50,0.1,276,0.6685,0.6755,0.7171,0.8326,0.9435
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,REML,50,0.3,276,0.6868,0.6926,0.7287,0.8318,0.9409
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,REML,50,0.6,276,0.7232,0.7277,0.7564,0.8485,0.9464
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,REML,150,0.1,276,0.5899,0.5992,0.6585,0.8152,0.9625
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,REML,150,0.3,276,0.6148,0.6227,0.6717,0.8147,0.9505
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,REML,150,0.6,276,0.6702,0.6757,0.7126,0.832,0.9488
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,REML,450,0.1,276,0.5796,0.5894,0.652,0.8132,0.9604
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,REML,450,0.3,276,0.6113,0.6187,0.6681,0.8189,0.9532
+"Saudi Arabia, Oman, United Arab Emirates, Qatar and Kuwait, the tenth farthest from a gauge",59,REML,450,0.6,276,0.6742,0.6795,0.7143,0.84,0.9555

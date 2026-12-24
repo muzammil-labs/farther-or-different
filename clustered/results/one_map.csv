@@ -1,0 +1,39 @@
+judged_on,way,state,random,moderate,strong,half,oldest,all five
+mean absolute error,leave one out,as it is,1.219,1.2618,1.7052,2.102,1.5101,1.5984
+mean absolute error,leave one out,corrected,1.1503,1.1589,1.2311,1.5216,1.2601,1.2849
+mean absolute error,ten random folds,as it is,1.21,1.2503,1.6785,2.075,1.4944,1.5809
+mean absolute error,ten random folds,corrected,1.1548,1.162,1.2321,1.5187,1.2597,1.2852
+mean absolute error,200 km blocks,as it is,1.1849,1.21,1.4208,1.8551,1.4375,1.4546
+mean absolute error,200 km blocks,corrected,1.1819,1.1864,1.2421,1.5094,1.2904,1.2973
+mean absolute error,distance matching,as it is,1.1637,1.1789,1.2483,1.5297,1.286,1.2995
+mean absolute error,distance matching,corrected,1.1591,1.1668,1.2365,1.4603,1.2507,1.2692
+mean absolute error,matched folds,as it is,1.1808,1.2082,1.2883,1.6515,1.3414,1.3568
+mean absolute error,matched folds,corrected,1.1582,1.1777,1.2569,1.512,1.2818,1.2945
+mean absolute error,target weighting,as it is,1.1786,1.1964,1.4013,1.8931,1.3219,1.4374
+mean absolute error,target weighting,corrected,1.1714,1.1861,1.3637,1.5603,1.2814,1.3315
+mean absolute error,"target weighting, nine ways of hiding",as it is,1.1705,1.1778,1.2501,1.5279,1.2491,1.2932
+mean absolute error,"target weighting, nine ways of hiding",corrected,1.1748,1.1766,1.2451,1.4736,1.2409,1.2762
+mean absolute error,weighting by sampling intensity,as it is,1.1878,1.2037,1.4086,1.9753,1.3027,1.4595
+mean absolute error,weighting by sampling intensity,corrected,1.1691,1.1807,1.2718,1.5322,1.2473,1.2983
+mean absolute error,profile over distance,as it is,1.254,1.2434,1.2595,1.4636,1.3443,1.3196
+mean absolute error,profile over distance,corrected,1.2213,1.2072,1.2395,1.4895,1.3016,1.3027
+mean absolute error,the test whose ratio is nearest to 1,as it is,1.1748,1.1778,1.2538,1.4804,1.266,1.2845
+mean absolute error,rivals: leave one out,,1.219,1.2618,1.7052,2.102,1.5101,1.5984
+root mean square,rivals: leave one out,,1.25,1.3063,1.6856,2.2031,1.5309,1.6318
+mean absolute error,rivals: divided,,1.1503,1.1589,1.2311,1.5216,1.2601,1.2849
+root mean square,rivals: divided,,1.1957,1.2234,1.2738,1.6042,1.301,1.3379
+mean absolute error,rivals: corrected,,1.1552,1.161,1.2329,1.519,1.2699,1.2873
+root mean square,rivals: corrected,,1.2009,1.2232,1.2791,1.599,1.3155,1.3409
+root mean square,rivals: Pronzato and Rendas,,1.1996,1.2212,1.2703,1.5991,1.3003,1.336
+mean absolute error,"rivals: divided, REML",,1.1537,1.1633,1.2279,1.4867,1.2421,1.2722
+root mean square,"rivals: divided, REML",,1.1962,1.2235,1.2582,1.554,1.2882,1.3193
+mean absolute error,"rivals: corrected, REML",,1.1616,1.1677,1.2369,1.4867,1.2539,1.2776
+root mean square,"rivals: corrected, REML",,1.2056,1.2256,1.2681,1.5538,1.3067,1.3262
+root mean square,"rivals: Pronzato and Rendas, REML",,1.2042,1.224,1.2634,1.5533,1.2939,1.3223
+mean absolute error,"rivals: divided, variogram of the map",,1.1632,1.1803,1.3061,1.6458,1.321,1.3487
+root mean square,"rivals: divided, variogram of the map",,1.2005,1.2373,1.3156,1.7207,1.3571,1.3898
+mean absolute error,"rivals: corrected, variogram of the map",,1.1732,1.1889,1.3276,1.65,1.3377,1.3593
+root mean square,"rivals: corrected, variogram of the map",,1.2171,1.2485,1.3569,1.7305,1.3923,1.4104
+root mean square,"rivals: Pronzato and Rendas, variogram of the map",,1.2222,1.2528,1.3581,1.7417,1.3969,1.4157
+mean absolute error,"rivals: plain error of the model, REML",,1.1801,1.2127,1.2761,1.479,1.2473,1.2909
+root mean square,"rivals: plain error of the model, REML",,1.2084,1.2251,1.2644,1.5444,1.308,1.3236
