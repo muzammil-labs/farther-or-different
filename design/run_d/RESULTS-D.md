@@ -50,7 +50,7 @@ The second row differs a little from the 4.5% above, because the paper's version
 
 ## Not announced: what a reader asked for
 
-A strict reader of the paper asked for these on the same day (`other_ways.py`, files `other_checks.csv`, `five_methods.csv`, `stations.csv`).
+A separate Claude instance that read the draft of the paper strictly asked for these on the same day (`other_ways.py`, files `other_checks.csv`, `five_methods.csv`, `stations.csv`).
 
 - **Over all new places the correction did not help.** Leave one out was 3% too hopeful as it was. The ratio foretold 9%, so after the correction it was 7% too high.
 - **The faster growth comes mostly from the least certain tenth of the places.** Without it the power is 1.06 (0.87 to 1.26).

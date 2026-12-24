@@ -116,6 +116,23 @@ A third instance read only the paper, twice. Its strongest points, and what was 
 
 What it still holds against the paper: one quantity, one kind of map, and everything beyond the registered result was thought of after the opening. Only new data can answer that.
 
+### A new reader, after both tests
+
+Another instance read the third draft with the two tests of section 6 in it, and nothing else. Its strongest points, and what was done on 24 December:
+
+| Point | Answer |
+| --- | --- |
+| "Holds" sounds like "equal". In four of the six predictions the interval leaves out the named value, and the two tests have different bands | Said in Section 5 and Table 6. With the bands exchanged, each test would have two predictions that hold |
+| Over all new places the ratio made the promise for the unread rain worse | True: from 3% too low to 7% too high. Now in the table and the text |
+| The faster growth is read off all places, but only the last of ten groups lifts it | Checked and true. Without that tenth the power is 1.06 for rain and 0.95 for temperature |
+| Many places of the tests had been in the main study | Counted: 924 of 2,390 stations for rain, 67% for temperature. The count also showed that the 3,359 "stations" of the rain test were values |
+| New thermometers were harder to map only against remote look-alikes | Both comparisons are now given together |
+| Temperature was tested for the whole gauged area, but the outcome was not told | Now told, with the expectation that turned out wrong ([RESULTS-C.md](design/run_c/RESULTS-C.md)) |
+| Only leave one out was tested | The gaps of all five methods are now listed for both tests |
+| Distances nearly decide the comparison of the methods beforehand | Said in Section 3.1. What the opening could show is that new places are like old ones, and the abstract now starts with that |
+
+What it still holds against the paper: the maps use little more than location. No map made from environmental predictors was tested.
+
 ## 6. What would confirm it
 
 Data that had no part in finding it, with the rules made public first.

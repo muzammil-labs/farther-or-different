@@ -68,7 +68,7 @@ A hint, not a test. Promise with the ratio against the real error at the most re
 
 ## Not announced: what a reader asked for
 
-A strict reader of the paper asked for these on the same day (`after_opening.py`, `c_after_checks.csv`, `c_after_places.csv`).
+A separate Claude instance that read the draft of the paper strictly asked for these on the same day (`after_opening.py`, `c_after_checks.csv`, `c_after_places.csv`).
 
 - **The faster growth comes mostly from the least certain tenth of the places.** Without it the power is 0.95 (90% interval 0.61 to 1.29).
 - **With the variogram of the map itself** the power would be 1.43, the share 1.66 and the level −8%. The variogram chosen for the uncertainty did a little better. In the averages over countries it did not: over 16 methods and three uses the gap missed the ratio by 5% typically, and by 4% with the map's own variogram.
