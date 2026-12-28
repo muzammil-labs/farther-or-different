@@ -70,3 +70,9 @@ Data: NOAA GHCN-Daily (Menne et al. 2012, doi 10.7289/V5D21VHZ). Code: MIT. Text
 I chose the question, set the goals and priorities, approved the design and each stage, decided what was made public and when the sealed files were opened, and I am responsible for the content. I used Claude (Anthropic) as an assistant for the literature search, the code, the analyses, the figures and the drafting. Separate Claude instances checked the work, and two of them rebuilt the main results with their own code (Appendix H of the paper). None of this is peer review by people.
 
 Mohammed Muzammil, mohdmuzammil.dev@gmail.com
+
+## How to cite
+
+Muzammil, M. (2026). *Which cross-validation gets a map's error right? Five methods checked where 35,478 rain gauges opened later.* Preprint, Zenodo. https://doi.org/10.5281/zenodo.25711760
+
+GitHub's "Cite this repository" button gives the same entry in APA and BibTeX.
