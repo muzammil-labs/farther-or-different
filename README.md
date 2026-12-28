@@ -2,7 +2,7 @@
 
 Maps are made from stations and used at places without stations. Cross-validation is the usual way to say how wrong they are there: hide stations, predict them from the rest, average the errors. The ways of hiding disagree. This study checks five of them against history. A map made from the rain gauges of a past year is checked where gauges opened soon after: at 35,478 places in 15 countries, from 1900 to 2023.
 
-**Paper:** [PDF](paper/paper.pdf) ([text](paper/draft.md)). A preprint, not peer reviewed.
+**Paper:** [PDF](paper/paper.pdf) ([text](paper/draft.md)). A preprint, not peer reviewed. DOI: [10.5281/zenodo.25711761](https://doi.org/10.5281/zenodo.25711761)
 
 **Rules:** [PREREGISTRATION.md](PREREGISTRATION.md), public before the rain of the new stations was opened. The repository's Activity page shows when each version became public.
 

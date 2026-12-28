@@ -8,6 +8,7 @@ authors:
     email: mohdmuzammil.dev@gmail.com
     affiliation: "Lords Institute of Engineering and Technology, Hyderabad"
 version: "1.0"
+doi: "10.5281/zenodo.25711761"
 repository-code: "https://github.com/muzammil-labs/farther-or-different"
 license:
   - MIT
