@@ -7,6 +7,7 @@ authors:
     given-names: Mohammed
     email: mohdmuzammil.dev@gmail.com
     affiliation: "Lords Institute of Engineering and Technology, Hyderabad"
+    orcid: "https://orcid.org/0009-0003-6272-1575"
 version: "1.2"
 doi: "10.5281/zenodo.25711760"
 repository-code: "https://github.com/muzammil-labs/farther-or-different"
