@@ -24,7 +24,7 @@ Maps are made from stations and used at places without stations. Cross-validatio
 
 4. **What to do** (exploratory, 18 settings). Aim the method at the places of use, by weighting the errors of buffers of many sizes. Then look at its ratio. In 16 settings it was close to 1, and the method was at most 9% off. In the two others, networks with one half empty, the ratio was 0.84 and 0.78. There dividing by it cut the gaps from 16 to 0% and from 28 to 8%.
 
-**Where this is weak.** These are averages: single countries and single maps scatter far more. Three fast-growing volunteer networks were left out by a rule fixed beforehand, and with them the verdict on leave one out would be unclear. All data come from one archive. No person has checked the code yet, only separate Claude instances. Everything done after the opening is in [EXPLORE.md](EXPLORE.md), with what went wrong.
+**Where this is weak.** These are averages: single countries and single maps scatter far more. Three fast-growing volunteer networks were left out by a rule fixed beforehand, and with them the verdict on leave one out would be unclear. All data come from one archive. On 30 December 2026 I reran `checks/by_yourself.py` on my own computer, and all twelve numbers in the paper's exploratory Table 13 agreed within the script's tolerance of four points. No one else has checked the code yet, only separate Claude instances. Everything done after the opening is in [EXPLORE.md](EXPLORE.md), with what went wrong.
 
 ## Check it on your own computer
 
